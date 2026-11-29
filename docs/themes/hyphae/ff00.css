@@ -1,0 +1,6 @@
+/* Mycelium: the network under everything. Knock three times on the sign. */
+:root { --paper: #f3efe6; --ink: #1e1a14; --rule: #cfc6b2; --link: #5a3d1e; --visited: #3d2a14; --warn: #8a1c12; }
+html { background: #2a2219 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cg fill='none' stroke='%23e8dcc4' stroke-opacity='.22' stroke-width='.8'%3E%3Cpath d='M0 80 C30 70 40 30 80 40 S130 90 160 70'/%3E%3Cpath d='M80 40 C90 10 120 0 140 -10'/%3E%3Cpath d='M40 60 C30 100 60 130 50 170'/%3E%3Cpath d='M110 80 C120 110 150 120 170 150'/%3E%3Cpath d='M60 110 C80 100 100 120 120 100'/%3E%3C/g%3E%3C/svg%3E") !important; }
+body { background: var(--paper) !important; box-shadow: 0 0 0 1px #4a3d2c, 0 0 40px rgba(0,0,0,.4); }
+h1 { letter-spacing: .3em; font-weight: normal; }
+h1::after { content: " \00B7  \00B7  \00B7"; font-size: .4em; vertical-align: middle; opacity: .5; }

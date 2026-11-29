@@ -1,0 +1,107 @@
+[
+ {
+  "slug": "home",
+  "title": "Wiki home",
+  "tags": [
+   "about"
+  ]
+ },
+ {
+  "slug": "design",
+  "title": "Design: what Ethno records and why",
+  "tags": [
+   "about",
+   "method"
+  ]
+ },
+ {
+  "slug": "lenape-plant-uses",
+  "title": "Lenape (Delaware) plant uses",
+  "tags": [
+   "people",
+   "ethnography",
+   "lenape"
+  ]
+ },
+ {
+  "slug": "native-use-classes",
+  "title": "Recorded Native American uses by class",
+  "tags": [
+   "people",
+   "ethnography",
+   "medicine",
+   "ritual",
+   "regalia",
+   "weapon",
+   "poison"
+  ]
+ },
+ {
+  "slug": "bow-woods",
+  "title": "Bow woods",
+  "tags": [
+   "material",
+   "wood",
+   "bow"
+  ]
+ },
+ {
+  "slug": "cordage-and-fiber",
+  "title": "Cordage and fiber plants",
+  "tags": [
+   "material",
+   "fiber"
+  ]
+ },
+ {
+  "slug": "famine-foods",
+  "title": "Famine and starvation foods",
+  "tags": [
+   "food",
+   "famine-food"
+  ]
+ },
+ {
+  "slug": "franklin-sterling-hill",
+  "title": "Franklin and Sterling Hill minerals",
+  "tags": [
+   "mineral",
+   "rockhounding",
+   "sussex"
+  ]
+ },
+ {
+  "slug": "fossil-hunting",
+  "title": "Fossil localities",
+  "tags": [
+   "fossil",
+   "monmouth"
+  ]
+ },
+ {
+  "slug": "mines-and-quarries",
+  "title": "Mines, prospects and quarries",
+  "tags": [
+   "mineral",
+   "rock",
+   "place"
+  ]
+ },
+ {
+  "slug": "herbaria-and-collections",
+  "title": "Herbaria, fungaria and museum collections",
+  "tags": [
+   "place",
+   "specimen"
+  ]
+ },
+ {
+  "slug": "gardens-and-legacy-plantings",
+  "title": "Gardens, arboreta and legacy plantings",
+  "tags": [
+   "place",
+   "garden",
+   "abandoned"
+  ]
+ }
+]

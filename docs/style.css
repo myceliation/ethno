@@ -1,0 +1,114 @@
+:root { --ink: #1a1a1a; --paper: #fbfaf6; --rule: #c8c4b8; --link: #1a3d8f; --visited: #5a2d82; --warn: #8a1c12; --muted: #666; }
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); }
+body { font: 17px/1.55 Georgia, "Times New Roman", serif; max-width: 46em; margin: 0 auto; padding: 1.5em 1em 4em; }
+h1 { font-size: 2.2em; margin: 0; letter-spacing: .02em; }
+h2 { font-size: 1.4em; border-bottom: 1px solid var(--rule); padding-bottom: .2em; margin-top: 1.6em; }
+h3 { font-size: 1.1em; margin-bottom: .3em; }
+.sub { margin: .2em 0 .8em; color: var(--muted); font-style: italic; }
+nav { font-family: Verdana, Geneva, sans-serif; font-size: .85em; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); padding: .5em 0; }
+a { color: var(--link); }
+a:visited { color: var(--visited); }
+nav a.on { font-weight: bold; text-decoration: none; color: var(--ink); }
+label { font-family: Verdana, Geneva, sans-serif; font-size: .8em; margin-right: 1em; display: inline-block; margin-bottom: .4em; }
+input, select, button { font: inherit; font-size: 1em; padding: .2em .3em; border: 1px solid #999; background: #fff; }
+input[type=search] { width: 22em; max-width: 100%; }
+button { cursor: pointer; font-family: Verdana, Geneva, sans-serif; font-size: .8em; }
+.row { margin: .3em 0; }
+.small { font-size: .82em; color: var(--muted); }
+.actions { font-family: Verdana, Geneva, sans-serif; font-size: .85em; }
+#results { padding-left: 2em; }
+#results li { margin: .25em 0; }
+.sci { font-style: italic; }
+.tag { display: inline-block; font-family: Verdana, Geneva, sans-serif; font-size: .72em; border: 1px solid var(--rule); padding: 0 .35em; margin-left: .3em; white-space: nowrap; color: #333; background: #fff; }
+.tag.hz { border-color: var(--warn); color: var(--warn); }
+.tag.i { border-style: dashed; color: var(--muted); }
+.warn { color: var(--warn); }
+table { border-collapse: collapse; width: 100%; font-size: .92em; }
+th, td { text-align: left; vertical-align: top; border-bottom: 1px solid var(--rule); padding: .3em .4em .3em 0; }
+th { font-family: Verdana, Geneva, sans-serif; font-size: .78em; font-weight: normal; color: var(--muted); }
+#map { height: 65vh; min-height: 320px; border: 1px solid var(--rule); margin: .5em 0; }
+.view { display: none; }
+.view.on { display: block; }
+.crumbs { font-size: .85em; }
+blockquote { margin: .5em 0 .5em 1em; padding-left: .8em; border-left: 3px solid var(--rule); }
+footer { margin-top: 3em; border-top: 1px solid var(--rule); }
+@media (max-width: 600px) { body { font-size: 16px; } input[type=search] { width: 100%; } }
+#pmap { height: 65vh; min-height: 320px; border: 1px solid var(--rule); margin: .5em 0; }
+#gal { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: .6em; }
+#gal figure { margin: 0; border: 1px solid var(--rule); background: #fff; padding: .3em; font-size: .78em; }
+#gal img { width: 100%; aspect-ratio: 1; object-fit: cover; display: block; }
+#gal figcaption { margin-top: .2em; }
+.wiki h1 { font-size: 1.6em; }
+.legend span { display: inline-block; width: .8em; height: .8em; border-radius: 50%; margin-right: .3em; vertical-align: middle; }
+[hidden] { display: none !important; }
+
+/* ---------- Explore map (map-first layout, after the Decay Atlas) ---------- */
+body.xon { overflow: hidden; }
+.xapp { position: fixed; inset: 0; z-index: 900; display: grid; grid-template-columns: minmax(300px, 380px) 1fr; background: var(--paper); color: var(--ink); }
+.xapp[hidden] { display: none !important; }
+.xside { display: flex; flex-direction: column; border-right: 1px solid var(--rule); overflow: hidden; background: var(--paper); }
+.xhead { padding: 14px 18px 10px; border-bottom: 1px solid var(--rule); }
+.xhead h1 { font-size: 1.9em; margin: .1em 0 .2em; }
+.xnav { font-family: Verdana, Geneva, sans-serif; font-size: .78em; margin: 0; }
+.xbig { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; font-family: Verdana, Geneva, sans-serif; font-size: .72em; color: #555; }
+.xbig b { display: block; font: bold 1.9em Georgia, serif; color: var(--ink); font-variant-numeric: tabular-nums; }
+.xscroll { overflow-y: auto; padding: 4px 18px 30px; }
+.xsec { border-bottom: 1px solid var(--rule); padding: 10px 0 12px; }
+.xsec h2 { font: bold .95em Verdana, Geneva, sans-serif; border: 0; margin: 0 0 8px; padding: 0; }
+.xsec summary { cursor: pointer; font: bold .95em Verdana, Geneva, sans-serif; }
+.xsec input[type=search] { width: 100%; font-size: 16px; padding: 8px; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { display: inline-flex; align-items: center; gap: 6px; font: 13px Verdana, Geneva, sans-serif; padding: 6px 10px; min-height: 34px; border-radius: 999px; border: 1px solid var(--rule); background: #fff; color: var(--ink); cursor: pointer; }
+.chip[aria-pressed=true] { background: var(--link); border-color: var(--link); color: #fff; }
+.chip[aria-pressed=true] small { color: #e8f2e0; }
+.chip small { color: #777; font-variant-numeric: tabular-nums; }
+.chip .dot, .xlist .dot { width: .75em; height: .75em; border-radius: 50%; display: inline-block; flex: none; }
+.seg { display: inline-flex; border: 1px solid var(--rule); border-radius: 8px; overflow: hidden; }
+.seg button { font: 13px Verdana, Geneva, sans-serif; padding: 7px 12px; border: 0; background: #fff; color: var(--ink); cursor: pointer; min-height: 34px; }
+.seg button[aria-pressed=true] { background: var(--ink); color: var(--paper); }
+.tog { display: block; font-size: .85em; margin: 6px 0; }
+.xrow { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 0; }
+.xbtn { font: 13px Verdana, Geneva, sans-serif; padding: 7px 11px; min-height: 34px; border: 1px solid var(--link); background: var(--link); color: #fff !important; border-radius: 6px; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; }
+.xbtn.ghost { background: #fff; color: var(--link) !important; }
+.xnote { font-size: .8em; color: #666; margin: 6px 0 0; }
+.xlist { list-style: none; margin: 0; padding: 0; }
+.xlist li { border-bottom: 1px solid var(--rule); }
+.xlist button { all: unset; display: block; width: 100%; padding: 7px 0; cursor: pointer; font-size: .9em; }
+.xlist button:hover .t, .xlist button:focus .t { text-decoration: underline; }
+.xlist .t { font-weight: bold; }
+.xlist .s { font-size: .85em; color: #555; }
+.xmapwrap { position: relative; }
+#xmap { position: absolute; inset: 0; }
+.xcard { position: absolute; right: 12px; bottom: 12px; width: min(380px, calc(100% - 24px)); max-height: 72%; overflow: auto; z-index: 1000; background: var(--paper); border: 1px solid var(--ink); padding: 12px 16px; box-shadow: 0 4px 18px rgba(0,0,0,.25); font-size: .92em; }
+.xcard h3 { margin: .2em 0 .4em; }
+.xcard table { font-size: .9em; }
+.xclose { position: absolute; top: 4px; right: 8px; border: 0; background: none; font-size: 22px; cursor: pointer; color: var(--ink); }
+.xstatus { position: absolute; left: 50%; transform: translateX(-50%); bottom: 8px; z-index: 999; font: 12px Verdana, Geneva, sans-serif; background: rgba(255,255,255,.88); padding: 3px 8px; }
+.xstatus:empty { display: none; }
+@media (max-width: 760px) {
+  body.xon { overflow: auto; }
+  .xapp { position: static; display: flex; flex-direction: column; min-height: 100vh; }
+  .xside { display: contents; }
+  .xhead { order: 1; }
+  .xmapwrap { order: 2; height: 58vh; min-height: 340px; }
+  .xscroll { order: 3; overflow: visible; }
+  .xcard { left: 8px; right: 8px; width: auto; bottom: 8px; max-height: 70%; }
+  body.xon > header, body.xon > main, body.xon > footer { display: none; }
+}
+.spark { color: var(--link); vertical-align: middle; }
+.season { margin-top: .2em; }
+.relief-mult { mix-blend-mode: multiply; }
+.xnote.warn { color: var(--warn); }
+
+table.chem .bar{display:inline-block;height:.6em;background:currentColor;opacity:.5}
+table.nutr td,table.nutr th{font-size:.9em}
+/* Glow base map (works in any theme): light-on-dark tiles tinted to warm lamplight,
+   with two soft blurred copies of the lines underneath for the bleed. */
+.leaflet-container:has(.glowroads) { background: #0b0805; }
+/* Streets for the glow base: Esri's dark gray canvas. Land is grey 71 and roads up to 100, so
+   brightness then strong contrast pushes land to black and roads to bright, then tints them to lamplight
+   amber with a soft bleed. 'lighten' lets the contour glow underneath show through. */
+.glowroads { filter: brightness(1.48) contrast(5.2) sepia(1) saturate(3) hue-rotate(-15deg) brightness(.95) drop-shadow(0 0 3px rgba(255, 160, 70, .5)); mix-blend-mode: lighten; }
+.glowlabels { filter: sepia(.6) saturate(1.5) brightness(1.2); }
+.glow-dots { filter: drop-shadow(0 0 3px currentColor) drop-shadow(0 0 8px rgba(255, 170, 70, .6)); }

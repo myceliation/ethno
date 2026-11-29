@@ -1,0 +1,18 @@
+/* Unigrid: after Massimo Vignelli's 1977 National Park Service publication system.
+   Black title band, Helvetica, strict left-aligned grid, white ground, hairline rules. */
+:root { --paper: #ffffff; --ink: #000000; --rule: #000000; --link: #000000; --visited: #3a3a3a; --warn: #b3261e; }
+html { background: #ffffff !important; }
+body { background: #ffffff !important; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif !important; font-size: 16px; max-width: 52em; }
+header { background: #000; color: #fff; margin: -1.5em -1em 1.2em; padding: 1.1em 1em .7em; }
+header h1 { color: #fff; font-weight: bold; letter-spacing: -.01em; font-size: 2.6em; }
+header .sub { color: #d9d9d9; font-style: normal; }
+header nav { border-color: #444; }
+header nav a, header nav a:visited { color: #fff; }
+h2 { font-weight: bold; border-bottom: 2px solid #000; }
+h1, h2, h3, nav, label, button, .tag, th, .xnav, .xbig b { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif !important; }
+a { text-decoration: underline; text-underline-offset: 2px; }
+.tag { border-color: #000; border-radius: 0; }
+.xhead { background: #000; color: #fff; } .xhead h1 { color: #fff; } .xhead a { color: #fff; } .xbig { color: #ccc; } .xbig b { color: #fff; }
+.chip { border-radius: 0; border-color: #000; } .chip[aria-pressed=true] { background: #000; border-color: #000; }
+.xbtn { background: #000; border-color: #000; border-radius: 0; } .xbtn.ghost { background: #fff; color: #000 !important; }
+header nav a.on { color: #fff !important; }

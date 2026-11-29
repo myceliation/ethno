@@ -1,0 +1,8 @@
+/* Foxfire: bioluminescent fungi on rotting wood at night */
+:root { --paper: #0b100c; --ink: #cfe8d2; --rule: #253526; --link: #9dff9a; --visited: #c7ffb0; --warn: #ffb36b; --muted: #8aa58c; }
+html { background: #050806 radial-gradient(ellipse at 30% 80%, rgba(120,255,140,.12), transparent 60%) !important; }
+body { background: #0b100c !important; box-shadow: 0 0 60px rgba(120,255,140,.08); }
+h1 { color: #b6ffb0; text-shadow: 0 0 10px rgba(150,255,140,.7); }
+.tag { background: #101a11; color: #b6ffb0; border-color: #2a4a2c; }
+input, select, button { background: #0f1610; color: #cfe8d2; border-color: #253526; }
+.small, .sub { color: #8aa58c !important; }

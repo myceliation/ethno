@@ -1,0 +1,73 @@
+# Builds every offline download from the public source and publishes a GitHub release.
+# Each file gets a SHA-256 checksum and a signed build attestation (proof that GitHub built
+# it from this repository at this commit). If a PGP key is stored as a secret, SHA256SUMS
+# is also PGP-signed. Start it by pushing a tag such as v0.5, or by hand from the Actions tab.
+name: Release
+on:
+  push: { tags: ["v*"] }
+  workflow_dispatch: {}
+permissions: { contents: write, id-token: write, attestations: write }
+jobs:
+  web:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python tools/build_offline.py
+      - uses: actions/upload-artifact@v4
+        with: { name: web, path: dist/ }
+  apk:
+    needs: web
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: web, path: dist }
+      - run: cp dist/ethno-offline.html android/app/src/main/assets/index.html
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: "17" }
+      - uses: gradle/actions/setup-gradle@v4
+        with: { gradle-version: "8.9" }
+      - run: gradle -p android assembleDebug
+        env:
+          ETHNO_VERSION_CODE: ${{ github.run_number }}
+          ETHNO_VERSION_NAME: ${{ github.ref_name }}
+      - run: cp android/app/build/outputs/apk/debug/app-debug.apk ethno-android.apk
+      - uses: actions/upload-artifact@v4
+        with: { name: apk, path: ethno-android.apk }
+  dmg:
+    needs: web
+    runs-on: macos-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { name: web, path: dist }
+      - run: |
+          mkdir Ethno && cp dist/ethno-offline.html Ethno/
+          printf "Open ethno-offline.html in Safari, Firefox or Chrome.\n" > Ethno/README.txt
+          hdiutil create -volname Ethno -srcfolder Ethno -ov -format UDZO ethno-offline-macos.dmg
+      - uses: actions/upload-artifact@v4
+        with: { name: dmg, path: ethno-offline-macos.dmg }
+  release:
+    needs: [web, apk, dmg]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { path: out, merge-multiple: true }
+      - run: |
+          rm -f out/SHA256SUMS
+          cd out && sha256sum * > SHA256SUMS && cat SHA256SUMS
+      - name: PGP-sign the checksums (only if a key is configured)
+        env: { GPG_KEY: "${{ secrets.GPG_PRIVATE_KEY }}", GPG_PASS: "${{ secrets.GPG_PASSPHRASE }}" }
+        if: env.GPG_KEY != ''
+        run: |
+          echo "$GPG_KEY" | gpg --batch --import
+          cd out && gpg --batch --yes --pinentry-mode loopback --passphrase "$GPG_PASS" --armor --detach-sign SHA256SUMS
+      - uses: actions/attest-build-provenance@v1
+        with: { subject-path: "out/*" }
+      - env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          TAG="${GITHUB_REF_NAME}"
+          case "$TAG" in v*) ;; *) TAG="build-${GITHUB_RUN_NUMBER}" ;; esac
+          gh release create "$TAG" out/* --repo "$GITHUB_REPOSITORY" --title "Ethno $TAG" \
+            --notes "Offline builds of Ethno. Check each file against SHA256SUMS, and verify where it was built with: gh attestation verify FILE --repo $GITHUB_REPOSITORY" --latest

@@ -1,0 +1,5 @@
+/* Amber: Cretaceous resin from the Raritan clays */
+:root { --paper: #fff6e0; --ink: #3a2306; --rule: #f0cf8a; --link: #a85a00; --visited: #7a4500; --warn: #8a1c12; }
+html { background: radial-gradient(circle at 50% 40%, #ffcc4d, #c77700 70%, #7a3e00) fixed !important; }
+body { background: rgba(255, 246, 224, .96) !important; }
+h1 { color: #a85a00; }

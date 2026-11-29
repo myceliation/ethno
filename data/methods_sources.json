@@ -1,0 +1,286 @@
+[
+ {
+  "id": "kalm1770",
+  "author": "Kalm, P.",
+  "year": "1770–1771",
+  "title": "Travels into North America (trans. J. R. Forster)",
+  "evidence": "first-hand",
+  "period": "1748–1751",
+  "region": "New Jersey, Pennsylvania, New York",
+  "forms": [
+   "*"
+  ]
+ },
+ {
+  "id": "zeisberger1910",
+  "author": "Zeisberger, D.",
+  "year": "1910",
+  "title": "History of the Northern American Indians (written 1779–1780; Ohio Archaeological and Historical Quarterly 19)",
+  "evidence": "first-hand",
+  "period": "1770s",
+  "region": "Lenape and Haudenosaunee",
+  "forms": [
+   "*"
+  ]
+ },
+ {
+  "id": "heckewelder1819",
+  "author": "Heckewelder, J.",
+  "year": "1819",
+  "title": "History, Manners, and Customs of the Indian Nations Who Once Inhabited Pennsylvania and the Neighbouring States",
+  "evidence": "first-hand",
+  "period": "1760s–1810s",
+  "region": "Lenape",
+  "forms": [
+   "*"
+  ]
+ },
+ {
+  "id": "harrington1921",
+  "author": "Harrington, M. R.",
+  "year": "1921",
+  "title": "Religion and Ceremonies of the Lenape (Indian Notes and Monographs, Heye Foundation)",
+  "evidence": "ethnography",
+  "period": "1900s–1910s",
+  "region": "Lenape",
+  "forms": [
+   "ritual-tool",
+   "music",
+   "adornment"
+  ]
+ },
+ {
+  "id": "mason1894",
+  "author": "Mason, O. T.",
+  "year": "1894",
+  "title": "North American Bows, Arrows, and Quivers (Smithsonian Annual Report for 1893)",
+  "evidence": "museum-study",
+  "period": "19th century",
+  "region": "North America",
+  "forms": [
+   "bow",
+   "arrow",
+   "arrow-point",
+   "fletching"
+  ]
+ },
+ {
+  "id": "pope1923",
+  "author": "Pope, S. T.",
+  "year": "1923",
+  "title": "A Study of Bows and Arrows (University of California Publications in American Archaeology and Ethnology 13)",
+  "evidence": "experimental",
+  "period": "worldwide museum bows",
+  "region": "worldwide",
+  "forms": [
+   "bow",
+   "arrow"
+  ]
+ },
+ {
+  "id": "hough1895",
+  "author": "Hough, W.",
+  "year": "1895",
+  "title": "Primitive American Armor (Report of the U.S. National Museum for 1893)",
+  "evidence": "museum-study",
+  "period": "19th century",
+  "region": "North America",
+  "forms": [
+   "armor",
+   "shield",
+   "helmet"
+  ]
+ },
+ {
+  "id": "mason1904",
+  "author": "Mason, O. T.",
+  "year": "1904",
+  "title": "Aboriginal American Basketry (Report of the U.S. National Museum for 1902)",
+  "evidence": "museum-study",
+  "period": "19th century",
+  "region": "the Americas",
+  "forms": [
+   "basket",
+   "mat",
+   "bag",
+   "fish-trap"
+  ]
+ },
+ {
+  "id": "mason1891",
+  "author": "Mason, O. T.",
+  "year": "1891",
+  "title": "Aboriginal Skin Dressing (Report of the U.S. National Museum for 1889)",
+  "evidence": "museum-study",
+  "period": "19th century",
+  "region": "North America",
+  "forms": [
+   "tanning",
+   "scraper-flesher",
+   "awl",
+   "needle",
+   "thread"
+  ]
+ },
+ {
+  "id": "rau1884",
+  "author": "Rau, C.",
+  "year": "1884",
+  "title": "Prehistoric Fishing in Europe and North America (Smithsonian Contributions to Knowledge 25)",
+  "evidence": "museum-study",
+  "period": "prehistoric to 19th century",
+  "region": "Europe and North America",
+  "forms": [
+   "weir",
+   "fish-trap",
+   "net",
+   "fishhook",
+   "fish-spear",
+   "line-float-sinker",
+   "harpoon"
+  ]
+ },
+ {
+  "id": "hough1890",
+  "author": "Hough, W.",
+  "year": "1890",
+  "title": "Fire-Making Apparatus in the United States National Museum (Report of the U.S. National Museum for 1888)",
+  "evidence": "museum-study",
+  "period": "worldwide",
+  "region": "worldwide",
+  "forms": [
+   "fire-drill"
+  ]
+ },
+ {
+  "id": "holmes1903",
+  "author": "Holmes, W. H.",
+  "year": "1903",
+  "title": "Aboriginal Pottery of the Eastern United States (Bureau of American Ethnology Annual Report 20)",
+  "evidence": "museum-study",
+  "period": "prehistoric",
+  "region": "eastern North America",
+  "forms": [
+   "pottery"
+  ]
+ },
+ {
+  "id": "holmes1919",
+  "author": "Holmes, W. H.",
+  "year": "1919",
+  "title": "Handbook of Aboriginal American Antiquities, Part 1 (Bureau of American Ethnology Bulletin 60)",
+  "evidence": "museum-study",
+  "period": "prehistoric",
+  "region": "North America",
+  "forms": [
+   "arrow-point",
+   "grinding-stone",
+   "mortar",
+   "skinning-knife",
+   "scraper-flesher"
+  ]
+ },
+ {
+  "id": "densmore1927",
+  "author": "Densmore, F.",
+  "year": "1927",
+  "title": "Handbook of the Collection of Musical Instruments in the United States National Museum (U.S. National Museum Bulletin 136)",
+  "evidence": "museum-study",
+  "period": "worldwide",
+  "region": "worldwide",
+  "forms": [
+   "drum",
+   "rattle",
+   "flute-whistle",
+   "rasp-bullroarer",
+   "string-instrument",
+   "horn-trumpet"
+  ]
+ },
+ {
+  "id": "smith2006",
+  "author": "Smith, B. D.",
+  "year": "2006",
+  "title": "Eastern North America as an independent center of plant domestication. PNAS 103: 12223–12228",
+  "evidence": "peer-reviewed",
+  "period": "4000–1800 years ago",
+  "region": "eastern North America",
+  "forms": [
+   "digging-stick-hoe",
+   "storage"
+  ]
+ },
+ {
+  "id": "binford1978",
+  "author": "Binford, L. R.",
+  "year": "1978",
+  "title": "Nunamiut Ethnoarchaeology (Academic Press)",
+  "evidence": "ethnoarchaeology",
+  "period": "20th century",
+  "region": "Alaska",
+  "forms": [
+   "butchery",
+   "drying-smoking",
+   "storage"
+  ]
+ },
+ {
+  "id": "whittaker1994",
+  "author": "Whittaker, J. C.",
+  "year": "1994",
+  "title": "Flintknapping: Making and Understanding Stone Tools (University of Texas Press)",
+  "evidence": "experimental",
+  "period": "all periods",
+  "region": "worldwide",
+  "forms": [
+   "arrow-point",
+   "skinning-knife",
+   "scraper-flesher"
+  ]
+ },
+ {
+  "id": "hurcombe2014",
+  "author": "Hurcombe, L. M.",
+  "year": "2014",
+  "title": "Perishable Material Culture in Prehistory (Routledge)",
+  "evidence": "peer-reviewed",
+  "period": "prehistoric",
+  "region": "worldwide",
+  "forms": [
+   "basket",
+   "net",
+   "thread",
+   "clothing",
+   "footwear",
+   "mat",
+   "bag"
+  ]
+ },
+ {
+  "id": "wescott1999",
+  "author": "Wescott, D. (ed.)",
+  "year": "1999",
+  "title": "Primitive Technology: A Book of Earth Skills (Gibbs Smith, for the Society of Primitive Technology)",
+  "evidence": "instruction",
+  "period": "modern replication",
+  "region": "North America",
+  "forms": [
+   "*"
+  ]
+ },
+ {
+  "id": "tbb",
+  "author": "Hamm, J. and others",
+  "year": "1992–2008",
+  "title": "The Traditional Bowyer's Bible, volumes 1–4 (Lyons Press)",
+  "evidence": "instruction",
+  "period": "modern replication",
+  "region": "worldwide",
+  "forms": [
+   "bow",
+   "arrow",
+   "fletching",
+   "arrow-point"
+  ]
+ }
+]

@@ -1,0 +1,5 @@
+/* Bog iron: rust from the Pine Barrens streams */
+:root { --paper: #f6eee6; --ink: #2a1408; --rule: #d6b49a; --link: #9a3b0a; --visited: #6a2a0a; --warn: #7a0d0d; }
+html { background: #7a3412 repeating-linear-gradient(115deg, rgba(0,0,0,.08) 0 3px, transparent 3px 11px) !important; }
+body { background: var(--paper) !important; }
+h1 { color: #9a3b0a; }

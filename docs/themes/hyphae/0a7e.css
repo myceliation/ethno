@@ -1,0 +1,8 @@
+/* Brood: periodical cicadas, black bodies and red eyes */
+:root { --paper: #12100e; --ink: #f2e3c8; --rule: #3a2e22; --link: #ff5a36; --visited: #e3a35a; --warn: #ff3b30; --muted: #b9a58a; }
+html { background: #0a0807 radial-gradient(circle, #d8361e 0 3px, transparent 4px) 0 0/34px 34px !important; }
+body { background: #12100e !important; }
+h1 { color: #ff5a36; }
+.tag { background: #1d1813; color: #f2c58e; border-color: #4a3a2a; }
+input, select, button { background: #1a1612; color: #f2e3c8; border-color: #3a2e22; }
+.small, .sub { color: #b9a58a !important; }

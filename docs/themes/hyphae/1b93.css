@@ -1,0 +1,5 @@
+/* Herbarium: pressed specimens on acid-free sheets */
+:root { --paper: #f8f3e6; --ink: #2b2a22; --rule: #d8cfb5; --link: #3f5a2a; --visited: #5a4a2a; --warn: #8a1c12; }
+html { background: #e8dfc6 repeating-linear-gradient(0deg, transparent 0 27px, rgba(90,70,40,.08) 27px 28px) !important; }
+body { background: var(--paper) !important; box-shadow: 0 0 0 1px #d8cfb5, 6px 6px 0 #d8cfb5; font-family: "Courier New", Courier, monospace; }
+h1::before { content: "HERB. "; font-size: .45em; letter-spacing: .1em; vertical-align: middle; }

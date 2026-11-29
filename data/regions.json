@@ -1,0 +1,34 @@
+[
+ {
+  "id": "us-nj",
+  "name": "New Jersey",
+  "inat_place_id": 51,
+  "bbox": [
+   -75.6,
+   38.9,
+   -73.9,
+   41.4
+  ],
+  "state": "New Jersey",
+  "fips": "34",
+  "wikidata": "Q1408",
+  "country": "US",
+  "active": true
+ },
+ {
+  "id": "us-pa",
+  "name": "Pennsylvania",
+  "inat_place_id": 42,
+  "bbox": [
+   -80.53,
+   39.71,
+   -74.69,
+   42.27
+  ],
+  "state": "Pennsylvania",
+  "fips": "42",
+  "wikidata": "Q1400",
+  "country": "US",
+  "active": true
+ }
+]

@@ -1,0 +1,686 @@
+{
+ "_about": "Controlled vocabulary for the Ethno database. Every tag on an entry must come from this file. Tags are hierarchical: a path such as use/material/wood/bow implies use/material/wood and use/material.",
+ "subject": {
+  "plant": [
+   "tree",
+   "shrub",
+   "vine",
+   "forb",
+   "graminoid",
+   "fern",
+   "aquatic"
+  ],
+  "fungus": [
+   "mushroom",
+   "polypore",
+   "truffle",
+   "sclerotium",
+   "mold-yeast"
+  ],
+  "lichen": [],
+  "alga": [
+   "seaweed",
+   "freshwater"
+  ],
+  "animal": [
+   "insect",
+   "arachnid",
+   "crustacean",
+   "mollusk",
+   "fish",
+   "amphibian",
+   "reptile",
+   "bird",
+   "mammal",
+   "annelid"
+  ],
+  "mineral": [
+   "silicate",
+   "oxide",
+   "carbonate",
+   "sulfide",
+   "native-element",
+   "zeolite"
+  ],
+  "rock": [
+   "igneous",
+   "sedimentary",
+   "metamorphic",
+   "lithic-raw-material"
+  ],
+  "fossil": [
+   "vertebrate",
+   "invertebrate",
+   "plant-fossil",
+   "amber"
+  ],
+  "earth-material": [
+   "clay",
+   "ochre",
+   "salt",
+   "bog-iron",
+   "marl",
+   "sand"
+  ],
+  "compound": [],
+  "cultivated-feral": [
+   "cultivar",
+   "landrace",
+   "escaped",
+   "feral-animal"
+  ]
+ },
+ "use": {
+  "food": {
+   "greens": [],
+   "shoots": [],
+   "roots-tubers": [],
+   "fruit": [],
+   "nuts-seeds": [],
+   "flowers": [],
+   "sap-syrup": [],
+   "beverage-tea": [],
+   "flour-starch": [],
+   "oil-fat": [],
+   "spice-flavoring": [],
+   "protein": [],
+   "famine-food": [],
+   "emergency-only": [],
+   "fungus": []
+  },
+  "material": {
+   "wood": [
+    "bow",
+    "tool-handle",
+    "carving",
+    "construction",
+    "boat",
+    "fuel",
+    "charcoal"
+   ],
+   "fiber": [
+    "cordage",
+    "textile",
+    "basketry",
+    "netting",
+    "paper"
+   ],
+   "bark": [
+    "container",
+    "cordage",
+    "roofing",
+    "tannin"
+   ],
+   "resin-pitch": [
+    "glue",
+    "waterproofing",
+    "incense",
+    "torch"
+   ],
+   "dye-pigment": [],
+   "soap-saponin": [],
+   "fire": [
+    "tinder",
+    "fire-drill",
+    "ember-carrier"
+   ],
+   "hide-bone-sinew": [
+    "leather",
+    "sinew",
+    "bone-tool",
+    "antler",
+    "shell",
+    "feather"
+   ],
+   "lithic": [
+    "knapping",
+    "ground-stone",
+    "abrasive",
+    "hammerstone"
+   ],
+   "ceramic-clay": [],
+   "lapidary-gem": [],
+   "ore-metal": [],
+   "pesticide-repellent": [],
+   "tool": [
+    "weapon",
+    "arrow-shaft",
+    "bow",
+    "club-spear",
+    "hunting-fishing",
+    "cooking",
+    "household"
+   ],
+   "craft": [
+    "toy-game",
+    "jewelry",
+    "decoration",
+    "musical-instrument"
+   ]
+  },
+  "medicine-ethnographic": {
+   "respiratory": [],
+   "gastrointestinal": [],
+   "skin-wound": [],
+   "pain-fever": [],
+   "reproductive": [],
+   "pediatric": [],
+   "urinary-kidney": [],
+   "heart-blood": [],
+   "eye-ear-mouth": [],
+   "nervous-mental": [],
+   "tonic-general": [],
+   "antidote-snakebite": [],
+   "veterinary": []
+  },
+  "psychoactive": [
+   "entheogen-ritual",
+   "hallucinogen",
+   "narcotic",
+   "stimulant",
+   "sedative",
+   "deliriant"
+  ],
+  "ritual-myth": [
+   "folklore",
+   "sacred",
+   "ceremonial-medicine",
+   "witchcraft-protection",
+   "love",
+   "hunting-gambling-luck",
+   "purification",
+   "mourning",
+   "divination",
+   "war"
+  ],
+  "ecological": [
+   "wildlife-food",
+   "pollinator",
+   "soil-builder",
+   "restoration"
+  ],
+  "collecting-hobby": [
+   "specimen",
+   "fluorescent",
+   "fossil-hunting",
+   "type-locality-mineral"
+  ],
+  "fodder": [],
+  "smoking-mixture": [],
+  "propagation": [
+   "seed",
+   "cutting",
+   "spawn",
+   "division"
+  ],
+  "regalia": [
+   "headwear",
+   "jewelry",
+   "dance",
+   "body-paint",
+   "decoration"
+  ],
+  "poison": [
+   "recorded-poison",
+   "fish",
+   "arrow",
+   "predator",
+   "insect"
+  ],
+  "form": {
+   "hunting-war": [
+    "bow",
+    "arrow",
+    "arrow-point",
+    "fletching",
+    "spear-thrower",
+    "spear",
+    "harpoon",
+    "club",
+    "sling-bola",
+    "blowgun",
+    "shield",
+    "armor",
+    "helmet",
+    "trap-snare",
+    "bird-lime"
+   ],
+   "fishing": [
+    "weir",
+    "fish-trap",
+    "net",
+    "fishhook",
+    "fish-spear",
+    "line-float-sinker"
+   ],
+   "textile": [
+    "needle",
+    "awl",
+    "thread",
+    "spindle-loom",
+    "mat",
+    "basket",
+    "bag",
+    "footwear",
+    "clothing",
+    "blanket"
+   ],
+   "container-cooking": [
+    "bowl-vessel",
+    "spoon-ladle",
+    "mortar",
+    "grinding-stone",
+    "pottery",
+    "drying-smoking",
+    "pit-oven"
+   ],
+   "shelter-transport": [
+    "house-frame",
+    "roofing",
+    "canoe",
+    "paddle",
+    "snowshoe-sled",
+    "cradleboard"
+   ],
+   "fire-light": [
+    "fire-drill",
+    "torch-lamp"
+   ],
+   "music": [
+    "drum",
+    "rattle",
+    "flute-whistle",
+    "rasp-bullroarer",
+    "string-instrument",
+    "horn-trumpet"
+   ],
+   "adornment": [
+    "headdress",
+    "beads-jewelry",
+    "comb",
+    "mask",
+    "paint-tattoo"
+   ],
+   "games": [
+    "game-piece",
+    "ball-stick",
+    "toy-doll"
+   ],
+   "ritual-tool": [
+    "pipe",
+    "prayer-stick"
+   ],
+   "hide-butchery": [
+    "skinning-knife",
+    "scraper-flesher",
+    "tanning",
+    "butchery"
+   ],
+   "cultivation": [
+    "digging-stick-hoe",
+    "storage"
+   ]
+  },
+  "ornamental": []
+ },
+ "part": {
+  "plant": [
+   "root",
+   "rhizome",
+   "tuber",
+   "bulb-corm",
+   "shoot",
+   "leaf",
+   "stem",
+   "inner-bark",
+   "outer-bark",
+   "wood",
+   "sap",
+   "resin",
+   "flower",
+   "pollen",
+   "fruit",
+   "seed",
+   "nut",
+   "whole-plant"
+  ],
+  "fungus": [
+   "fruiting-body",
+   "mycelium",
+   "sclerotium",
+   "conk"
+  ],
+  "animal": [
+   "flesh",
+   "egg",
+   "larva",
+   "fat",
+   "organ",
+   "hide",
+   "bone",
+   "sinew",
+   "antler",
+   "shell",
+   "feather",
+   "whole-animal"
+  ],
+  "mineral": [
+   "crystal",
+   "nodule",
+   "pebble",
+   "vein",
+   "matrix"
+  ]
+ },
+ "processing": [
+  "raw",
+  "cook",
+  "boil-discard-water",
+  "leach",
+  "ferment",
+  "dry",
+  "roast",
+  "grind",
+  "render",
+  "ret",
+  "knap",
+  "polish"
+ ],
+ "status_range": [
+  "native",
+  "introduced",
+  "native-subspecies-only",
+  "cryptogenic",
+  "unknown"
+ ],
+ "status_behavior": [
+  "ordinary",
+  "native-aggressive",
+  "invasive",
+  "regulated-invasive",
+  "rare",
+  "protected",
+  "extirpated"
+ ],
+ "hazard": [
+  "deadly",
+  "has-deadly-lookalike",
+  "toxic-part",
+  "toxic-raw",
+  "cumulative-toxin",
+  "allergen",
+  "parasite",
+  "contaminant-accumulator",
+  "legal-restriction",
+  "collecting-restriction",
+  "caution"
+ ],
+ "source_tier": {
+  "1": "Peer-reviewed article or scholarly press book",
+  "2": "Compiled scholarly database or reference work",
+  "3": "Practitioner field guide or experienced forager",
+  "4": "Machine-harvested open data (for example Wikidata); check before relying on it",
+  "5": "Editor draft; citation needed"
+ },
+ "place_type": {
+  "wild": [
+   "habitat",
+   "ecotype"
+  ],
+  "curated": [
+   "garden-botanical",
+   "garden-arboretum",
+   "garden",
+   "campus",
+   "monastery",
+   "historic-estate",
+   "farm",
+   "orchard",
+   "community-garden",
+   "nature-center",
+   "reserve"
+  ],
+  "legacy": [
+   "abandoned-garden",
+   "old-orchard",
+   "homestead",
+   "cemetery",
+   "mill-or-furnace-site"
+  ],
+  "collection": [
+   "collection-herbarium",
+   "collection-fungarium",
+   "collection-entomology",
+   "collection-geology",
+   "collection-institution",
+   "collection-collection",
+   "seed-bank"
+  ],
+  "geological": [
+   "mine-or-occurrence",
+   "quarry",
+   "type-locality",
+   "fossil-locality",
+   "gravel-bar"
+  ],
+  "exchange": [
+   "seed-library",
+   "seed-swap",
+   "nursery"
+  ]
+ },
+ "evidence_type": [
+  "specimen",
+  "observation",
+  "inventory",
+  "literature",
+  "ethnographic-record",
+  "oral-video",
+  "machine-harvested"
+ ],
+ "claim_strength": {
+  "d": "Direct: stated for this species",
+  "i": "Inherited: stated for a group it belongs to",
+  "p": "Pattern: shared by many group members; awaiting review",
+  "w": "Wikidata statement"
+ },
+ "access": [
+  "public-land-rules",
+  "permission-needed",
+  "permit-required",
+  "license-required",
+  "protected-species",
+  "no-collecting",
+  "invasive-do-not-spread",
+  "archaeological-leave-in-place",
+  "culturally-sensitive"
+ ],
+ "relation": [
+  "deadly-lookalike",
+  "lookalike",
+  "substitute",
+  "host",
+  "substrate",
+  "contains",
+  "occurs-in",
+  "transfer-rule"
+ ],
+ "time": [
+  "month",
+  "historical-record",
+  "geologic-age",
+  "cultural-period"
+ ],
+ "labels": {
+  "use": "Use",
+  "use/food": "Food",
+  "use/material": "Material",
+  "use/medicine-ethnographic": "Recorded medicine",
+  "use/psychoactive": "Psychoactive",
+  "use/ritual-myth": "Ritual and belief",
+  "use/regalia": "Regalia and adornment",
+  "use/poison": "Poison",
+  "use/form": "Made things",
+  "use/fodder": "Fodder",
+  "use/ecological": "Ecological role",
+  "use/collecting-hobby": "Collecting",
+  "use/propagation": "Propagation",
+  "use/smoking-mixture": "Smoking mixture",
+  "use/ornamental": "Ornamental",
+  "use/food/greens": "Greens",
+  "use/food/shoots": "Shoots",
+  "use/food/roots-tubers": "Roots and tubers",
+  "use/food/fruit": "Fruit",
+  "use/food/nuts-seeds": "Nuts and seeds",
+  "use/food/flowers": "Flowers",
+  "use/food/sap-syrup": "Sap, syrup and sweetener",
+  "use/food/beverage-tea": "Drink or tea",
+  "use/food/flour-starch": "Flour and starch",
+  "use/food/oil-fat": "Oil and fat",
+  "use/food/spice-flavoring": "Spice and flavoring",
+  "use/food/protein": "Meat and protein",
+  "use/food/famine-food": "Famine food",
+  "use/food/emergency-only": "Emergency food only",
+  "use/food/fungus": "Edible fungus",
+  "use/material/wood": "Wood",
+  "use/material/fiber": "Fiber",
+  "use/material/bark": "Bark",
+  "use/material/resin-pitch": "Resin and pitch",
+  "use/material/dye-pigment": "Dye and pigment",
+  "use/material/soap-saponin": "Soap",
+  "use/material/fire": "Fire",
+  "use/material/hide-bone-sinew": "Hide, bone and sinew",
+  "use/material/lithic": "Stone tools",
+  "use/material/ceramic-clay": "Clay and pottery",
+  "use/material/lapidary-gem": "Gem and lapidary",
+  "use/material/ore-metal": "Ore and metal",
+  "use/material/tool": "Tools",
+  "use/material/craft": "Crafts",
+  "use/material/pesticide-repellent": "Pesticide or repellent",
+  "use/medicine-ethnographic/respiratory": "Breathing and colds",
+  "use/medicine-ethnographic/gastrointestinal": "Stomach and bowel",
+  "use/medicine-ethnographic/skin-wound": "Skin and wounds",
+  "use/medicine-ethnographic/pain-fever": "Pain and fever",
+  "use/medicine-ethnographic/reproductive": "Reproductive and women's health",
+  "use/medicine-ethnographic/pediatric": "Children",
+  "use/medicine-ethnographic/urinary-kidney": "Kidney and urinary",
+  "use/medicine-ethnographic/heart-blood": "Heart and blood",
+  "use/medicine-ethnographic/eye-ear-mouth": "Eye, ear and mouth",
+  "use/medicine-ethnographic/nervous-mental": "Nerves and mind",
+  "use/medicine-ethnographic/tonic-general": "Tonic and general",
+  "use/medicine-ethnographic/antidote-snakebite": "Antidote and snakebite",
+  "use/medicine-ethnographic/veterinary": "Animal medicine",
+  "use/ritual-myth/ceremonial-medicine": "Ceremonial medicine",
+  "use/ritual-myth/witchcraft-protection": "Protection from witchcraft",
+  "use/ritual-myth/hunting-gambling-luck": "Hunting and gambling luck",
+  "use/regalia/body-paint": "Body paint",
+  "use/poison/recorded-poison": "Recorded as poison",
+  "use/poison/fish": "Fish poison",
+  "use/poison/arrow": "Arrow poison",
+  "use/poison/predator": "Predator poison",
+  "use/poison/insect": "Insect poison",
+  "use/collecting-hobby/type-locality-mineral": "Type-locality mineral",
+  "use/collecting-hobby/fossil-hunting": "Fossil hunting",
+  "use/collecting-hobby/specimen": "Specimen collecting",
+  "hazard": "Hazard",
+  "hazard/deadly": "Deadly",
+  "hazard/has-deadly-lookalike": "Has a deadly lookalike",
+  "hazard/toxic-part": "Poisonous part",
+  "hazard/toxic-raw": "Poisonous raw",
+  "hazard/cumulative-toxin": "Harmful over time",
+  "hazard/allergen": "Allergen",
+  "hazard/parasite": "Parasites",
+  "hazard/contaminant-accumulator": "Takes up pollutants",
+  "hazard/legal-restriction": "License or season rules",
+  "hazard/collecting-restriction": "Collecting rules",
+  "hazard/caution": "Use caution",
+  "processing/boil-discard-water": "Boil and discard the water",
+  "processing/leach": "Leach",
+  "processing/ret": "Ret (soak to free fibers)",
+  "processing/knap": "Knap",
+  "use/form/hunting-war": "Hunting and war",
+  "use/form/fishing": "Fishing",
+  "use/form/textile": "Textiles and sewing",
+  "use/form/container-cooking": "Containers and cooking",
+  "use/form/shelter-transport": "Shelter and transport",
+  "use/form/fire-light": "Fire and light",
+  "use/form/music": "Music",
+  "use/form/adornment": "Adornment",
+  "use/form/games": "Games",
+  "use/form/ritual-tool": "Ritual objects",
+  "use/form/hide-butchery": "Hide work and butchery",
+  "use/form/cultivation": "Cultivation",
+  "use/form/hunting-war/bow": "Bow",
+  "use/form/hunting-war/arrow": "Arrow shaft",
+  "use/form/hunting-war/arrow-point": "Arrow or dart point",
+  "use/form/hunting-war/fletching": "Fletching",
+  "use/form/hunting-war/spear-thrower": "Spear-thrower (atlatl)",
+  "use/form/hunting-war/spear": "Spear or lance",
+  "use/form/hunting-war/harpoon": "Harpoon",
+  "use/form/hunting-war/club": "Club",
+  "use/form/hunting-war/sling-bola": "Sling or bola",
+  "use/form/hunting-war/blowgun": "Blowgun and darts",
+  "use/form/hunting-war/shield": "Shield",
+  "use/form/hunting-war/armor": "Armor",
+  "use/form/hunting-war/helmet": "Helmet",
+  "use/form/hunting-war/trap-snare": "Trap or snare",
+  "use/form/hunting-war/bird-lime": "Bird lime or decoy",
+  "use/form/fishing/weir": "Fish weir",
+  "use/form/fishing/fish-trap": "Fish trap",
+  "use/form/fishing/net": "Net",
+  "use/form/fishing/fishhook": "Fishhook or gorge",
+  "use/form/fishing/fish-spear": "Fish spear or leister",
+  "use/form/fishing/line-float-sinker": "Line, float or sinker",
+  "use/form/textile/needle": "Needle",
+  "use/form/textile/awl": "Awl or punch",
+  "use/form/textile/thread": "Thread or sewing cord",
+  "use/form/textile/spindle-loom": "Spindle or loom",
+  "use/form/textile/mat": "Mat",
+  "use/form/textile/basket": "Basket",
+  "use/form/textile/bag": "Bag or pouch",
+  "use/form/textile/footwear": "Footwear",
+  "use/form/textile/clothing": "Clothing",
+  "use/form/textile/blanket": "Blanket or bedding",
+  "use/form/container-cooking/bowl-vessel": "Bowl or vessel",
+  "use/form/container-cooking/spoon-ladle": "Spoon or ladle",
+  "use/form/container-cooking/mortar": "Mortar and pestle",
+  "use/form/container-cooking/grinding-stone": "Grinding stone",
+  "use/form/container-cooking/pottery": "Pottery",
+  "use/form/container-cooking/drying-smoking": "Drying or smoking rack",
+  "use/form/container-cooking/pit-oven": "Pit oven or roasting pit",
+  "use/form/shelter-transport/house-frame": "House frame",
+  "use/form/shelter-transport/roofing": "Roofing or covering",
+  "use/form/shelter-transport/canoe": "Canoe or boat",
+  "use/form/shelter-transport/paddle": "Paddle or oar",
+  "use/form/shelter-transport/snowshoe-sled": "Snowshoe or sled",
+  "use/form/shelter-transport/cradleboard": "Cradleboard",
+  "use/form/fire-light/fire-drill": "Fire drill or hearth",
+  "use/form/fire-light/torch-lamp": "Torch or lamp",
+  "use/form/music/drum": "Drum or drumstick",
+  "use/form/music/rattle": "Rattle",
+  "use/form/music/flute-whistle": "Flute or whistle",
+  "use/form/music/rasp-bullroarer": "Rasp or bullroarer",
+  "use/form/music/string-instrument": "String instrument",
+  "use/form/music/horn-trumpet": "Horn or trumpet",
+  "use/form/adornment/headdress": "Headdress or hat",
+  "use/form/adornment/beads-jewelry": "Beads or jewelry",
+  "use/form/adornment/comb": "Comb or hair ornament",
+  "use/form/adornment/mask": "Mask",
+  "use/form/adornment/paint-tattoo": "Body paint or tattoo",
+  "use/form/games/game-piece": "Game piece or dice",
+  "use/form/games/ball-stick": "Ball or game stick",
+  "use/form/games/toy-doll": "Toy or doll",
+  "use/form/ritual-tool/pipe": "Pipe",
+  "use/form/ritual-tool/prayer-stick": "Prayer stick or offering",
+  "use/form/hide-butchery/skinning-knife": "Knife or cutting tool",
+  "use/form/hide-butchery/scraper-flesher": "Scraper or flesher",
+  "use/form/hide-butchery/tanning": "Hide tanning",
+  "use/form/hide-butchery/butchery": "Butchery",
+  "use/form/cultivation/digging-stick-hoe": "Digging stick or hoe",
+  "use/form/cultivation/storage": "Storage pit or granary",
+  "chem": "Chemistry (compound classes found)"
+ },
+ "chem": {
+  "_about": "Natural-product pathway and class (NPClassifier), from LOTUS. Shows what has been found in the organism, not that it is safe, active or present in useful amounts."
+ }
+}

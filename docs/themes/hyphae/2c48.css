@@ -1,0 +1,6 @@
+/* Cartographer: an old survey sheet */
+:root { --paper: #f4ead2; --ink: #2d2416; --rule: #cbb98f; --link: #6b3e12; --visited: #4a3a1a; --warn: #8a1c12; }
+html { background: #d9c89e repeating-linear-gradient(0deg, transparent 0 39px, rgba(80,60,30,.15) 39px 40px),
+  repeating-linear-gradient(90deg, transparent 0 39px, rgba(80,60,30,.15) 39px 40px) !important; }
+body { background: var(--paper) !important; border: 3px double #6b3e12; }
+h1 { font-variant: small-caps; letter-spacing: .12em; }

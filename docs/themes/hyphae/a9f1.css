@@ -1,0 +1,6 @@
+/* Fly agaric: red cap, white warts */
+:root { --paper: #fffaf3; --ink: #2a0d08; --rule: #e8b9ae; --link: #b3160b; --visited: #7a2a12; --warn: #7a0000; }
+html { background: #c8180c radial-gradient(circle at 20% 30%, #fff8ec 0 6px, transparent 7px) 0 0/58px 58px,
+  radial-gradient(circle at 70% 75%, #fff8ec 0 4px, transparent 5px) 0 0/58px 58px #c8180c !important; }
+body { background: var(--paper) !important; }
+h1 { color: #b3160b; }

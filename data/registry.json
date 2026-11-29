@@ -1,0 +1,596 @@
+[
+ {
+  "name": "iNaturalist",
+  "kind": "observations",
+  "covers": "Species observations, photos, places",
+  "access": "open-api",
+  "license": "CC per record",
+  "url": "https://www.inaturalist.org",
+  "status": "integrated"
+ },
+ {
+  "name": "GBIF occurrences",
+  "kind": "specimens",
+  "covers": "Herbarium, fungarium and museum specimens; also iNat research-grade",
+  "access": "open-api",
+  "license": "CC0/CC-BY/CC-BY-NC per dataset",
+  "url": "https://www.gbif.org",
+  "status": "integrated"
+ },
+ {
+  "name": "GBIF GRSciColl",
+  "kind": "places",
+  "covers": "Registry of natural history collections and institutions",
+  "access": "open-api",
+  "license": "CC0",
+  "url": "https://www.gbif.org/grscicoll",
+  "status": "integrated"
+ },
+ {
+  "name": "iDigBio",
+  "kind": "specimens",
+  "covers": "US specimen records; its old API was retired and the data is now served through GBIF",
+  "access": "open-api",
+  "license": "per record",
+  "url": "https://idigbio.gbif.us",
+  "status": "planned"
+ },
+ {
+  "name": "Mid-Atlantic Herbaria portal",
+  "kind": "specimens",
+  "covers": "Specimens and checklists from mid-Atlantic herbaria (Symbiota)",
+  "access": "web",
+  "license": "per collection",
+  "url": "https://midatlanticherbaria.org/portal/",
+  "status": "planned"
+ },
+ {
+  "name": "MyCoPortal",
+  "kind": "specimens",
+  "covers": "North American fungarium specimens (Symbiota)",
+  "access": "web",
+  "license": "per collection",
+  "url": "https://www.mycoportal.org",
+  "status": "planned"
+ },
+ {
+  "name": "Mushroom Observer",
+  "kind": "observations",
+  "covers": "Fungus observations with vouchers",
+  "access": "open-api",
+  "license": "CC per record",
+  "url": "https://mushroomobserver.org",
+  "status": "planned"
+ },
+ {
+  "name": "BugGuide",
+  "kind": "observations",
+  "covers": "Insect and arthropod identification and records for North America",
+  "access": "web",
+  "license": "per image",
+  "url": "https://bugguide.net",
+  "status": "manual"
+ },
+ {
+  "name": "Index Herbariorum",
+  "kind": "places",
+  "covers": "World directory of herbaria and fungaria (NYBG)",
+  "access": "open-api",
+  "license": "open",
+  "url": "https://sweetgum.nybg.org/science/ih/",
+  "status": "planned"
+ },
+ {
+  "name": "Plants of the World Online / WCVP",
+  "kind": "checklists",
+  "covers": "Accepted plant names and native ranges (Kew)",
+  "access": "download",
+  "license": "CC-BY",
+  "url": "https://powo.science.kew.org",
+  "status": "planned"
+ },
+ {
+  "name": "GRIIS",
+  "kind": "checklists",
+  "covers": "Global Register of Introduced and Invasive Species",
+  "access": "download",
+  "license": "CC-BY",
+  "url": "https://griis.org",
+  "status": "planned"
+ },
+ {
+  "name": "USDA PLANTS",
+  "kind": "checklists",
+  "covers": "US plant names, distribution, state noxious-weed lists",
+  "access": "download",
+  "license": "public domain",
+  "url": "https://plants.usda.gov",
+  "status": "planned"
+ },
+ {
+  "name": "NatureServe Explorer",
+  "kind": "checklists",
+  "covers": "Conservation ranks (G/S ranks)",
+  "access": "open-api",
+  "license": "terms of use",
+  "url": "https://explorer.natureserve.org",
+  "status": "planned"
+ },
+ {
+  "name": "NJ Natural Heritage Program",
+  "kind": "checklists",
+  "covers": "NJ rare plant and animal lists",
+  "access": "download",
+  "license": "public",
+  "url": "https://dep.nj.gov/parksandforests/natural-heritage-database/",
+  "status": "planned"
+ },
+ {
+  "name": "Wikidata",
+  "kind": "linked-data",
+  "covers": "Uses, edibility, compounds found in taxon (LOTUS), minerals, places",
+  "access": "open-api",
+  "license": "CC0",
+  "url": "https://www.wikidata.org",
+  "status": "integrated"
+ },
+ {
+  "name": "Moerman, Native American Ethnobotany (1998)",
+  "kind": "ethnography",
+  "covers": "44,691 recorded uses of 4,029 plants by 291 societies",
+  "access": "book",
+  "license": "copyright; facts extracted",
+  "url": "",
+  "status": "integrated"
+ },
+ {
+  "name": "Native American Ethnobotany Database (BRIT)",
+  "kind": "ethnography",
+  "covers": "Online version of Moerman's data",
+  "access": "web",
+  "license": "terms of use",
+  "url": "http://naeb.brit.org",
+  "status": "blocked-here"
+ },
+ {
+  "name": "Dr. Duke's Phytochemical and Ethnobotanical Databases",
+  "kind": "chemistry",
+  "covers": "Plant chemicals, activities and ethnobotanical uses (USDA)",
+  "access": "download",
+  "license": "public domain",
+  "url": "https://phytochem.nal.usda.gov",
+  "status": "planned"
+ },
+ {
+  "name": "PubChem",
+  "kind": "chemistry",
+  "covers": "Compound identities and toxicity",
+  "access": "open-api",
+  "license": "public domain",
+  "url": "https://pubchem.ncbi.nlm.nih.gov",
+  "status": "planned"
+ },
+ {
+  "name": "Purdue Famine Foods",
+  "kind": "ethnography",
+  "covers": "Plants eaten in times of famine (R. Freedman)",
+  "access": "web",
+  "license": "copyright",
+  "url": "https://hort.purdue.edu/newcrop/faminefoods/",
+  "status": "planned"
+ },
+ {
+  "name": "Plants For A Future",
+  "kind": "literature",
+  "covers": "Edible and useful plant database",
+  "access": "web",
+  "license": "copyright",
+  "url": "https://pfaf.org",
+  "status": "manual"
+ },
+ {
+  "name": "Jongema, List of edible insects of the world",
+  "kind": "literature",
+  "covers": "Recorded edible insect species (Wageningen University)",
+  "access": "download",
+  "license": "open",
+  "url": "https://www.wur.nl",
+  "status": "planned"
+ },
+ {
+  "name": "eHRAF World Cultures",
+  "kind": "ethnography",
+  "covers": "Indexed ethnographies (Yale HRAF)",
+  "access": "subscription",
+  "license": "subscription",
+  "url": "https://ehrafworldcultures.yale.edu",
+  "status": "manual"
+ },
+ {
+  "name": "paleoforaging.com",
+  "kind": "community",
+  "covers": "Texas forager; reference list of primary ethnographic sources",
+  "access": "web",
+  "license": "copyright",
+  "url": "https://paleoforaging.com",
+  "status": "integrated"
+ },
+ {
+  "name": "Biodiversity Heritage Library",
+  "kind": "literature",
+  "covers": "Digitized historical natural history literature",
+  "access": "open-api (free key)",
+  "license": "public domain/CC",
+  "url": "https://www.biodiversitylibrary.org",
+  "status": "planned"
+ },
+ {
+  "name": "Internet Archive",
+  "kind": "literature",
+  "covers": "Public-domain books and ethnographic reports",
+  "access": "open-api",
+  "license": "varies",
+  "url": "https://archive.org",
+  "status": "planned"
+ },
+ {
+  "name": "HathiTrust",
+  "kind": "literature",
+  "covers": "Digitized library holdings; full text for public-domain works",
+  "access": "open-api",
+  "license": "varies",
+  "url": "https://www.hathitrust.org",
+  "status": "planned"
+ },
+ {
+  "name": "OpenAlex",
+  "kind": "literature",
+  "covers": "Index of scholarly works with open-access links",
+  "access": "open-api",
+  "license": "CC0",
+  "url": "https://openalex.org",
+  "status": "planned"
+ },
+ {
+  "name": "Unpaywall",
+  "kind": "literature",
+  "covers": "Finds legal open-access copies of papers by DOI",
+  "access": "open-api",
+  "license": "CC0",
+  "url": "https://unpaywall.org",
+  "status": "planned"
+ },
+ {
+  "name": "CORE",
+  "kind": "literature",
+  "covers": "Open-access research papers from repositories",
+  "access": "open-api",
+  "license": "varies",
+  "url": "https://core.ac.uk",
+  "status": "planned"
+ },
+ {
+  "name": "PubMed Central",
+  "kind": "literature",
+  "covers": "Open-access biomedical and life-science papers",
+  "access": "open-api",
+  "license": "varies",
+  "url": "https://www.ncbi.nlm.nih.gov/pmc/",
+  "status": "planned"
+ },
+ {
+  "name": "Smithsonian BAE reports",
+  "kind": "literature",
+  "covers": "Bureau of American Ethnology annual reports and bulletins (public domain)",
+  "access": "web",
+  "license": "public domain",
+  "url": "https://repository.si.edu",
+  "status": "planned"
+ },
+ {
+  "name": "Editor's local library (Calibre)",
+  "kind": "literature",
+  "covers": "556 relevant titles indexed; facts extracted with page numbers",
+  "access": "local",
+  "license": "personal copies; not hosted",
+  "url": "",
+  "status": "integrated"
+ },
+ {
+  "name": "Mindat",
+  "kind": "geology",
+  "covers": "Minerals, localities, type localities, photos",
+  "access": "needs-key",
+  "license": "terms of use",
+  "url": "https://www.mindat.org",
+  "status": "planned"
+ },
+ {
+  "name": "OpenMindat",
+  "kind": "geology",
+  "covers": "Open data service for Mindat (API)",
+  "access": "needs-key",
+  "license": "CC-BY-NC-SA",
+  "url": "https://www.mindat.org/a/openmindat",
+  "status": "planned"
+ },
+ {
+  "name": "USGS MRDS",
+  "kind": "geology",
+  "covers": "Mines, prospects and mineral occurrences with commodities",
+  "access": "open-api",
+  "license": "public domain",
+  "url": "https://mrdata.usgs.gov/mrds/",
+  "status": "integrated"
+ },
+ {
+  "name": "Paleobiology Database",
+  "kind": "geology",
+  "covers": "Fossil collections and occurrences",
+  "access": "open-api",
+  "license": "CC-BY",
+  "url": "https://paleobiodb.org",
+  "status": "integrated"
+ },
+ {
+  "name": "Macrostrat",
+  "kind": "geology",
+  "covers": "Geologic units and lithologies at any point",
+  "access": "open-api",
+  "license": "CC-BY",
+  "url": "https://macrostrat.org",
+  "status": "planned"
+ },
+ {
+  "name": "NJ Geological and Water Survey",
+  "kind": "geology",
+  "covers": "State geologic maps and GIS data",
+  "access": "download",
+  "license": "public",
+  "url": "https://dep.nj.gov/njgws/",
+  "status": "planned"
+ },
+ {
+  "name": "OpenStreetMap (Overpass)",
+  "kind": "places",
+  "covers": "Orchards, gardens, community gardens, fruit trees, quarries, cemeteries",
+  "access": "open-api",
+  "license": "ODbL",
+  "url": "https://www.openstreetmap.org",
+  "status": "integrated"
+ },
+ {
+  "name": "Falling Fruit",
+  "kind": "places",
+  "covers": "Crowd-mapped urban foraging locations",
+  "access": "needs-key",
+  "license": "CC-BY-SA (data)",
+  "url": "https://fallingfruit.org",
+  "status": "needs-key"
+ },
+ {
+  "name": "BGCI GardenSearch / PlantSearch",
+  "kind": "places",
+  "covers": "Botanic gardens worldwide and the taxa they hold",
+  "access": "web",
+  "license": "terms of use",
+  "url": "https://www.bgci.org",
+  "status": "planned"
+ },
+ {
+  "name": "Wikidata places",
+  "kind": "places",
+  "covers": "Botanical gardens, arboreta, historic estates, monasteries, farms",
+  "access": "open-api",
+  "license": "CC0",
+  "url": "https://www.wikidata.org",
+  "status": "integrated"
+ },
+ {
+  "name": "Decay Atlas",
+  "kind": "places",
+  "covers": "Abandoned and legacy sites (editor's own project)",
+  "access": "local",
+  "license": "own data",
+  "url": "https://myceliation.github.io/vap/",
+  "status": "planned"
+ },
+ {
+  "name": "The American Chestnut Foundation",
+  "kind": "exchange",
+  "covers": "Chapter nut and seedling distributions",
+  "access": "web",
+  "license": "",
+  "url": "https://tacf.org",
+  "status": "integrated"
+ },
+ {
+  "name": "The Ecotype Project",
+  "kind": "exchange",
+  "covers": "Ecotypic native seed in Ecoregion 59",
+  "access": "web",
+  "license": "",
+  "url": "https://ctnofa.org",
+  "status": "integrated"
+ },
+ {
+  "name": "Wild Ones",
+  "kind": "exchange",
+  "covers": "Native plant chapters, seed swaps",
+  "access": "web",
+  "license": "",
+  "url": "https://wildones.org",
+  "status": "integrated"
+ },
+ {
+  "name": "Native Plant Society of New Jersey",
+  "kind": "exchange",
+  "covers": "NJ native plant society",
+  "access": "web",
+  "license": "",
+  "url": "https://npsnj.org",
+  "status": "integrated"
+ },
+ {
+  "name": "LOTUS natural products",
+  "kind": "chemistry",
+  "covers": "Compounds found in each organism, with the study that found them and a chemical class",
+  "access": "bulk-download",
+  "license": "CC0",
+  "url": "https://doi.org/10.5281/zenodo.19360665",
+  "status": "integrated"
+ },
+ {
+  "name": "USDA SR28 (SR Legacy)",
+  "kind": "nutrition",
+  "covers": "Nutrients per 100 g, with scientific names; includes American Indian and Alaska Native foods and game",
+  "access": "bulk-download",
+  "license": "Public domain",
+  "url": "https://fdc.nal.usda.gov/",
+  "status": "integrated"
+ },
+ {
+  "name": "USDA FoodData Central API",
+  "kind": "nutrition",
+  "covers": "Search and detail for all USDA food data",
+  "access": "needs-key (api.data.gov)",
+  "license": "Public domain",
+  "url": "https://fdc.nal.usda.gov/api-guide",
+  "status": "planned"
+ },
+ {
+  "name": "Smithsonian Open Access",
+  "kind": "museum",
+  "covers": "3 million+ object records, many with images; EDAN data through api.si.edu",
+  "access": "needs-key (api.data.gov)",
+  "license": "CC0 for open-access records",
+  "url": "https://www.si.edu/openaccess/devtools",
+  "status": "integrated"
+ },
+ {
+  "name": "National Park Service API",
+  "kind": "places",
+  "covers": "Parks, places, things to do, alerts",
+  "access": "needs-key (api.data.gov)",
+  "license": "Public domain",
+  "url": "https://www.nps.gov/subjects/developer/",
+  "status": "planned"
+ },
+ {
+  "name": "Native Land Digital",
+  "kind": "territories",
+  "covers": "Indigenous territories, languages and treaties as map areas",
+  "access": "needs-key",
+  "license": "See terms",
+  "url": "https://native-land.ca/resources/api-docs/",
+  "status": "planned"
+ },
+ {
+  "name": "DPLA",
+  "kind": "library",
+  "covers": "Records from U.S. libraries, archives and museums",
+  "access": "needs-key",
+  "license": "CC0 metadata",
+  "url": "https://pro.dp.la/developers",
+  "status": "planned"
+ },
+ {
+  "name": "Europeana",
+  "kind": "library",
+  "covers": "Records from European museums and archives",
+  "access": "needs-key",
+  "license": "CC0 metadata",
+  "url": "https://pro.europeana.eu/page/apis",
+  "status": "planned"
+ },
+ {
+  "name": "Trove",
+  "kind": "library",
+  "covers": "Australian books, newspapers, pictures",
+  "access": "needs-key",
+  "license": "Varies",
+  "url": "https://trove.nla.gov.au/about/create-something/using-api",
+  "status": "planned"
+ },
+ {
+  "name": "Protected Planet (WDPA)",
+  "kind": "places",
+  "covers": "World protected areas",
+  "access": "needs-key",
+  "license": "Non-commercial",
+  "url": "https://api.protectedplanet.net/",
+  "status": "planned"
+ },
+ {
+  "name": "GBIF occurrence downloads",
+  "kind": "observations",
+  "covers": "Bulk occurrence files with a DOI",
+  "access": "needs-account",
+  "license": "CC per dataset",
+  "url": "https://techdocs.gbif.org/en/data-use/api-downloads",
+  "status": "planned"
+ },
+ {
+  "name": "Global Biotic Interactions (GloBI)",
+  "kind": "interactions",
+  "covers": "Who eats, hosts or parasitizes whom",
+  "access": "open-api",
+  "license": "CC per dataset",
+  "url": "https://www.globalbioticinteractions.org/",
+  "status": "planned"
+ },
+ {
+  "name": "USA National Phenology Network",
+  "kind": "phenology",
+  "covers": "Leaf-out, flowering and fruiting records",
+  "access": "open-api",
+  "license": "Public domain",
+  "url": "https://www.usanpn.org/data",
+  "status": "planned"
+ },
+ {
+  "name": "Consortium of Lichen Herbaria",
+  "kind": "specimens",
+  "covers": "Lichen specimen records (Symbiota)",
+  "access": "open-download",
+  "license": "CC per record",
+  "url": "https://lichenportal.org/",
+  "status": "planned"
+ },
+ {
+  "name": "Open Context",
+  "kind": "archaeology",
+  "covers": "Published archaeological data, including DINAA site summaries at coarse resolution",
+  "access": "open-api",
+  "license": "CC per project",
+  "url": "https://opencontext.org/",
+  "status": "planned"
+ },
+ {
+  "name": "Library of Congress and Chronicling America",
+  "kind": "library",
+  "covers": "Historic newspapers, maps and photos",
+  "access": "open-api",
+  "license": "Varies; much public domain",
+  "url": "https://www.loc.gov/apis/",
+  "status": "planned"
+ },
+ {
+  "name": "USGS topoView historical topographic maps",
+  "kind": "maps",
+  "covers": "Scanned topographic maps from 1884 on",
+  "access": "open-download",
+  "license": "Public domain",
+  "url": "https://ngmdb.usgs.gov/topoview/",
+  "status": "planned"
+ },
+ {
+  "name": "Wikipedia (MediaWiki API)",
+  "kind": "reference",
+  "covers": "Article summaries and lists, such as lists of poisonous or edible plants",
+  "access": "open-api",
+  "license": "CC BY-SA",
+  "url": "https://www.mediawiki.org/wiki/API:Main_page",
+  "status": "planned"
+ }
+]

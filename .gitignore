@@ -1,0 +1,12 @@
+tools/keys.json
+__pycache__/
+*.pyc
+dist/
+android/app/src/main/assets/index.html
+android/.gradle/
+android/app/build/
+android/build/
+data/lotus/
+data/texts/
+data/usda/
+data/regions/*/gbif_*.zip

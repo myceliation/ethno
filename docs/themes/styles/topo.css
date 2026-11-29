@@ -1,0 +1,9 @@
+/* Topographic: the USGS quadrangle palette. Cream paper, brown contours, blue water, green vegetation, black culture. */
+:root { --paper: #f6f1e1; --ink: #1d1a14; --rule: #b98c5a; --link: #1f5fa8; --visited: #4b3f8a; --warn: #b3261e; }
+html { background: #efe7cf url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cg fill='none' stroke='%23b98c5a' stroke-opacity='.45' stroke-width='.9'%3E%3Cpath d='M-10 60 C40 30 90 90 140 55 S210 40 240 70'/%3E%3Cpath d='M-10 80 C40 52 90 112 140 78 S210 62 240 92'/%3E%3Cpath d='M-10 100 C45 76 95 132 145 101 S212 86 240 114' stroke-width='1.6'/%3E%3Cpath d='M-10 122 C48 100 98 152 148 124 S214 110 240 136'/%3E%3Cpath d='M-10 144 C50 124 100 172 150 147 S215 134 240 158'/%3E%3C/g%3E%3C/svg%3E") !important; }
+body { background: var(--paper) !important; box-shadow: 0 0 0 1px #d8c9a3; }
+h1, h2 { color: #7a4a1d; } h2 { border-bottom-color: #b98c5a; }
+.tag { border-color: #6c9a4c; color: #2f5a1f; background: #f1f5e6; } .tag.hz { border-color: #b3261e; color: #b3261e; background: #fff; }
+.chip[aria-pressed=true] { background: #1f5fa8; border-color: #1f5fa8; }
+.xbtn { background: #1f5fa8; border-color: #1f5fa8; } .xbtn.ghost { color: #1f5fa8 !important; }
+.leaflet-tile-pane { filter: sepia(.25) saturate(.9); }

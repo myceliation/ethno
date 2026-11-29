@@ -1,0 +1,13 @@
+/* Night (red light): keeps your eyes dark-adapted, as in astronomy and hunting apps.
+   Rod cells barely respond to deep red, so dim red light does not undo night vision.
+   Black ground also saves battery on OLED phone screens. Turn screen brightness down too. */
+:root { --paper: #000000; --ink: #b3120a; --rule: #3a0805; --link: #e0281c; --visited: #a01a10; --warn: #ff3b2f; }
+html, body { background: #000 !important; color: #b3120a !important; }
+*, *::before, *::after { color: inherit; border-color: #3a0805 !important; box-shadow: none !important; text-shadow: none !important; }
+a { color: #e0281c !important; }
+input, select, button, .chip, .tag, .xbtn, .seg button, .xcard, .xside, .xapp, .xstatus, .xlist button, figure, table, th, td { background: #000 !important; color: #b3120a !important; }
+.chip[aria-pressed=true], .seg button[aria-pressed=true] { background: #3a0805 !important; color: #ff4a3d !important; }
+img { filter: grayscale(1) brightness(.35) sepia(1) hue-rotate(-50deg) saturate(6); }
+.leaflet-tile-pane { filter: grayscale(1) invert(1) brightness(.45) sepia(1) hue-rotate(-50deg) saturate(8) contrast(1.2); }
+.leaflet-overlay-pane, .leaflet-marker-pane { filter: grayscale(1) sepia(1) hue-rotate(-50deg) saturate(8); }
+.leaflet-control-zoom a, .leaflet-control-attribution { background: #000 !important; color: #b3120a !important; }

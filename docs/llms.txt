@@ -1,0 +1,22 @@
+# Ethno
+
+> Free, offline-first index of plants, fungi, animals, minerals, rocks and fossils in a region: recorded uses, places, seasons, peoples, sources and hazards. Regions: New Jersey, Pennsylvania. Static site; data in JSON, one folder per region under data/; code and compiled data under the Viral Public License.
+
+## For agents
+
+- [Blueprint](agents/BLUEPRINT.md): architecture, file map, data formats, build rules, how to reuse or extend
+- [Current state](agents/STATE.md): counts, sizes and build date, rewritten on every build
+- [Design](wiki/design.md): the model behind the data
+
+## Data
+
+- [Regions](data/regions.json); each region's files are in data/<region id>/
+- [Entries](data/us-nj/entries.json): one record per species or material, with tags, sources and pages
+- [Places](data/us-nj/places.json): collections, gardens, fossil localities, mines
+- [Topic lists](data/us-nj/topics.json): entries per tag, grouped by family
+- [Metadata](data/us-nj/meta.json): sources, rules, patterns, vocabulary, forms, methods, registry
+- [Vocabulary](agents/facets.json) and [forms](agents/forms.json)
+
+## Source code
+
+- Repository: https://github.com/myceliation/ethno (see AGENTS.md at the root)

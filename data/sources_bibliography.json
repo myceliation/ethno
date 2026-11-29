@@ -1,0 +1,1370 @@
+[
+ {
+  "id": "pf:0",
+  "author": "Augenbraum, H. & Cabeza de Vaca, Á. N.",
+  "year": 2013,
+  "title": "Narrative of the Narváez expedition",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:1",
+  "author": "Baegert, J. J.",
+  "year": 1979,
+  "title": "Observations in Lower California",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:2",
+  "author": "Bandelier, A. F.",
+  "year": 1890,
+  "title": "Final report of investigations among the Indians of the southwestern United States, carried on mainly in the years from 1880 to 1885",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:3",
+  "author": "Banks, W. H.",
+  "year": 1953,
+  "title": "Ethnobotany of the Cherokee Indians",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": true,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:4",
+  "author": "Banta, S. E.",
+  "year": 1911,
+  "title": "Buckelew the Indian Captive",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:5",
+  "author": "Barrows, D. P.",
+  "year": 1967,
+  "title": "The ethno-botany of the Coahuilla Indians of Southern California",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:6",
+  "author": "Basso, K. H.",
+  "year": 1970,
+  "title": "The Cibecue Apache",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:7",
+  "author": "Basso, K. H. & Opler, M. E.",
+  "year": 1971,
+  "title": "Apachean culture history and ethnology",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:8",
+  "author": "Battey, T. C.",
+  "year": 1875,
+  "title": "Life and adventures of a Quaker among the Indians",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:9",
+  "author": "Beals, R. L.",
+  "year": 1943,
+  "title": "The aboriginal culture of the Cáhita Indians",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:10",
+  "author": "Bean, J. L. & Saubel, K. S.",
+  "year": 1972,
+  "title": "Temalpakh (from the earth): Cahuilla Indian knowledge and usage of plants",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:11",
+  "author": "Bell, W. H. & Castetter, E. F.",
+  "year": 1941,
+  "title": "The utilization of yucca, sotol, and beargrass by the aborigines in the American Southwest",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:12",
+  "author": "Berlandier, J. L.",
+  "year": 1969,
+  "title": "The Indians of Texas in 1830",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:13",
+  "author": "Blair, E. H.",
+  "year": 1911,
+  "title": "The Indian Tribes of the upper Mississippi valley and region of the Great Lakes",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": true,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:14",
+  "author": "Blankinship, J. W.",
+  "year": 1905,
+  "title": "Native Economic Plants of Montana",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:15",
+  "author": "Bolton, H. E.",
+  "year": 1930,
+  "title": "Anza's California expeditions 4: Font's complete diary of the second Anza expedition",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:16",
+  "author": "Bushnell, D. I., Jr.",
+  "year": 1909,
+  "title": "The Choctaw of Bayou Lacomb, St. Tammany Parish, Louisiana",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": true,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:17",
+  "author": "Carlson, G. G. & Jones, V. H.",
+  "year": 1939,
+  "title": "Some notes on uses of plants by the Comanche Indians",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:18",
+  "author": "Castañeda",
+  "year": 1904,
+  "title": "The journey of Coronado, 1540-1542",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:19",
+  "author": "Castetter, E. F. & Opler, M. E.",
+  "year": 1936,
+  "title": "The ethnobiology of the Chiricahua and Mescalero Apache",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:20",
+  "author": "Castetter, E. F. & Underhill, R. M.",
+  "year": 1935,
+  "title": "The ethnobiology of the Papago Indians",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:21",
+  "author": "Chamberlin, R. V.",
+  "year": 1911,
+  "title": "The ethno-botany of the Gosiute Indians of Utah",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:22",
+  "author": "Chesnut, V. K.",
+  "year": 1902,
+  "title": "Plants used by the Indians of Mendocino County, California",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:23",
+  "author": "Clavijero, F. J.",
+  "year": 1852,
+  "title": "Historia de la Antigua ó Baja California",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:24",
+  "author": "Coville, F. V.",
+  "year": 1892,
+  "title": "The Panamint Indians of California",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:25",
+  "author": "Coville, F. V.",
+  "year": 1897,
+  "title": "Notes on the plants used by the Klamath Indians of Oregon",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:26",
+  "author": "Crown, P. L., Emerson, T. E., Gu, J., Hurst, W. J., Pauketat, T. R. & Ward, T.",
+  "year": 2012,
+  "title": "Ritual Black Drink consumption at Cahokia",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:27",
+  "author": "Dixon, R. B.",
+  "year": 1905,
+  "title": "The Huntington California expedition: the Northern Maidu",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:28",
+  "author": "Dixon, R. B.",
+  "year": 1907,
+  "title": "The Shasta",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:29",
+  "author": "Densmore, F.",
+  "year": 1928,
+  "title": "Uses of plants by the Chippewa Indians",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": true,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:30",
+  "author": "Dodge, R. I.",
+  "year": 1959,
+  "title": "The Plains of the great West and their inhabitants",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:31",
+  "author": "Dutcher, B. H.",
+  "year": 1893,
+  "title": "Piñon gathering among the Panamint Indians",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:32",
+  "author": "Dyer, J. O.",
+  "year": 1917,
+  "title": "The Lake Charles Atakapas, period of 1817 to 1820",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:33",
+  "author": "Ebeling, W.",
+  "year": 1986,
+  "title": "Handbook of Indian Foods and Fibers of Arid America",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:34",
+  "author": "Edwards, A. L. & Bennett, B. C.",
+  "year": 2005,
+  "title": "Diversity of methylxanthine content in Ilex cassine L. and Ilex vomitoria Ait.",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:35",
+  "author": "Elmore, F. H.",
+  "year": 1943,
+  "title": "Ethnobotany of the Navajo",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:36",
+  "author": "Elsasser, A. B.",
+  "year": 1979,
+  "title": "Explorations of Hernando Alarcón in the Lower Colorado River region",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:37",
+  "author": "Felger, R. S. & Moser, M. B.",
+  "year": 1985,
+  "title": "People of the desert and sea: ethnobotany of the Seri Indians",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:38",
+  "author": "Fewkes, J. W.",
+  "year": 1896,
+  "title": "A contribution to ethnobotany",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:39",
+  "author": "Forde, D. C.",
+  "year": 1931,
+  "title": "Ethnography of the Yuma Indians",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:40",
+  "author": "Foster, W. C.",
+  "year": 1998,
+  "title": "The La Salle expedition to Texas: the journal of Henri Joutel, 1684-1687",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:41",
+  "author": "Fowler, C. S.",
+  "year": 1990,
+  "title": "Tule technology: northern Paiute uses of marsh resources in western Nevada",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:42",
+  "author": "Fritz, G. K.",
+  "year": 1993,
+  "title": "Archaeobotanical analysis",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:43",
+  "author": "Garcés, F.",
+  "year": 1900,
+  "title": "On the trail of a Spanish pioneer: the diary and itinerary of Francisco Garcés",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:44",
+  "author": "Gayton, A. H.",
+  "year": 1948,
+  "title": "Yokuts and Western Mono ethnography II",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:45",
+  "author": "Gilmore, M. R.",
+  "year": 1977,
+  "title": "Uses of plants by the Indians of the Missouri river region",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": true,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:46",
+  "author": "Goodrich, J., Lawson, C. & Lawson, V. P.",
+  "year": 1980,
+  "title": "Kashaya Pomo plants",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:47",
+  "author": "Gifford, E. W.",
+  "year": 1931,
+  "title": "The Kamia of Imperial valley",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:48",
+  "author": "Hammett, J. E. & Lawlor, E. J.",
+  "year": 2004,
+  "title": "Paleoethnobotany in California",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:49",
+  "author": "Hart, J. A.",
+  "year": 1979,
+  "title": "The ethnobotany of the Flathead Indians of western Montana",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:50",
+  "author": "Hart, J. A.",
+  "year": 1981,
+  "title": "The ethnobotany of the northern Cheyenne Indians of Montana",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:51",
+  "author": "Hatcher, M. A.",
+  "year": 1927,
+  "title": "Description of the Tejas or Asinai Indians, 1671-1722 (parts I-IV)",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:52",
+  "author": "Heintzelman, S. P.",
+  "year": 1853,
+  "title": "Official report of Samuel P. Heintzelman",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:53",
+  "author": "Hellson, J. C. & Gadd, M.",
+  "year": 1974,
+  "title": "Ethnobotany of the Blackfoot Indians",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:54",
+  "author": "Hernández, F.",
+  "year": 1790,
+  "title": "De historia plantarum novae Hispaniae",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:55",
+  "author": "Hough, W.",
+  "year": 1897,
+  "title": "The Hopi in relation to their plant environment",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "edible-insects"
+  ]
+ },
+ {
+  "id": "pf:56",
+  "author": "Hough, W.",
+  "year": 1898,
+  "title": "Environmental interrelations in Arizona",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:57",
+  "author": "Hrdlička, A.",
+  "year": 1908,
+  "title": "Physiological and medical observations among the Indians of southwestern United States and northern Mexico",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:58",
+  "author": "Irwin, C. N.",
+  "year": null,
+  "title": "The Shoshoni Indians of Inyo County, California: the Kerr manuscript",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:59",
+  "author": "Jacknis, I.",
+  "year": 2004,
+  "title": "Notes toward a culinary anthropology of Native California",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:60",
+  "author": "Janzen, D. H. & Martin, P. S.",
+  "year": 1982,
+  "title": "Neotropical anachronisms: the fruits the gomphotheres ate",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:61",
+  "author": "Jones, S. D., Wipff, J. K. & Montgomery, P. M.",
+  "year": 1997,
+  "title": "Vascular plants of Texas",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:62",
+  "author": "Kavanagh, T. W.",
+  "year": 2008,
+  "title": "Comanche ethnography: field notes of E. Adamson Hoebel, Waldo R. Wedel, Gustav G. Carlson, and Robert H. Lowie",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:63",
+  "author": "Kelly, W. H.",
+  "year": 1977,
+  "title": "Cocopa ethnography",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:64",
+  "author": "Kress, M. K. & Hatcher, M. A.",
+  "year": 1931,
+  "title": "Diary of a visit of inspection of the Texas missions made by Fray Gaspar José de Solís in 1767-68",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:65",
+  "author": "Kroeber, T.",
+  "year": 1961,
+  "title": "Ishi in two worlds",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:66",
+  "author": "Kurz, R. F.",
+  "year": 1970,
+  "title": "Journal of Rudolph Friederich Kurz",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:67",
+  "author": "Latorre, D. L. & Latorre, F. A.",
+  "year": 1977,
+  "title": "Plants used by the Mexican Kickapoo Indians",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:68",
+  "author": "La Vere, D.",
+  "year": 2006,
+  "title": "Life among the Texas Indians: the WPA narratives",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:69",
+  "author": "Lewis, D., Jr. & Jordan, A. T.",
+  "year": 2002,
+  "title": "Creek Indian medicine ways",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": true,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:70",
+  "author": "Leighton, A. L.",
+  "year": 1985,
+  "title": "Wild plant use by the Woods Cree (Nihithawak) of east-central Saskatchewan",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": true,
+  "topics": [
+   "edible-insects"
+  ]
+ },
+ {
+  "id": "pf:71",
+  "author": "Lightfoot, K. G. & Parrish, O.",
+  "year": 2009,
+  "title": "California Indians and their environment",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:72",
+  "author": "Mails, T. E.",
+  "year": 1974,
+  "title": "The people called Apache",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:73",
+  "author": "Mason, O. T.",
+  "year": 1904,
+  "title": "Aboriginal American basketry: studies in a textile art without machinery",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:74",
+  "author": "Mayhall, M. P.",
+  "year": 1939,
+  "title": "The Indians of Texas: the Atákapa, the Karankawa, the Tonkawa",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:75",
+  "author": "Mead, G. R.",
+  "year": 1972,
+  "title": "The ethnobotany of the California Indians: a compendium of plants, their users, and their uses",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:76",
+  "author": "Meigs, P.",
+  "year": 1939,
+  "title": "The Kiliwa Indians of Lower California",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:77",
+  "author": "Metzler, S. & Metzler, V.",
+  "year": 1992,
+  "title": "Texas mushrooms: a field guide",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:78",
+  "author": "McClintock, W.",
+  "year": 1909,
+  "title": "Materia medica of the Blackfeet",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:79",
+  "author": "Munson, P. J.",
+  "year": 1981,
+  "title": "Contributions to Osage and Lakota ethnobotany",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:80",
+  "author": "Ohlendorf, S. M., Bigelow, J. M. & Standifer, M. M.",
+  "year": 1980,
+  "title": "Journey to Mexico during the years 1826 to 1834",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:81",
+  "author": "Pérez de Ribas, A.",
+  "year": 1645,
+  "title": "Historia de los triumphos de nuestra Santa Fee",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:82",
+  "author": "Powers, S.",
+  "year": 1877,
+  "title": "Tribes of California",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:83",
+  "author": "Robbins, W. W., Harrington, J. P. & Freire-Marreco, B.",
+  "year": 1916,
+  "title": "Ethnobotany of the Tewa Indians",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:84",
+  "author": "Schenck, S. M. & Gifford, E. W.",
+  "year": 1952,
+  "title": "Karok ethnobotany",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:85",
+  "author": "Schultes, R. E.",
+  "year": 1937,
+  "title": "Peyote and plants used in the peyote ceremony",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:86",
+  "author": "Shinn, G. H.",
+  "year": 1941,
+  "title": "Shoshonean days",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:87",
+  "author": "Smith, A. M.",
+  "year": 1974,
+  "title": "Ethnography of the Northern Utes",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:88",
+  "author": "Smith, H. H.",
+  "year": 1923,
+  "title": "Ethnobotany of the Menomini Indians",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": true,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:89",
+  "author": "Smith, H. H.",
+  "year": 1932,
+  "title": "Ethnobotany of the Ojibwe Indians",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": true,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:90",
+  "author": "Swanton, J. R.",
+  "year": 1996,
+  "title": "Source material on the history and ethnology of the Caddo Indians",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:91",
+  "author": "Swanton, J. R.",
+  "year": 2001,
+  "title": "Source material for the social and ceremonial life of the Choctaw Indians",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": true,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:92",
+  "author": "Train, P., Henrichs, J. R. & Archer, W. A.",
+  "year": 1974,
+  "title": "Medicinal uses of plants by Indian tribes of Nevada",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:93",
+  "author": "Varner, J. G. & Varner, J. J.",
+  "year": 1988,
+  "title": "The Florida of the Inca",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:94",
+  "author": "Vestal, P. A. & Schultes, R. E.",
+  "year": 1939,
+  "title": "Economic botany of the Kiowa Indians",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:95",
+  "author": "Vogel, V. J.",
+  "year": 1970,
+  "title": "American Indian medicine",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:96",
+  "author": "Waugh, F. W.",
+  "year": 1916,
+  "title": "Iroquois foods and food preparation",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": true,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:97",
+  "author": "Whittemore, I. T.",
+  "year": 1893,
+  "title": "Among the Pimas",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:98",
+  "author": "Winship, G. P.",
+  "year": 1904,
+  "title": "The Coronado expedition, 1540-1542",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:99",
+  "author": "Williams-Dean, G. J.",
+  "year": 1978,
+  "title": "Ethnobotany and cultural ecology of prehistoric man in southwest Texas",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:100",
+  "author": "Zigmond, M. L.",
+  "year": 1981,
+  "title": "Kawaiisu ethnobotany",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:101",
+  "author": "Ximénez, F.",
+  "year": 1888,
+  "title": "Cuatro libros de la naturaleza y virtudes de las plantas y animales",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:102",
+  "author": "Blackburn, T.",
+  "year": 1976,
+  "title": "A query regarding the possible hallucinogenic effects of ant ingestion in south-central California",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "edible-insects"
+  ]
+ },
+ {
+  "id": "pf:103",
+  "author": "Fradkin, A.",
+  "year": 1990,
+  "title": "Cherokee folk zoology: the animal world of a Native American people, 1700-1838",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": true,
+  "topics": [
+   "edible-insects"
+  ]
+ },
+ {
+  "id": "pf:104",
+  "author": "Hitchcock, S. W.",
+  "year": 1962,
+  "title": "Insects and Indians of the Americas",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "edible-insects"
+  ]
+ },
+ {
+  "id": "pf:105",
+  "author": "Kelly, I. T.",
+  "year": 1964,
+  "title": "Southern Paiute ethnography",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:106",
+  "author": "Madsen, D. B.",
+  "year": 1986,
+  "title": "Leap and grab: energetic efficiency tests of cricket use",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "edible-insects"
+  ]
+ },
+ {
+  "id": "pf:107",
+  "author": "Madsen, D. B. & Madsen, B. D.",
+  "year": 1987,
+  "title": "One man's meat is another man's poison",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:108",
+  "author": "Madsen, D. B. & Kirkman, J. E.",
+  "year": 1988,
+  "title": "Hunting hoppers",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "edible-insects"
+  ]
+ },
+ {
+  "id": "pf:109",
+  "author": "Schafer, H. J.",
+  "year": 1986,
+  "title": "Ancient Texans: rock art and lifeways along the Lower Pecos",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "ethnobotany"
+  ]
+ },
+ {
+  "id": "pf:110",
+  "author": "Skinner, A.",
+  "year": 1910,
+  "title": "The use of insects and other invertebrates as food by North American Indians",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "edible-insects"
+  ]
+ },
+ {
+  "id": "pf:111",
+  "author": "Sutton, M. Q.",
+  "year": 1985,
+  "title": "The California salmon fly as a food source in northeastern California",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "edible-insects"
+  ]
+ },
+ {
+  "id": "pf:112",
+  "author": "Sutton, M. Q.",
+  "year": 1988,
+  "title": "Insects as food: aboriginal entomophagy in the Great Basin",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "edible-insects"
+  ]
+ },
+ {
+  "id": "pf:113",
+  "author": "Weaver, R. A. & Basgall, M. E.",
+  "year": 1986,
+  "title": "Aboriginal exploitation of pandora moth larvae in east-central California",
+  "tier": 2,
+  "via": "paleoforaging.com reference list",
+  "eastern_relevance": false,
+  "topics": [
+   "edible-insects"
+  ]
+ }
+]

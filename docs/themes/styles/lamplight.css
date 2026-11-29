@@ -1,0 +1,30 @@
+/* Lamplight: bright, warm lines glowing on a near-black ground, like a backlit wall map.
+   After Evan Applegate's backlit maps ("lamplight spectra") and the glow ("firefly") technique
+   described by John Nelson: a dark, desaturated base, a thin bright line, and wider, fainter
+   copies of it behind for the bleed. Gentler than the red night style: warm white and amber
+   rather than pure red, and the ground is very dark brown, not OLED black. */
+:root { --paper: #0f0b07; --ink: #f6e3c0; --rule: #4a3420; --link: #ffc46b; --visited: #e7a25a; --warn: #ff8a5c; }
+html, body { background: #0f0b07 !important; color: #f6e3c0 !important; }
+body { box-shadow: none; }
+h1, h2, h3 { color: #ffd896; text-shadow: 0 0 6px rgba(255, 190, 100, .55), 0 0 18px rgba(255, 150, 60, .30); }
+a { color: #ffc46b; text-shadow: 0 0 5px rgba(255, 170, 70, .35); }
+a:visited { color: #e7a25a; }
+header nav a.on { color: #fff3dc; text-shadow: 0 0 8px rgba(255, 210, 140, .8); }
+table, th, td { border-color: #4a3420 !important; }
+th { background: #1b130b !important; color: #ffd896; }
+input, select, button, textarea { background: #1b130b; color: #f6e3c0; border: 1px solid #6b4a2a; }
+blockquote { border-left-color: #ffb257; }
+.warn { color: #ffb08a; }
+.tag, .chip { background: #1b130b; color: #f6e3c0; border-color: #6b4a2a; }
+.chip[aria-pressed=true] { background: #ffb257; border-color: #ffb257; color: #1b0f04; box-shadow: 0 0 10px rgba(255, 178, 87, .6); }
+.xbtn { background: #ffb257; border-color: #ffb257; color: #1b0f04 !important; }
+.xbtn.ghost { background: #1b130b; color: #ffc46b !important; }
+.xside, .xapp, .xcard { background: #140e08 !important; color: #f6e3c0; }
+.spark { color: #ffc46b; filter: drop-shadow(0 0 3px rgba(255, 180, 80, .7)); }
+table.chem .bar { background: #ffc46b; box-shadow: 0 0 6px rgba(255, 180, 80, .8); opacity: .9; }
+/* Map: any street base is darkened and tinted; the glow base gets its own treatment below. */
+.leaflet-container { background: #0a0705 !important; }
+.leaflet-tile-pane:not(:has(.glowroads)) { filter: invert(1) grayscale(1) brightness(.55) sepia(.9) saturate(2.2) hue-rotate(-12deg); }
+.leaflet-overlay-pane canvas, .leaflet-overlay-pane svg { filter: drop-shadow(0 0 2px rgba(255, 214, 150, .9)) drop-shadow(0 0 7px rgba(255, 160, 70, .55)); }
+.leaflet-control-attribution { background: rgba(15, 11, 7, .8) !important; color: #b89a74; }
+.leaflet-control-attribution a { color: #ffc46b; }

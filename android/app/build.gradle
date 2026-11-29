@@ -1,0 +1,14 @@
+plugins { id "com.android.application" }
+android {
+    namespace "io.github.myceliation.ethno"
+    compileSdk 34
+    defaultConfig {
+        applicationId "io.github.myceliation.ethno"
+        minSdk 21
+        targetSdk 34
+        versionCode Integer.parseInt(System.getenv("ETHNO_VERSION_CODE") ?: "1")
+        versionName System.getenv("ETHNO_VERSION_NAME") ?: "0.5"
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+    buildTypes { release { minifyEnabled false } }
+}

@@ -1,0 +1,695 @@
+[
+ {
+  "group": "hunting-war",
+  "id": "bow",
+  "label": "Bow",
+  "pattern": "\\bbows?\\b(?! ?drill)|bow ?staves?",
+  "materials": [
+   "wood"
+  ]
+ },
+ {
+  "group": "hunting-war",
+  "id": "arrow",
+  "label": "Arrow shaft",
+  "pattern": "arrow ?shafts?|used (?:to make|for) arrows|arrows? (?:were )?made",
+  "materials": [
+   "wood",
+   "stem"
+  ]
+ },
+ {
+  "group": "hunting-war",
+  "id": "arrow-point",
+  "label": "Arrow or dart point",
+  "pattern": "arrow ?(?:points?|heads?)|projectile points?",
+  "materials": [
+   "stone",
+   "bone",
+   "wood"
+  ]
+ },
+ {
+  "group": "hunting-war",
+  "id": "fletching",
+  "label": "Fletching",
+  "pattern": "fletch|feathered arrows?",
+  "materials": [
+   "feather"
+  ]
+ },
+ {
+  "group": "hunting-war",
+  "id": "spear-thrower",
+  "label": "Spear-thrower (atlatl)",
+  "pattern": "atl?atl|spear[- ]?throwers?|throwing ?sticks?",
+  "materials": [
+   "wood"
+  ]
+ },
+ {
+  "group": "hunting-war",
+  "id": "spear",
+  "label": "Spear or lance",
+  "pattern": "\\bspears?\\b|\\blances?\\b",
+  "materials": [
+   "wood",
+   "stone"
+  ]
+ },
+ {
+  "group": "hunting-war",
+  "id": "harpoon",
+  "label": "Harpoon",
+  "pattern": "harpoons?",
+  "materials": [
+   "bone",
+   "antler",
+   "wood"
+  ]
+ },
+ {
+  "group": "hunting-war",
+  "id": "club",
+  "label": "Club",
+  "pattern": "\\b(?:war ?)?clubs?\\b",
+  "materials": [
+   "wood",
+   "stone"
+  ]
+ },
+ {
+  "group": "hunting-war",
+  "id": "sling-bola",
+  "label": "Sling or bola",
+  "pattern": "\\bslings?\\b|\\bbolas?\\b",
+  "materials": [
+   "fiber",
+   "hide",
+   "stone"
+  ]
+ },
+ {
+  "group": "hunting-war",
+  "id": "blowgun",
+  "label": "Blowgun and darts",
+  "pattern": "blow ?guns?|blow ?pipes?",
+  "materials": [
+   "stem",
+   "wood"
+  ]
+ },
+ {
+  "group": "hunting-war",
+  "id": "shield",
+  "label": "Shield",
+  "pattern": "\\bshields?\\b",
+  "materials": [
+   "hide",
+   "wood"
+  ]
+ },
+ {
+  "group": "hunting-war",
+  "id": "armor",
+  "label": "Armor",
+  "pattern": "\\barmou?r\\b|breast ?plates?|cuirass",
+  "materials": [
+   "wood",
+   "hide",
+   "fiber"
+  ]
+ },
+ {
+  "group": "hunting-war",
+  "id": "helmet",
+  "label": "Helmet",
+  "pattern": "\\bhelmets?\\b",
+  "materials": [
+   "wood",
+   "hide"
+  ]
+ },
+ {
+  "group": "hunting-war",
+  "id": "trap-snare",
+  "label": "Trap or snare",
+  "pattern": "\\btraps?\\b|\\bsnares?\\b|deadfalls?|pitfalls?",
+  "materials": [
+   "wood",
+   "fiber"
+  ]
+ },
+ {
+  "group": "hunting-war",
+  "id": "bird-lime",
+  "label": "Bird lime or decoy",
+  "pattern": "bird ?lime|\\bdecoys?\\b",
+  "materials": [
+   "resin",
+   "wood",
+   "plant"
+  ]
+ },
+ {
+  "group": "fishing",
+  "id": "weir",
+  "label": "Fish weir",
+  "pattern": "\\bweirs?\\b|fish ?fences?",
+  "materials": [
+   "wood",
+   "stone",
+   "stem"
+  ]
+ },
+ {
+  "group": "fishing",
+  "id": "fish-trap",
+  "label": "Fish trap",
+  "pattern": "fish ?traps?|basket ?traps?|eel ?pots?",
+  "materials": [
+   "stem",
+   "fiber"
+  ]
+ },
+ {
+  "group": "fishing",
+  "id": "net",
+  "label": "Net",
+  "pattern": "\\bnets?\\b|seines?|gill ?nets?|dip ?nets?",
+  "materials": [
+   "fiber"
+  ]
+ },
+ {
+  "group": "fishing",
+  "id": "fishhook",
+  "label": "Fishhook or gorge",
+  "pattern": "fish ?hooks?|\\bgorges?\\b",
+  "materials": [
+   "bone",
+   "wood",
+   "shell"
+  ]
+ },
+ {
+  "group": "fishing",
+  "id": "fish-spear",
+  "label": "Fish spear or leister",
+  "pattern": "fish ?spears?|leisters?|gigs?\\b",
+  "materials": [
+   "wood",
+   "bone"
+  ]
+ },
+ {
+  "group": "fishing",
+  "id": "line-float-sinker",
+  "label": "Line, float or sinker",
+  "pattern": "fish(?:ing)? ?lines?|\\bfloats?\\b|sinkers?|net ?weights?",
+  "materials": [
+   "fiber",
+   "wood",
+   "stone"
+  ]
+ },
+ {
+  "group": "textile",
+  "id": "needle",
+  "label": "Needle",
+  "pattern": "\\bneedles?\\b",
+  "materials": [
+   "bone",
+   "plant"
+  ]
+ },
+ {
+  "group": "textile",
+  "id": "awl",
+  "label": "Awl or punch",
+  "pattern": "\\bawls?\\b|punch",
+  "materials": [
+   "bone",
+   "plant"
+  ]
+ },
+ {
+  "group": "textile",
+  "id": "thread",
+  "label": "Thread or sewing cord",
+  "pattern": "\\bthreads?\\b|sewing (?:material|cord)",
+  "materials": [
+   "fiber",
+   "sinew"
+  ]
+ },
+ {
+  "group": "textile",
+  "id": "spindle-loom",
+  "label": "Spindle or loom",
+  "pattern": "spindles?|\\blooms?\\b|whorls?",
+  "materials": [
+   "wood"
+  ]
+ },
+ {
+  "group": "textile",
+  "id": "mat",
+  "label": "Mat",
+  "pattern": "\\bmats?\\b|matting",
+  "materials": [
+   "stem",
+   "leaf"
+  ]
+ },
+ {
+  "group": "textile",
+  "id": "basket",
+  "label": "Basket",
+  "pattern": "baskets?|basketry",
+  "materials": [
+   "stem",
+   "bark",
+   "root"
+  ]
+ },
+ {
+  "group": "textile",
+  "id": "bag",
+  "label": "Bag or pouch",
+  "pattern": "\\bbags?\\b|pouch(?:es)?|sacks?",
+  "materials": [
+   "fiber",
+   "hide"
+  ]
+ },
+ {
+  "group": "textile",
+  "id": "footwear",
+  "label": "Footwear",
+  "pattern": "sandals?|moccasins?|shoes?\\b",
+  "materials": [
+   "fiber",
+   "hide"
+  ]
+ },
+ {
+  "group": "textile",
+  "id": "clothing",
+  "label": "Clothing",
+  "pattern": "cloth(?:ing|es)|skirts?|shirts?|leggings?|aprons?|capes?|robes?",
+  "materials": [
+   "fiber",
+   "hide",
+   "bark"
+  ]
+ },
+ {
+  "group": "textile",
+  "id": "blanket",
+  "label": "Blanket or bedding",
+  "pattern": "blankets?|bedding|pillows?|mattress",
+  "materials": [
+   "fiber",
+   "plant"
+  ]
+ },
+ {
+  "group": "container-cooking",
+  "id": "bowl-vessel",
+  "label": "Bowl or vessel",
+  "pattern": "\\bbowls?\\b|vessels?|dishes|containers?|buckets?",
+  "materials": [
+   "wood",
+   "bark",
+   "gourd"
+  ]
+ },
+ {
+  "group": "container-cooking",
+  "id": "spoon-ladle",
+  "label": "Spoon or ladle",
+  "pattern": "spoons?|ladles?|dippers?",
+  "materials": [
+   "wood",
+   "gourd",
+   "horn"
+  ]
+ },
+ {
+  "group": "container-cooking",
+  "id": "mortar",
+  "label": "Mortar and pestle",
+  "pattern": "mortars?|pestles?",
+  "materials": [
+   "wood",
+   "stone"
+  ]
+ },
+ {
+  "group": "container-cooking",
+  "id": "grinding-stone",
+  "label": "Grinding stone",
+  "pattern": "metates?|manos?\\b|grinding ?stones?|milling ?stones?",
+  "materials": [
+   "stone"
+  ]
+ },
+ {
+  "group": "container-cooking",
+  "id": "pottery",
+  "label": "Pottery",
+  "pattern": "pottery|pots?\\b|ceramic|potters?",
+  "materials": [
+   "clay",
+   "temper"
+  ]
+ },
+ {
+  "group": "container-cooking",
+  "id": "drying-smoking",
+  "label": "Drying or smoking rack",
+  "pattern": "drying ?racks?|smok(?:e|ing) (?:house|rack|meat|fish)",
+  "materials": [
+   "wood"
+  ]
+ },
+ {
+  "group": "container-cooking",
+  "id": "pit-oven",
+  "label": "Pit oven or roasting pit",
+  "pattern": "pit ?ovens?|roasting ?pits?|earth ?ovens?",
+  "materials": [
+   "stone",
+   "plant"
+  ]
+ },
+ {
+  "group": "shelter-transport",
+  "id": "house-frame",
+  "label": "House frame",
+  "pattern": "house ?frames?|lodge ?poles?|tipi ?poles?|wigwam|wickiup|longhouse|framework",
+  "materials": [
+   "wood"
+  ]
+ },
+ {
+  "group": "shelter-transport",
+  "id": "roofing",
+  "label": "Roofing or covering",
+  "pattern": "roof|thatch|shingles?|house ?cover",
+  "materials": [
+   "bark",
+   "stem",
+   "leaf"
+  ]
+ },
+ {
+  "group": "shelter-transport",
+  "id": "canoe",
+  "label": "Canoe or boat",
+  "pattern": "canoes?|boats?|rafts?|kayaks?|dugouts?",
+  "materials": [
+   "wood",
+   "bark"
+  ]
+ },
+ {
+  "group": "shelter-transport",
+  "id": "paddle",
+  "label": "Paddle or oar",
+  "pattern": "paddles?|\\boars?\\b",
+  "materials": [
+   "wood"
+  ]
+ },
+ {
+  "group": "shelter-transport",
+  "id": "snowshoe-sled",
+  "label": "Snowshoe or sled",
+  "pattern": "snow ?shoes?|sleds?|toboggans?",
+  "materials": [
+   "wood",
+   "hide"
+  ]
+ },
+ {
+  "group": "shelter-transport",
+  "id": "cradleboard",
+  "label": "Cradleboard",
+  "pattern": "cradle(?:board)?s?",
+  "materials": [
+   "wood",
+   "fiber"
+  ]
+ },
+ {
+  "group": "fire-light",
+  "id": "fire-drill",
+  "label": "Fire drill or hearth",
+  "pattern": "fire ?drills?|hearth ?boards?|bow ?drills?|fire ?making",
+  "materials": [
+   "wood"
+  ]
+ },
+ {
+  "group": "fire-light",
+  "id": "torch-lamp",
+  "label": "Torch or lamp",
+  "pattern": "torch(?:es)?|lamps?|candles?|wicks?",
+  "materials": [
+   "resin",
+   "fiber",
+   "fat"
+  ]
+ },
+ {
+  "group": "music",
+  "id": "drum",
+  "label": "Drum or drumstick",
+  "pattern": "\\bdrums?\\b|drum ?sticks?|drumming",
+  "materials": [
+   "wood",
+   "hide"
+  ]
+ },
+ {
+  "group": "music",
+  "id": "rattle",
+  "label": "Rattle",
+  "pattern": "rattles?",
+  "materials": [
+   "gourd",
+   "seed",
+   "shell"
+  ]
+ },
+ {
+  "group": "music",
+  "id": "flute-whistle",
+  "label": "Flute or whistle",
+  "pattern": "flutes?|whistles?|flageolets?",
+  "materials": [
+   "stem",
+   "wood",
+   "bone"
+  ]
+ },
+ {
+  "group": "music",
+  "id": "rasp-bullroarer",
+  "label": "Rasp or bullroarer",
+  "pattern": "rasps?|bull ?roarers?|scraping sticks?",
+  "materials": [
+   "wood"
+  ]
+ },
+ {
+  "group": "music",
+  "id": "string-instrument",
+  "label": "String instrument",
+  "pattern": "musical bows?|fiddles?|string instruments?",
+  "materials": [
+   "wood",
+   "fiber"
+  ]
+ },
+ {
+  "group": "music",
+  "id": "horn-trumpet",
+  "label": "Horn or trumpet",
+  "pattern": "trumpets?|\\bhorns?\\b(?= used| made)",
+  "materials": [
+   "horn",
+   "bark"
+  ]
+ },
+ {
+  "group": "adornment",
+  "id": "headdress",
+  "label": "Headdress or hat",
+  "pattern": "headdress(?:es)?|\\bhats?\\b|headbands?|headgear|crowns?|wreaths?|garlands?|caps?\\b",
+  "materials": [
+   "fiber",
+   "feather",
+   "plant"
+  ]
+ },
+ {
+  "group": "adornment",
+  "id": "beads-jewelry",
+  "label": "Beads or jewelry",
+  "pattern": "beads?|necklaces?|bracelets?|earrings?|pendants?",
+  "materials": [
+   "seed",
+   "shell",
+   "bone",
+   "stone"
+  ]
+ },
+ {
+  "group": "adornment",
+  "id": "comb",
+  "label": "Comb or hair ornament",
+  "pattern": "\\bcombs?\\b|hair ?(?:ornaments?|brushes?)",
+  "materials": [
+   "wood",
+   "bone"
+  ]
+ },
+ {
+  "group": "adornment",
+  "id": "mask",
+  "label": "Mask",
+  "pattern": "\\bmasks?\\b|false ?faces?",
+  "materials": [
+   "wood",
+   "fiber"
+  ]
+ },
+ {
+  "group": "adornment",
+  "id": "paint-tattoo",
+  "label": "Body paint or tattoo",
+  "pattern": "face paint|body paint|tattoo",
+  "materials": [
+   "pigment",
+   "soot"
+  ]
+ },
+ {
+  "group": "games",
+  "id": "game-piece",
+  "label": "Game piece or dice",
+  "pattern": "\\bdice\\b|gaming|game pieces?|counters",
+  "materials": [
+   "seed",
+   "bone",
+   "wood"
+  ]
+ },
+ {
+  "group": "games",
+  "id": "ball-stick",
+  "label": "Ball or game stick",
+  "pattern": "\\bballs?\\b(?= (?:game|play))|lacrosse|hoop and pole|shinny",
+  "materials": [
+   "wood",
+   "hide"
+  ]
+ },
+ {
+  "group": "games",
+  "id": "toy-doll",
+  "label": "Toy or doll",
+  "pattern": "\\btoys?\\b|\\bdolls?\\b|tops\\b|pop ?guns?",
+  "materials": [
+   "wood",
+   "plant"
+  ]
+ },
+ {
+  "group": "ritual-tool",
+  "id": "pipe",
+  "label": "Pipe",
+  "pattern": "pipe ?stems?|\\bpipes?\\b|pipe ?bowls?",
+  "materials": [
+   "wood",
+   "stone",
+   "stem"
+  ]
+ },
+ {
+  "group": "ritual-tool",
+  "id": "prayer-stick",
+  "label": "Prayer stick or offering",
+  "pattern": "prayer ?sticks?|offerings?|effig(?:y|ies)|medicine ?bundles?",
+  "materials": [
+   "wood",
+   "plant"
+  ]
+ },
+ {
+  "group": "hide-butchery",
+  "id": "skinning-knife",
+  "label": "Knife or cutting tool",
+  "pattern": "\\bknives\\b|\\bknife\\b|cutting ?tools?",
+  "materials": [
+   "stone",
+   "bone",
+   "wood"
+  ]
+ },
+ {
+  "group": "hide-butchery",
+  "id": "scraper-flesher",
+  "label": "Scraper or flesher",
+  "pattern": "scrapers?|fleshers?|fleshing",
+  "materials": [
+   "stone",
+   "bone"
+  ]
+ },
+ {
+  "group": "hide-butchery",
+  "id": "tanning",
+  "label": "Hide tanning",
+  "pattern": "tann(?:ing|ed)|tan hides|hide preparation|dress(?:ing)? (?:hides|skins)",
+  "materials": [
+   "bark",
+   "brain",
+   "smoke"
+  ]
+ },
+ {
+  "group": "hide-butchery",
+  "id": "butchery",
+  "label": "Butchery",
+  "pattern": "butcher|carcass|skinn(?:ing|ed)|gutting",
+  "materials": [
+   "stone",
+   "bone"
+  ]
+ },
+ {
+  "group": "cultivation",
+  "id": "digging-stick-hoe",
+  "label": "Digging stick or hoe",
+  "pattern": "digging ?sticks?|\\bhoes?\\b",
+  "materials": [
+   "wood",
+   "bone",
+   "shell"
+  ]
+ },
+ {
+  "group": "cultivation",
+  "id": "storage",
+  "label": "Storage pit or granary",
+  "pattern": "storage pits?|cache pits?|granar(?:y|ies)|stored in",
+  "materials": [
+   "bark",
+   "plant"
+  ]
+ }
+]

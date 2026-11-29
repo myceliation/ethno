@@ -1,0 +1,9 @@
+/* 1997: the web before style sheets got clever */
+:root { --paper: #c0c0c0; --ink: #000; --rule: #808080; --link: #0000ee; --visited: #551a8b; --warn: #ff0000; --muted: #333; }
+html { background: #c0c0c0 !important; }
+body { background: #c0c0c0 !important; font-family: "Times New Roman", Times, serif !important; }
+h1 { font-family: "Comic Sans MS", "Times New Roman", serif; color: #000080; }
+h1::after { content: " \2014 under construction"; font-size: .35em; color: #ff0000; }
+nav, label, button, .actions, .tag, th { font-family: "Times New Roman", Times, serif !important; }
+.tag { background: #ffff99; border: 1px solid #000; color: #000; }
+hr, h2 { border-bottom: 2px groove #fff; }

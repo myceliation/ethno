@@ -1,0 +1,10 @@
+/* Shortwave: Franklin minerals under UV light */
+:root { --paper: #07070c; --ink: #d9ffd9; --rule: #2b3b2b; --link: #39ff6a; --visited: #ff4d6d; --warn: #ff5a3c; --muted: #8fbf9a; }
+html { background: #000 !important; }
+body { background: #07070c !important; }
+h1, h2 { color: #39ff6a; text-shadow: 0 0 6px #39ff6a; }
+a { text-shadow: 0 0 4px currentColor; }
+.tag { background: #0d140d; color: #9effb4; border-color: #1f5f2f; }
+.tag.hz { color: #ff6b6b; border-color: #ff6b6b; }
+input, select, button { background: #0d0d14; color: #d9ffd9; border-color: #2b3b2b; }
+.small, .sub { color: #8fbf9a !important; }

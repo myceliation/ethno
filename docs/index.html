@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Find what grows, lives and lies in the ground in your region, what people have used it for, and what can harm you. Free, works offline.">
+<title>Ethno: useful organisms and materials of New Jersey</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon.svg">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="theme-color" content="#2f6b2a">
+<link rel="alternate" type="text/markdown" title="Agent blueprint" href="agents/BLUEPRINT.md">
+<link rel="alternate" type="text/plain" title="llms.txt" href="llms.txt">
+<!-- For AI agents: how this site is built, its data formats and how to reuse them are in agents/BLUEPRINT.md and llms.txt. -->
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Ethno</h1>
+  <p class="sub">Find what grows, lives and lies in the ground here, what people have used it for, and what can harm you.</p>
+  <nav>
+    <a href="#browse">Browse</a> ·
+    <a href="#map">Map</a> ·
+    <a href="#gallery">Gallery</a> ·
+    <a href="#wiki">Wiki</a> ·
+    <a href="#lists">Lists</a> ·
+    <a href="#chem">Chemistry</a> ·
+    <a href="#patterns">Patterns</a> ·
+    <a href="#rules">Rules</a> ·
+    <a href="#sources">Sources</a> ·
+    <a href="#offline">Offline</a> ·
+    <a href="#about">About</a>
+  </nav>
+</header>
+
+<main>
+<section id="v-browse" class="view">
+  <form id="filters" onsubmit="return false">
+    <p>
+      <label>Name <input id="q" type="search" placeholder="Scientific or common name"></label>
+    </p>
+    <p class="row">
+      <label>Kind <select id="f-kind"></select></label>
+      <label>Use or hazard <select id="f-tag"></select></label>
+      <label>Status <select id="f-est">
+        <option value="">Any</option><option value="native">Native</option>
+        <option value="introduced">Introduced</option><option value="threatened">Threatened</option><option value="lenape">Lenape use recorded</option><option value="eastern">Eastern Native use recorded</option><option value="escape">Introduced useful plants</option><option value="early">In early accounts</option><option value="chem">Chemistry recorded</option><option value="nutr">Nutrients measured</option>
+      </select></label>
+      <label>Evidence <select id="f-ev">
+        <option value="">Any</option><option value="dw">Direct or Wikidata</option>
+        <option value="d">Curated only</option><option value="none">Untagged</option>
+      </select></label>
+    </p>
+    <p id="group-filter" hidden>Within group: <b id="group-name"></b> <a href="#" id="group-clear">clear</a></p>
+  </form>
+  <p id="count"></p>
+  <p class="actions">
+    <a href="#" id="to-inat">Open these in iNaturalist</a> ·
+    <a href="#" id="to-map">Show on map</a> ·
+    <a href="#" id="to-list">Save as list</a>
+  </p>
+  <div id="inat-links"></div>
+  <ol id="results"></ol>
+  <p><a href="#" id="more" hidden>Show more</a></p>
+</section>
+
+<section id="v-entry" class="view"></section>
+
+<section id="v-map" class="view">
+  <p class="row">
+    <span id="map-what">Showing: nothing yet. Choose a set on Browse or Lists, then "Show on map".</span>
+  </p>
+  <p class="row">
+    <button id="draw">Draw boundary</button>
+    <button id="draw-done" hidden>Finish boundary</button>
+    <button id="draw-clear">Clear boundary</button>
+    <button id="pin-add">Add my own pin</button>
+    <button id="reload-obs">Reload observations</button>
+  </p>
+  <div id="map"></div>
+  <p id="map-status" class="small"></p>
+  <form id="pin-form" hidden onsubmit="return false">
+    <p><label>Pin label <input id="pin-label"></label>
+    <label>Note <input id="pin-note"></label>
+    <button id="pin-save">Save pin</button> <button id="pin-cancel" type="button">Cancel</button></p>
+  </form>
+  <p class="small">Grey markers are ones you flagged "not here". Dashed circles are observations whose
+  location iNaturalist obscures; the true point is somewhere inside the circle and is hidden on purpose.</p>
+</section>
+
+<section id="v-places" class="view">
+  <h2>Places</h2>
+  <p>Select a marker to see details.</p>
+  <p class="row" id="place-types"></p>
+  <p class="row"><button id="osm-load">Load orchards, gardens and fruit trees from OpenStreetMap for this view</button></p>
+  <div id="pmap"></div>
+  <p id="pmap-status" class="small"></p>
+  <p class="small">Most places are private or protected. A place on this map is not permission to enter or collect.</p>
+</section>
+<section id="v-gallery" class="view">
+  <h2>Gallery</h2>
+  <p class="small">Photos from iNaturalist for the current Browse selection, with each photo's license. Tap a tag to filter.</p>
+  <div id="gal"></div>
+  <p><a href="#" id="gal-more">Load more</a></p>
+</section>
+<section id="v-wiki" class="view"></section>
+<section id="v-lists" class="view"></section>
+<section id="v-chem" class="view"></section>
+<section id="v-patterns" class="view"></section>
+<section id="v-rules" class="view"></section>
+<section id="v-sources" class="view"></section>
+
+<section id="v-offline" class="view"></section>
+<section id="v-about" class="view">
+  <h2>About Ethno</h2>
+  <p>Ethno is a free index of plants, fungi, animals, minerals, rocks and fossils in a region. For each one it shows what people have used it for, where and when it is found, who recorded the use, how reliable the record is, and what can harm you.</p>
+  <h3>How to use it</h3>
+  <ul>
+    <li><b>Browse</b> to search by name, or filter by use, kind and status.</li>
+    <li><b>Map</b> to see where matching species have been observed, and nearby collections, gardens, fossil sites, mines and historic places.</li>
+    <li><b>Lists</b> to save your own sets of species and open them in iNaturalist.</li>
+    <li><b>Wiki</b> for background pages and lists of species for each use.</li>
+    <li><b>Offline</b> to install Ethno on your phone or computer.</li>
+  </ul>
+  <h3>How reliable is each record</h3>
+  <p>Every use or hazard shows where it came from. Sources are graded from 1 (peer-reviewed) to 5 (editor's draft, not yet checked).</p>
+  <ul>
+    <li><b>Curated:</b> recorded for this species in a cited source, usually with a page number.</li>
+    <li><b>Wikidata:</b> taken automatically from Wikidata. Treat it as a lead and check it.</li>
+    <li><b>Inherited:</b> recorded for a whole group, such as all oaks, and not yet confirmed for this species. Shown with a dashed outline.</li>
+  </ul>
+  <h3>Safety</h3>
+  <p><b>Do not eat, drink or use anything because it appears here.</b> Ethno is an index for research, not a field guide. Identify every specimen to species from more than one source, and check its lookalikes and the Rules page. Medicinal records describe what people did in the past. They are not medical advice.</p>
+  <p>Places on the map are not permission to enter or collect. Most are private or protected. Do not dig, metal detect or collect at archaeological sites, battlefields, cemeteries or wrecks.</p>
+  <h3>Where the data comes from</h3>
+  <p>Species lists come from iNaturalist. Uses come from Moerman's <i>Native American Ethnobotany</i> (1998), field guides, public-domain historical works and Wikidata. Places come from the U.S. Geological Survey, the Paleobiology Database, GBIF, Index Herbariorum, NJ DEP land use maps and Wikidata. The full list is on the Sources page.</p>
+  <p id="build-info" class="small"></p>
+</section>
+</main>
+
+<footer><p class="small">Ethno is free software under the Viral Public License. Each data source keeps its own license; see Sources.</p></footer>
+<script src="vendor/leaflet/leaflet.js"></script>
+<script src="app.js"></script>
+<script src="themes.js"></script>
+<script src="relief.js"></script>
+<script src="explore.js"></script>
+</body>
+</html>

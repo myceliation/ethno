@@ -1,0 +1,1499 @@
+{
+ "_about": "Hand-curated layer for New Jersey. Tier 5 rows are editor drafts and need a citation before anyone relies on them. Taxon rows attach to the iNaturalist lemma with the same scientific name. group_claims apply to every descendant of the named taxon as inherited, unconfirmed tags, unless a species row or a rule exception says otherwise.",
+ "sources": [
+  {
+   "id": "luo2022",
+   "title": "Genes and evolutionary fates of the amanitin biosynthesis pathway in poisonous mushrooms",
+   "author": "Luo H, Hallen-Adams HE, et al.",
+   "year": 2022,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9171917",
+   "tier": 1
+  },
+  {
+   "id": "smedra2022",
+   "title": "Medical error in treatment of Amanita phalloides poisoning in pre-hospital care",
+   "author": "Smędra A, Wochna K, Zawadzki D, Berent J",
+   "year": 2022,
+   "url": "https://doi.org/10.1186/s13049-022-01008-2",
+   "tier": 1
+  },
+  {
+   "id": "codjia2020",
+   "title": "Morphology, Multilocus Phylogeny, and Toxin Analysis Reveal Amanita albolimbata, the First Lethal Amanita Species From Benin, West Africa",
+   "author": "Codjia JEI, Cai Q, Zhou SW, et al.",
+   "year": 2020,
+   "url": "https://doi.org/10.3389/fmicb.2020.599047",
+   "tier": 1
+  },
+  {
+   "id": "cdc-mn2018",
+   "title": "Amanita muscaria intoxication, Minnesota (CDC report)",
+   "author": "Centers for Disease Control and Prevention",
+   "year": 2019,
+   "url": "https://stacks.cdc.gov/view/cdc/78941",
+   "tier": 2
+  },
+  {
+   "id": "editor",
+   "title": "Editor draft (citation needed)",
+   "tier": 5
+  },
+  {
+   "id": "fao2013",
+   "title": "Edible insects: future prospects for food and feed security",
+   "author": "van Huis A, et al. (FAO Forestry Paper 171)",
+   "year": 2013,
+   "url": "https://www.fao.org/4/i3253e/i3253e.pdf",
+   "tier": 2
+  },
+  {
+   "id": "cal:1128",
+   "title": "Ancestral Plants: A Primitive Skills Guide to Important Edible, Medicinal, and Useful Plants of the Northeast, Vol. 1",
+   "author": "Haines A",
+   "year": 2010,
+   "tier": 3
+  },
+  {
+   "id": "cal:899",
+   "title": "Northeast Foraging",
+   "author": "Meredith L",
+   "year": 2014,
+   "tier": 3
+  },
+  {
+   "id": "cal:854",
+   "title": "Foraging Pennsylvania and New Jersey",
+   "author": "Naha-Koretzky D",
+   "tier": 3
+  },
+  {
+   "id": "cal:1655",
+   "title": "Foraging New York",
+   "author": "Brill S",
+   "tier": 3
+  },
+  {
+   "id": "cal:1584",
+   "title": "Guide to Wild Foods and Useful Plants",
+   "author": "Nyerges C",
+   "tier": 3
+  },
+  {
+   "id": "cal:1598",
+   "title": "Edible Wild Plants",
+   "author": "Medsger OP",
+   "year": 1962,
+   "tier": 3
+  },
+  {
+   "id": "cal:1341",
+   "title": "Wild edible fungi: a global overview of their use and importance to people",
+   "author": "Boa E (FAO Non-Wood Forest Products 17)",
+   "year": 2004,
+   "tier": 2
+  },
+  {
+   "id": "cal:1023",
+   "title": "The Forager's Harvest: A Guide to Identifying, Harvesting, and Preparing Edible Wild Plants",
+   "author": "Thayer S",
+   "year": 2006,
+   "tier": 3
+  },
+  {
+   "id": "cal:1574",
+   "title": "Edible Wild Plants: A North American Field Guide",
+   "author": "Elias TS, Dykeman PA",
+   "tier": 3
+  }
+ ],
+ "taxa": [
+  {
+   "name": "Juglans nigra",
+   "uses": [
+    "food/nuts-seeds",
+    "material/dye-pigment",
+    "material/wood/carving"
+   ],
+   "parts": [
+    "nut",
+    "fruit",
+    "wood"
+   ],
+   "processing": [
+    "dry"
+   ],
+   "source": "editor",
+   "cites": [
+    {
+     "tag": "use/material/dye-pigment",
+     "source": "cal:1128",
+     "page": "PDF p. 48"
+    }
+   ]
+  },
+  {
+   "name": "Carya ovata",
+   "uses": [
+    "food/nuts-seeds",
+    "food/sap-syrup",
+    "material/wood/tool-handle",
+    "material/wood/fuel"
+   ],
+   "parts": [
+    "nut",
+    "outer-bark",
+    "wood"
+   ],
+   "source": "editor"
+  },
+  {
+   "name": "Quercus alba",
+   "uses": [
+    "food/flour-starch",
+    "material/wood/construction"
+   ],
+   "parts": [
+    "nut",
+    "wood"
+   ],
+   "processing": [
+    "leach",
+    "grind"
+   ],
+   "note": "Acorns need tannins leached before eating.",
+   "source": "editor",
+   "cites": [
+    {
+     "tag": "use/food/flour-starch",
+     "source": "cal:854",
+     "page": "EPUB section 57"
+    },
+    {
+     "tag": "processing/leach",
+     "source": "cal:854",
+     "page": "EPUB section 57"
+    }
+   ]
+  },
+  {
+   "name": "Acer saccharum",
+   "uses": [
+    "food/sap-syrup",
+    "material/wood/construction"
+   ],
+   "parts": [
+    "sap",
+    "wood"
+   ],
+   "processing": [
+    "boil-discard-water"
+   ],
+   "source": "editor",
+   "cites": [
+    {
+     "tag": "use/food/sap-syrup",
+     "source": "cal:1128",
+     "page": "PDF p. 39"
+    },
+    {
+     "tag": "use/material/wood/construction",
+     "source": "cal:1598",
+     "page": "PDF p. 267"
+    }
+   ]
+  },
+  {
+   "name": "Acer rubrum",
+   "uses": [
+    "food/sap-syrup"
+   ],
+   "parts": [
+    "sap"
+   ],
+   "source": "editor"
+  },
+  {
+   "name": "Betula lenta",
+   "uses": [
+    "food/beverage-tea",
+    "food/sap-syrup"
+   ],
+   "parts": [
+    "inner-bark",
+    "sap"
+   ],
+   "source": "editor",
+   "cites": [
+    {
+     "tag": "use/food/beverage-tea",
+     "source": "cal:1128",
+     "page": "PDF p. 41"
+    },
+    {
+     "tag": "use/food/sap-syrup",
+     "source": "cal:1128",
+     "page": "PDF p. 41"
+    }
+   ]
+  },
+  {
+   "name": "Sassafras albidum",
+   "uses": [
+    "food/spice-flavoring",
+    "food/beverage-tea"
+   ],
+   "parts": [
+    "leaf",
+    "root"
+   ],
+   "hazards": [
+    "cumulative-toxin"
+   ],
+   "note": "Root bark contains safrole, which the US Food and Drug Administration has banned as a food additive.",
+   "source": "editor",
+   "cites": [
+    {
+     "tag": "use/food/beverage-tea",
+     "source": "cal:899",
+     "page": "EPUB section 100"
+    },
+    {
+     "tag": "hazard/cumulative-toxin",
+     "source": "cal:899",
+     "page": "EPUB section 100"
+    }
+   ]
+  },
+  {
+   "name": "Typha latifolia",
+   "uses": [
+    "food/shoots",
+    "food/roots-tubers",
+    "food/flour-starch",
+    "material/fiber/basketry"
+   ],
+   "parts": [
+    "shoot",
+    "rhizome",
+    "pollen",
+    "leaf"
+   ],
+   "hazards": [
+    "contaminant-accumulator"
+   ],
+   "note": "Avoid stands in polluted water; cattails take up contaminants.",
+   "source": "editor",
+   "cites": [
+    {
+     "tag": "use/food/flour-starch",
+     "source": "cal:1128",
+     "page": "PDF p. 193"
+    },
+    {
+     "tag": "use/material/fiber/basketry",
+     "source": "cal:899",
+     "page": "EPUB section 28"
+    }
+   ]
+  },
+  {
+   "name": "Apocynum cannabinum",
+   "uses": [
+    "material/fiber/cordage"
+   ],
+   "parts": [
+    "stem"
+   ],
+   "processing": [
+    "ret"
+   ],
+   "hazards": [
+    "toxic-part"
+   ],
+   "note": "Fiber plant only. Shoots resemble milkweed shoots and are poisonous.",
+   "source": "editor",
+   "cites": [
+    {
+     "tag": "use/material/fiber/cordage",
+     "source": "cal:1128",
+     "page": "PDF p. 105"
+    },
+    {
+     "tag": "hazard/toxic-part",
+     "source": "cal:1128",
+     "page": "PDF p. 104"
+    }
+   ]
+  },
+  {
+   "name": "Asclepias syriaca",
+   "uses": [
+    "food/shoots",
+    "food/flowers",
+    "material/fiber/cordage",
+    "ecological/wildlife-food"
+   ],
+   "parts": [
+    "shoot",
+    "flower",
+    "stem"
+   ],
+   "processing": [
+    "cook"
+   ],
+   "lookalikes": [
+    "Apocynum cannabinum"
+   ],
+   "source": "editor",
+   "cites": [
+    {
+     "tag": "use/material/fiber/cordage",
+     "source": "cal:1023",
+     "page": "DjVu p. 290"
+    },
+    {
+     "tag": "use/food/shoots",
+     "source": "cal:1574",
+     "page": "DjVu p. 106"
+    },
+    {
+     "tag": "use/food/flowers",
+     "source": "cal:1574",
+     "page": "DjVu p. 106"
+    }
+   ]
+  },
+  {
+   "name": "Urtica dioica",
+   "uses": [
+    "food/greens",
+    "material/fiber/textile"
+   ],
+   "parts": [
+    "leaf",
+    "stem"
+   ],
+   "processing": [
+    "cook",
+    "ret"
+   ],
+   "source": "editor",
+   "cites": [
+    {
+     "tag": "use/food/greens",
+     "source": "cal:1023",
+     "page": "DjVu p. 170"
+    }
+   ]
+  },
+  {
+   "name": "Phragmites australis",
+   "uses": [
+    "food/shoots",
+    "food/roots-tubers",
+    "material/fiber/basketry"
+   ],
+   "parts": [
+    "shoot",
+    "rhizome",
+    "stem"
+   ],
+   "status": {
+    "range": "native-subspecies-only",
+    "behavior": "invasive"
+   },
+   "note": "North America has a native subspecies (americanus) and an invasive Eurasian lineage. Check which one you have.",
+   "source": "editor",
+   "cites": [
+    {
+     "tag": "use/food/shoots",
+     "source": "cal:1655",
+     "page": "EPUB section 5"
+    }
+   ]
+  },
+  {
+   "name": "Reynoutria japonica",
+   "uses": [
+    "food/shoots"
+   ],
+   "parts": [
+    "shoot"
+   ],
+   "processing": [
+    "cook"
+   ],
+   "status": {
+    "range": "introduced",
+    "behavior": "invasive"
+   },
+   "note": "Do not spread rhizome or stem fragments; they regrow.",
+   "source": "editor",
+   "cites": [
+    {
+     "tag": "use/food/shoots",
+     "source": "cal:899",
+     "page": "EPUB section 8"
+    }
+   ]
+  },
+  {
+   "name": "Phyllostachys aureosulcata",
+   "uses": [
+    "food/shoots",
+    "material/wood/construction"
+   ],
+   "parts": [
+    "shoot",
+    "stem"
+   ],
+   "processing": [
+    "boil-discard-water"
+   ],
+   "status": {
+    "range": "introduced",
+    "behavior": "invasive"
+   },
+   "source": "editor"
+  },
+  {
+   "name": "Phytolacca americana",
+   "uses": [
+    "food/shoots",
+    "material/dye-pigment"
+   ],
+   "parts": [
+    "shoot",
+    "fruit"
+   ],
+   "processing": [
+    "boil-discard-water"
+   ],
+   "hazards": [
+    "toxic-part",
+    "toxic-raw"
+   ],
+   "note": "Root and seeds are poisonous. Only young shoots, boiled in changes of water, are traditionally eaten.",
+   "source": "editor",
+   "cites": [
+    {
+     "tag": "use/food/shoots",
+     "source": "cal:899",
+     "page": "EPUB section 90"
+    },
+    {
+     "tag": "hazard/toxic-raw",
+     "source": "cal:899",
+     "page": "EPUB section 90"
+    },
+    {
+     "tag": "hazard/toxic-part",
+     "source": "cal:899",
+     "page": "EPUB section 90"
+    },
+    {
+     "tag": "processing/boil-discard-water",
+     "source": "cal:899",
+     "page": "EPUB section 90"
+    }
+   ]
+  },
+  {
+   "name": "Robinia pseudoacacia",
+   "uses": [
+    "food/flowers",
+    "material/wood/construction",
+    "material/wood/bow"
+   ],
+   "parts": [
+    "flower",
+    "wood"
+   ],
+   "hazards": [
+    "toxic-part"
+   ],
+   "note": "Seeds, pods and bark are toxic.",
+   "source": "editor",
+   "cites": [
+    {
+     "tag": "use/material/wood/bow",
+     "source": "cal:1128",
+     "page": "PDF p. 61"
+    },
+    {
+     "tag": "use/material/wood/construction",
+     "source": "cal:854",
+     "page": "EPUB section 2"
+    }
+   ]
+  },
+  {
+   "name": "Maclura pomifera",
+   "uses": [
+    "material/wood/bow",
+    "material/dye-pigment"
+   ],
+   "parts": [
+    "wood"
+   ],
+   "status": {
+    "range": "introduced",
+    "behavior": "ordinary"
+   },
+   "source": "editor"
+  },
+  {
+   "name": "Tilia americana",
+   "uses": [
+    "material/fiber/cordage",
+    "material/wood/carving",
+    "food/flowers"
+   ],
+   "parts": [
+    "inner-bark",
+    "wood",
+    "flower"
+   ],
+   "processing": [
+    "ret"
+   ],
+   "source": "editor",
+   "cites": [
+    {
+     "tag": "use/material/fiber/cordage",
+     "source": "cal:1128",
+     "page": "PDF p. 44"
+    }
+   ]
+  },
+  {
+   "name": "Fraxinus nigra",
+   "uses": [
+    "material/fiber/basketry",
+    "material/wood/tool-handle"
+   ],
+   "parts": [
+    "wood"
+   ],
+   "note": "Emerald ash borer has killed many ash trees.",
+   "source": "editor",
+   "cites": [
+    {
+     "tag": "use/material/fiber/basketry",
+     "source": "cal:1128",
+     "page": "PDF p. 47"
+    }
+   ]
+  },
+  {
+   "name": "Chamaecyparis thyoides",
+   "uses": [
+    "material/wood/construction",
+    "material/wood/boat",
+    "material/bark/cordage"
+   ],
+   "parts": [
+    "wood",
+    "outer-bark"
+   ],
+   "source": "editor"
+  },
+  {
+   "name": "Pinus rigida",
+   "uses": [
+    "material/resin-pitch/glue",
+    "material/fire/tinder",
+    "material/resin-pitch/torch"
+   ],
+   "parts": [
+    "resin",
+    "wood"
+   ],
+   "source": "editor"
+  },
+  {
+   "name": "Fomes fomentarius",
+   "uses": [
+    "material/fire/tinder",
+    "material/fire/ember-carrier"
+   ],
+   "parts": [
+    "conk"
+   ],
+   "source": "editor",
+   "cites": [
+    {
+     "tag": "use/material/fire/tinder",
+     "source": "cal:1341",
+     "page": "PDF p. 118"
+    }
+   ]
+  },
+  {
+   "name": "Inonotus obliquus",
+   "uses": [
+    "food/beverage-tea"
+   ],
+   "parts": [
+    "sclerotium"
+   ],
+   "source": "editor"
+  },
+  {
+   "name": "Daucus carota",
+   "uses": [
+    "food/roots-tubers",
+    "food/spice-flavoring"
+   ],
+   "parts": [
+    "root",
+    "seed"
+   ],
+   "lookalikes": [
+    "Conium maculatum",
+    "Cicuta maculata"
+   ],
+   "source": "editor",
+   "hazards": [
+    "has-deadly-lookalike"
+   ]
+  },
+  {
+   "name": "Conium maculatum",
+   "hazards": [
+    "deadly"
+   ],
+   "source": "editor",
+   "cites": [
+    {
+     "tag": "hazard/deadly",
+     "source": "cal:899",
+     "page": "EPUB section 33"
+    }
+   ]
+  },
+  {
+   "name": "Cicuta maculata",
+   "hazards": [
+    "deadly"
+   ],
+   "source": "editor",
+   "cites": [
+    {
+     "tag": "hazard/deadly",
+     "source": "cal:1128",
+     "page": "PDF p. 177"
+    }
+   ]
+  },
+  {
+   "name": "Datura stramonium",
+   "uses": [
+    "psychoactive/deliriant"
+   ],
+   "hazards": [
+    "toxic-part"
+   ],
+   "note": "Tropane alkaloids. Poisonings are common and can be fatal.",
+   "source": "editor",
+   "cites": [
+    {
+     "tag": "use/psychoactive/deliriant",
+     "source": "cal:1584",
+     "page": "PDF p. 133"
+    }
+   ]
+  },
+  {
+   "name": "Amanita phalloides",
+   "hazards": [
+    "deadly"
+   ],
+   "status": {
+    "range": "introduced",
+    "behavior": "ordinary"
+   },
+   "note": "Cooking does not destroy amatoxins.",
+   "source": "smedra2022"
+  },
+  {
+   "name": "Amanita bisporigera",
+   "hazards": [
+    "deadly"
+   ],
+   "source": "cdc-mn2018"
+  },
+  {
+   "name": "Galerina marginata",
+   "hazards": [
+    "deadly"
+   ],
+   "note": "Makes alpha-amanitin, like the deadly Amanitas.",
+   "source": "luo2022"
+  },
+  {
+   "name": "Amanita muscaria",
+   "uses": [
+    "psychoactive/entheogen-ritual",
+    "ritual-myth/folklore"
+   ],
+   "hazards": [
+    "toxic-raw"
+   ],
+   "note": "Contains ibotenic acid and muscimol.",
+   "source": "cdc-mn2018",
+   "cites": [
+    {
+     "tag": "use/psychoactive/entheogen-ritual",
+     "source": "cal:1341",
+     "page": "PDF p. 122"
+    }
+   ]
+  },
+  {
+   "name": "Callinectes sapidus",
+   "uses": [
+    "food/protein"
+   ],
+   "parts": [
+    "flesh"
+   ],
+   "processing": [
+    "cook"
+   ],
+   "hazards": [
+    "legal-restriction"
+   ],
+   "note": "Size limits and licenses apply in NJ.",
+   "source": "editor"
+  },
+  {
+   "name": "Mercenaria mercenaria",
+   "uses": [
+    "food/protein",
+    "material/hide-bone-sinew/shell"
+   ],
+   "parts": [
+    "flesh",
+    "shell"
+   ],
+   "hazards": [
+    "legal-restriction",
+    "contaminant-accumulator"
+   ],
+   "note": "Shellfish may only be taken from waters NJ classifies as approved, and a license is required.",
+   "source": "editor"
+  },
+  {
+   "name": "Crassostrea virginica",
+   "uses": [
+    "food/protein",
+    "material/hide-bone-sinew/shell"
+   ],
+   "parts": [
+    "flesh",
+    "shell"
+   ],
+   "hazards": [
+    "legal-restriction",
+    "contaminant-accumulator"
+   ],
+   "source": "editor"
+  },
+  {
+   "name": "Carcinus maenas",
+   "uses": [
+    "food/protein"
+   ],
+   "parts": [
+    "flesh"
+   ],
+   "status": {
+    "range": "introduced",
+    "behavior": "invasive"
+   },
+   "source": "editor"
+  },
+  {
+   "name": "Cipangopaludina chinensis",
+   "uses": [
+    "food/protein"
+   ],
+   "parts": [
+    "flesh"
+   ],
+   "processing": [
+    "cook"
+   ],
+   "status": {
+    "range": "introduced",
+    "behavior": "invasive"
+   },
+   "hazards": [
+    "parasite"
+   ],
+   "source": "editor"
+  },
+  {
+   "name": "Ondatra zibethicus",
+   "uses": [
+    "food/protein",
+    "material/hide-bone-sinew/leather"
+   ],
+   "parts": [
+    "flesh",
+    "hide"
+   ],
+   "hazards": [
+    "legal-restriction"
+   ],
+   "note": "Trapping seasons and licenses apply.",
+   "source": "editor"
+  },
+  {
+   "name": "Odocoileus virginianus",
+   "uses": [
+    "food/protein",
+    "material/hide-bone-sinew/leather",
+    "material/hide-bone-sinew/sinew",
+    "material/hide-bone-sinew/antler"
+   ],
+   "parts": [
+    "flesh",
+    "hide",
+    "sinew",
+    "antler",
+    "bone"
+   ],
+   "hazards": [
+    "legal-restriction"
+   ],
+   "source": "editor"
+  },
+  {
+   "name": "Chelydra serpentina",
+   "uses": [
+    "food/protein"
+   ],
+   "parts": [
+    "flesh"
+   ],
+   "hazards": [
+    "legal-restriction",
+    "contaminant-accumulator"
+   ],
+   "source": "editor"
+  },
+  {
+   "name": "Magicicada septendecim",
+   "uses": [
+    "food/protein"
+   ],
+   "parts": [
+    "whole-animal"
+   ],
+   "processing": [
+    "cook"
+   ],
+   "hazards": [
+    "allergen"
+   ],
+   "note": "Periodical cicada. Collect newly emerged adults or nymphs. Cook before eating. People allergic to shellfish may react to insects.",
+   "source": "editor"
+  },
+  {
+   "name": "Gryllus pennsylvanicus",
+   "uses": [
+    "food/protein"
+   ],
+   "parts": [
+    "whole-animal"
+   ],
+   "processing": [
+    "cook"
+   ],
+   "hazards": [
+    "allergen"
+   ],
+   "note": "Field cricket. Cook before eating. People allergic to shellfish may react to insects.",
+   "source": "editor"
+  },
+  {
+   "name": "Melanoplus differentialis",
+   "uses": [
+    "food/protein"
+   ],
+   "parts": [
+    "whole-animal"
+   ],
+   "processing": [
+    "cook"
+   ],
+   "hazards": [
+    "allergen"
+   ],
+   "note": "Grasshopper. Remove legs and wings; cook to kill parasites. People allergic to shellfish may react to insects.",
+   "source": "editor"
+  },
+  {
+   "name": "Lethocerus americanus",
+   "uses": [
+    "food/protein"
+   ],
+   "parts": [
+    "whole-animal"
+   ],
+   "processing": [
+    "cook"
+   ],
+   "hazards": [
+    "allergen"
+   ],
+   "note": "Giant water bug. Related species are eaten in Southeast Asia. People allergic to shellfish may react to insects.",
+   "source": "editor"
+  },
+  {
+   "name": "Apis mellifera",
+   "uses": [
+    "food/sap-syrup",
+    "food/protein",
+    "material/resin-pitch/waterproofing"
+   ],
+   "parts": [
+    "larva",
+    "whole-animal"
+   ],
+   "processing": [
+    "cook"
+   ],
+   "hazards": [
+    "allergen"
+   ],
+   "note": "Honey, brood and wax. Wild hives are hard to reach safely. People allergic to shellfish may react to insects.",
+   "source": "editor"
+  },
+  {
+   "name": "Vespula maculifrons",
+   "uses": [
+    "food/protein"
+   ],
+   "parts": [
+    "larva"
+   ],
+   "processing": [
+    "cook"
+   ],
+   "hazards": [
+    "allergen"
+   ],
+   "note": "Yellowjacket larvae are eaten in Japan as a related-species tradition. Nests defend aggressively. People allergic to shellfish may react to insects.",
+   "source": "editor"
+  },
+  {
+   "name": "Camponotus pennsylvanicus",
+   "uses": [
+    "food/protein"
+   ],
+   "parts": [
+    "larva",
+    "whole-animal"
+   ],
+   "processing": [
+    "cook"
+   ],
+   "hazards": [
+    "allergen"
+   ],
+   "note": "Carpenter ant brood and adults. People allergic to shellfish may react to insects.",
+   "source": "editor"
+  },
+  {
+   "name": "Danaus plexippus",
+   "hazards": [
+    "toxic-part"
+   ],
+   "note": "Monarchs store cardiac glycosides from milkweed. Bright warning colors often mean a defended insect.",
+   "source": "editor"
+  },
+  {
+   "name": "Epicauta pensylvanica",
+   "hazards": [
+    "toxic-part"
+   ],
+   "note": "Blister beetles contain cantharidin and can be lethal if eaten.",
+   "source": "editor"
+  }
+ ],
+ "materials": [
+  {
+   "id": "min:willemite",
+   "kind": "mineral/silicate",
+   "name": "Willemite",
+   "uses": [
+    "collecting-hobby/fluorescent",
+    "collecting-hobby/specimen"
+   ],
+   "where": "Franklin and Sterling Hill zinc deposits, Sussex County",
+   "note": "Fluoresces bright green under shortwave ultraviolet light.",
+   "source": "editor"
+  },
+  {
+   "id": "min:franklinite",
+   "kind": "mineral/oxide",
+   "name": "Franklinite",
+   "uses": [
+    "collecting-hobby/specimen",
+    "material/ore-metal"
+   ],
+   "where": "Franklin and Sterling Hill, Sussex County",
+   "note": "Named for Franklin, NJ.",
+   "source": "editor"
+  },
+  {
+   "id": "min:zincite",
+   "kind": "mineral/oxide",
+   "name": "Zincite",
+   "uses": [
+    "collecting-hobby/specimen",
+    "material/ore-metal"
+   ],
+   "where": "Franklin and Sterling Hill, Sussex County",
+   "source": "editor"
+  },
+  {
+   "id": "min:prehnite",
+   "kind": "mineral/silicate",
+   "name": "Prehnite",
+   "uses": [
+    "collecting-hobby/specimen",
+    "material/lapidary-gem"
+   ],
+   "where": "Watchung basalt quarries, Passaic and Essex counties",
+   "note": "Occurs with zeolites in the basalt.",
+   "source": "editor"
+  },
+  {
+   "id": "rock:argillite",
+   "kind": "rock/lithic-raw-material",
+   "name": "Argillite (Lockatong and Passaic formations)",
+   "uses": [
+    "material/lithic/knapping"
+   ],
+   "where": "Delaware Valley, Hunterdon and Mercer counties",
+   "note": "Main stone for projectile points in the Delaware Valley before European contact.",
+   "hazards": [
+    "collecting-restriction"
+   ],
+   "source": "editor"
+  },
+  {
+   "id": "earth:bog-iron",
+   "kind": "earth-material/bog-iron",
+   "name": "Bog iron",
+   "uses": [
+    "material/ore-metal"
+   ],
+   "where": "Pine Barrens streams",
+   "note": "Fed colonial and early American furnaces such as Batsto.",
+   "source": "editor"
+  },
+  {
+   "id": "earth:greensand",
+   "kind": "earth-material/marl",
+   "name": "Glauconite greensand marl",
+   "uses": [
+    "ecological/soil-builder"
+   ],
+   "where": "Inner Coastal Plain, Monmouth to Salem counties",
+   "note": "Dug as fertilizer in the 1800s.",
+   "source": "editor"
+  },
+  {
+   "id": "earth:raritan-clay",
+   "kind": "earth-material/clay",
+   "name": "Raritan Formation clay",
+   "uses": [
+    "material/ceramic-clay"
+   ],
+   "where": "Middlesex County (Woodbridge, South Amboy)",
+   "note": "Supported a large brick, tile and pottery industry.",
+   "source": "editor"
+  },
+  {
+   "id": "min:cape-may-diamond",
+   "kind": "mineral/silicate",
+   "name": "Quartz pebbles (\"Cape May diamonds\")",
+   "uses": [
+    "collecting-hobby/specimen",
+    "material/lapidary-gem"
+   ],
+   "where": "Sunset Beach, Cape May Point",
+   "source": "editor"
+  },
+  {
+   "id": "fossil:big-brook",
+   "kind": "fossil/vertebrate",
+   "name": "Cretaceous shark teeth and belemnites",
+   "uses": [
+    "collecting-hobby/fossil-hunting"
+   ],
+   "where": "Big Brook and Ramanessin Brook, Monmouth County",
+   "hazards": [
+    "collecting-restriction"
+   ],
+   "note": "Check current Monmouth County Park System rules on tools and amounts before collecting.",
+   "source": "editor"
+  },
+  {
+   "id": "fossil:nj-amber",
+   "kind": "fossil/amber",
+   "name": "Cretaceous amber",
+   "uses": [
+    "collecting-hobby/specimen"
+   ],
+   "where": "Raritan Formation, Middlesex County",
+   "note": "Known for preserved insects.",
+   "source": "editor"
+  }
+ ],
+ "rules": [
+  {
+   "id": "r-amanitin-lineage",
+   "scope": "amanitin-producing fungi",
+   "claim": "Deadly amatoxins are limited to the genus Amanita.",
+   "verdict": "fails",
+   "valid_where": null,
+   "source": "luo2022",
+   "exceptions": [
+    {
+     "lemma": "Galerina marginata",
+     "note": "Galerina and Lepiota make alpha-amanitin. The genes were most likely acquired by horizontal gene transfer, so the toxin does not follow ancestry.",
+     "source": "luo2022"
+    }
+   ]
+  },
+  {
+   "id": "r-home-lookalike",
+   "scope": "Amanita sect. Phalloideae",
+   "claim": "A mushroom that matches an edible species from home is safe here.",
+   "verdict": "fails",
+   "source": "smedra2022",
+   "exceptions": [
+    {
+     "lemma": "Amanita phalloides",
+     "note": "Refugees in Germany, the Netherlands and Poland were poisoned after mistaking death caps for edible species they knew.",
+     "source": "smedra2022"
+    },
+    {
+     "lemma": "Amanita bisporigera",
+     "note": "Two Hmong families in Minnesota ate a native destroying angel in 2006.",
+     "source": "cdc-mn2018"
+    }
+   ]
+  },
+  {
+   "id": "r-cooking",
+   "scope": "toxic fungi",
+   "claim": "Thorough cooking makes a poisonous mushroom safe.",
+   "verdict": "fails",
+   "source": "smedra2022",
+   "exceptions": [
+    {
+     "lemma": "Amanita phalloides",
+     "note": "Heat does not destroy amatoxins.",
+     "source": "smedra2022"
+    }
+   ]
+  },
+  {
+   "id": "r-lethal-amanita-section",
+   "scope": "Amanita",
+   "claim": "All lethally poisonous Amanita species are in section Phalloideae.",
+   "verdict": "holds",
+   "source": "codjia2020",
+   "exceptions": [
+    {
+     "lemma": "Amanita muscaria",
+     "note": "Outside Phalloideae and not usually lethal, but still poisonous when raw.",
+     "source": "cdc-mn2018"
+    }
+   ]
+  },
+  {
+   "id": "r-apiaceae-roots",
+   "scope": "Apiaceae",
+   "claim": "A white umbel with a carrot-like root is wild carrot.",
+   "verdict": "fails",
+   "source": "editor",
+   "exceptions": [
+    {
+     "lemma": "Cicuta maculata",
+     "note": "Water hemlock is among the most toxic plants in North America.",
+     "source": "editor"
+    },
+    {
+     "lemma": "Conium maculatum",
+     "note": "Poison hemlock grows in the same disturbed ground.",
+     "source": "editor"
+    }
+   ]
+  },
+  {
+   "id": "r-phragmites",
+   "scope": "Phragmites australis",
+   "claim": "Common reed in NJ is always the invasive lineage.",
+   "verdict": "partial",
+   "source": "editor",
+   "exceptions": [
+    {
+     "lemma": "Phragmites australis",
+     "note": "A native subspecies also occurs.",
+     "source": "editor"
+    }
+   ]
+  },
+  {
+   "id": "r-insect-relatives",
+   "scope": "Insecta",
+   "claim": "If its relatives are eaten somewhere, this insect is edible.",
+   "verdict": "partial",
+   "source": "fao2013",
+   "exceptions": [
+    {
+     "lemma": "Epicauta pensylvanica",
+     "note": "Blister beetles (Meloidae) are toxic.",
+     "source": "editor"
+    },
+    {
+     "lemma": "Danaus plexippus",
+     "note": "Insects that store plant toxins can be poisonous.",
+     "source": "editor"
+    }
+   ]
+  }
+ ],
+ "propagation": [
+  {
+   "id": "tacf",
+   "name": "The American Chestnut Foundation (state chapters)",
+   "kind": "restoration-org",
+   "region": "Eastern US",
+   "lemmas": "Castanea dentata",
+   "terms": "Some chapters give free wild-type nuts to members in spring while supplies last.",
+   "url": "https://tacf.org",
+   "verified": 1
+  },
+  {
+   "id": "acr",
+   "name": "American Chestnut Restoration, Inc. (formerly the TACF New York chapter)",
+   "kind": "restoration-org",
+   "region": "Eastern US",
+   "lemmas": "Castanea dentata",
+   "terms": "Reported to send free wild-type nuts on application; not yet checked.",
+   "url": null,
+   "verified": 0
+  },
+  {
+   "id": "ecotype",
+   "name": "The Ecotype Project (CT NOFA) and Eco59 seed collective",
+   "kind": "seed-network",
+   "region": "EPA Ecoregion 59, Northeastern Coastal Zone",
+   "lemmas": null,
+   "terms": "Grows wild-collected, ecotypic native seed through partner farms. Free gift programs not yet checked.",
+   "url": "https://ctnofa.org",
+   "verified": 1
+  },
+  {
+   "id": "wildones",
+   "name": "Wild Ones (local chapters)",
+   "kind": "society-chapter",
+   "region": "US",
+   "lemmas": null,
+   "terms": "Chapters hold seed swaps and winter-sowing events. Check your chapter.",
+   "url": "https://wildones.org",
+   "verified": 0
+  },
+  {
+   "id": "npsnj",
+   "name": "Native Plant Society of New Jersey",
+   "kind": "society-chapter",
+   "region": "US-NJ",
+   "lemmas": null,
+   "terms": "Not yet checked.",
+   "url": "https://npsnj.org",
+   "verified": 0
+  },
+  {
+   "id": "seedlib",
+   "name": "Public seed libraries",
+   "kind": "seed-library",
+   "region": "local",
+   "lemmas": null,
+   "terms": "Many public libraries keep free seed collections. Do not share seed of regulated invasive species.",
+   "url": null,
+   "verified": 0
+  }
+ ],
+ "group_claims": [
+  {
+   "group": "Orthoptera",
+   "uses": [
+    "food/protein"
+   ],
+   "processing": [
+    "cook"
+   ],
+   "hazards": [
+    "allergen",
+    "parasite"
+   ],
+   "note": "Grasshoppers and crickets are among the most widely eaten insects.",
+   "source": "fao2013"
+  },
+  {
+   "group": "Formicidae",
+   "uses": [
+    "food/protein"
+   ],
+   "hazards": [
+    "allergen"
+   ],
+   "source": "fao2013"
+  },
+  {
+   "group": "Cicadidae",
+   "uses": [
+    "food/protein"
+   ],
+   "processing": [
+    "cook"
+   ],
+   "hazards": [
+    "allergen"
+   ],
+   "source": "fao2013"
+  },
+  {
+   "group": "Meloidae",
+   "hazards": [
+    "toxic-part"
+   ],
+   "note": "Blister beetles contain cantharidin.",
+   "source": "editor"
+  },
+  {
+   "group": "Quercus",
+   "uses": [
+    "food/flour-starch",
+    "material/wood/construction",
+    "material/bark/tannin"
+   ],
+   "processing": [
+    "leach"
+   ],
+   "source": "editor"
+  },
+  {
+   "group": "Acer",
+   "uses": [
+    "food/sap-syrup"
+   ],
+   "parts": [
+    "sap"
+   ],
+   "source": "editor"
+  },
+  {
+   "group": "Juglandaceae",
+   "uses": [
+    "food/nuts-seeds",
+    "material/wood/tool-handle"
+   ],
+   "source": "editor"
+  },
+  {
+   "group": "Vaccinium",
+   "uses": [
+    "food/fruit"
+   ],
+   "source": "editor"
+  },
+  {
+   "group": "Rubus",
+   "uses": [
+    "food/fruit"
+   ],
+   "source": "editor"
+  },
+  {
+   "group": "Morchella",
+   "uses": [
+    "food/fungus"
+   ],
+   "hazards": [
+    "toxic-raw"
+   ],
+   "note": "Morels must be cooked.",
+   "source": "editor"
+  },
+  {
+   "group": "Apiaceae",
+   "hazards": [
+    "has-deadly-lookalike"
+   ],
+   "note": "Family contains both food plants and some of the deadliest plants in North America. Identify to species.",
+   "source": "editor"
+  },
+  {
+   "group": "Solanaceae",
+   "hazards": [
+    "toxic-part"
+   ],
+   "note": "Many members contain toxic alkaloids in some parts.",
+   "source": "editor"
+  },
+  {
+   "group": "Phalloideae",
+   "hazards": [
+    "deadly"
+   ],
+   "note": "All lethally poisonous Amanita species belong to this section.",
+   "source": "codjia2020"
+  },
+  {
+   "group": "Bivalvia",
+   "uses": [
+    "food/protein"
+   ],
+   "hazards": [
+    "legal-restriction",
+    "contaminant-accumulator"
+   ],
+   "note": "Filter feeders concentrate toxins and pathogens. Take only from approved waters.",
+   "source": "editor"
+  },
+  {
+   "group": "Decapoda",
+   "uses": [
+    "food/protein"
+   ],
+   "processing": [
+    "cook"
+   ],
+   "hazards": [
+    "parasite"
+   ],
+   "note": "Eat crayfish cooked; raw crayfish can carry lung flukes.",
+   "source": "editor"
+  },
+  {
+   "group": "Typha",
+   "uses": [
+    "food/shoots",
+    "food/roots-tubers",
+    "material/fiber/basketry"
+   ],
+   "source": "editor"
+  }
+ ]
+}
