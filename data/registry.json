@@ -222,7 +222,7 @@
   "access": "open-api (free key)",
   "license": "public domain/CC",
   "url": "https://www.biodiversitylibrary.org",
-  "status": "planned"
+  "status": "integrated"
  },
  {
   "name": "Internet Archive",
@@ -267,7 +267,7 @@
   "access": "open-api",
   "license": "varies",
   "url": "https://core.ac.uk",
-  "status": "planned"
+  "status": "integrated"
  },
  {
   "name": "PubMed Central",
@@ -483,7 +483,7 @@
   "access": "needs-key",
   "license": "See terms",
   "url": "https://native-land.ca/resources/api-docs/",
-  "status": "planned"
+  "status": "integrated"
  },
  {
   "name": "DPLA",
@@ -492,7 +492,7 @@
   "access": "needs-key",
   "license": "CC0 metadata",
   "url": "https://pro.dp.la/developers",
-  "status": "planned"
+  "status": "integrated"
  },
  {
   "name": "Europeana",
@@ -537,7 +537,7 @@
   "access": "open-api",
   "license": "CC per dataset",
   "url": "https://www.globalbioticinteractions.org/",
-  "status": "planned"
+  "status": "integrated"
  },
  {
   "name": "USA National Phenology Network",
@@ -591,6 +591,6 @@
   "access": "open-api",
   "license": "CC BY-SA",
   "url": "https://www.mediawiki.org/wiki/API:Main_page",
-  "status": "planned"
+  "status": "integrated"
  }
 ]

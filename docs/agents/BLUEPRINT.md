@@ -46,6 +46,12 @@ harvest_*.py ──► data/regions/<id>/*.json ──► compile.py <id> ──
 | `pipeline/harvest_phenology.py` | Month-of-year observation counts for a region's most-observed tagged species (field `ph`). The site fetches the rest live. |
 | `pipeline/harvest_lotus.py` | Chemistry from LOTUS (Zenodo 10.5281/zenodo.19360665, CC0): compounds per species with pathway, superclass and class (NPClassifier) and the DOI of each study. Common compound names come from PubChem by InChIKey. Writes `data/lotus.json`; compile adds `chem/<pathway>` tags and `docs/data/<id>/chem.json`. |
 | `pipeline/harvest_nutrition.py` | Nutrients per 100 g from USDA SR28 (public domain), matched by the scientific name SR28 gives each food; a few hand matches; genus-level foods (for example acorns, `Quercus spp.`) are marked as genus-level. Writes `data/nutrition.json`. |
+| `pipeline/harvest_wplists.py` | Tags from English Wikipedia list articles (poisonous plants, deadly mushrooms, edible seeds, herbalism, psychoactive plants, woods and others; 26 lists). Takes only listed items (first link in each bullet or table row, before "See also"), resolves them to Wikidata items, and records each list's revision. Tier 3; genus articles count only on warning lists. Wikipedia refuses heavy anonymous traffic from shared cloud addresses, so run it from a home PC if refused. |
+| `pipeline/harvest_globi.py` | Species interactions from GloBI (eats, eaten by, parasite of, pollinates, host of...). Drops "interacts with" and "co-occurs with". Detail goes to chem.json as `ix`; entries get `hi` (count). |
+| `pipeline/harvest_core.py` | Open-access papers per species from CORE (needs CORE_KEY). Detail to chem.json as `pp`; entries get `hp`. CORE is slow (several seconds a query) and rejects long OR queries. |
+| `pipeline/harvest_nativeland.py` | Indigenous territories, languages and treaties over a region from Native Land Digital (needs NATIVE_LAND_KEY): names, links and share of sample points only. Shown by the wiki directive `{{territories}}`. |
+| `pipeline/harvest_objects_dpla.py` | DPLA records of physical objects for each form (needs DPLA_KEY). Shown on form pages with the Smithsonian sample. |
+| `tools/check_no_keys.py` | Blocks a publish if any key value from the key files appears in a file git would upload. Run by push_to_github.bat. |
 | `pipeline/harvest_gbif_download.py` | GBIF bulk occurrence download for the region (needs a GBIF account; citable DOI). |
 | `pipeline/harvest_firsthand.py` | Short quotes per species from public-domain works on the Internet Archive (Kalm, Heckewelder, Zeisberger, Densmore, Mason, Rau). Filters out index lines, tables and sentences without a use word. Field `fh`. |
 | `pipeline/harvest_bhl.py` | Biodiversity Heritage Library links for bibliography works (needs a free key). |
@@ -98,7 +104,7 @@ harvest_*.py ──► data/regions/<id>/*.json ──► compile.py <id> ──
 
 ## 4d. Keys
 
-API keys live only on the editor's PC: `tools/keys.json` (git-ignored) and the shared file `Documents\Claude\api-keys.json`, which other tools and agents on that PC may read. Never commit keys or copy them into `docs/`. Harvesters read keys from environment variables of the same names (SI_KEY, BHL_KEY, MINDAT_KEY, CORE_KEY, NATIVE_LAND_KEY, DPLA_KEY, EUROPEANA_KEY, TROVE_KEY, PROTECTED_PLANET_TOKEN, GBIF_USER, GBIF_PASSWORD, GBIF_EMAIL); the workbench sets them.
+API keys never go in the site, in browser code, in the repository or in any published file. Keyed APIs run only in local scripts or in the GitHub Action, which gets keys from repository secrets (push_to_github.bat copies them there with `gh secret set`); only the resulting data is published. Keys live on the editor's PC: `tools/keys.json` (git-ignored) and the shared file `Documents\Claude\api-keys.json`, which other tools and agents on that PC may read. Never commit keys or copy them into `docs/`. Harvesters read keys from environment variables of the same names (SI_KEY, BHL_KEY, MINDAT_KEY, CORE_KEY, NATIVE_LAND_KEY, DPLA_KEY, EUROPEANA_KEY, TROVE_KEY, PROTECTED_PLANET_TOKEN, GBIF_USER, GBIF_PASSWORD, GBIF_EMAIL); the workbench sets them.
 
 ## 4c. Writing standards
 

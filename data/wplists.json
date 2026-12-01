@@ -1,0 +1,17025 @@
+{
+"List of poisonous plants": {
+"tag": "hazard/toxic-part",
+"genus": true,
+"method": "list-items",
+"items": [
+[
+"Q101711",
+"Lily of the valley"
+],
+[
+"Q10694475",
+"Cascabela thevetia"
+],
+[
+"Q1076038",
+"Perilla frutescens"
+],
+[
+"Q10998",
+"Potato"
+],
+[
+"Q109995",
+"Galanthus nivalis"
+],
+[
+"Q1160961",
+"Aleurites moluccanus"
+],
+[
+"Q1166136",
+"Lima bean"
+],
+[
+"Q119135",
+"Paris quadrifolia"
+],
+[
+"Q1195489",
+"Symplocarpus foetidus"
+],
+[
+"Q12004",
+"Oak"
+],
+[
+"Q122990",
+"Daphne (plant)"
+],
+[
+"Q1235131",
+"Kalmia latifolia"
+],
+[
+"Q13110806",
+"Cleistanthus collinus"
+],
+[
+"Q131448",
+"Sambucus"
+],
+[
+"Q1335106",
+"Dryopteris"
+],
+[
+"Q1341190",
+"Rhododendron ferrugineum"
+],
+[
+"Q1345646",
+"Codiaeum variegatum"
+],
+[
+"Q137831",
+"Kalanchoe delagoensis"
+],
+[
+"Q1422363",
+"Vernicia fordii"
+],
+[
+"Q144322",
+"Phoradendron"
+],
+[
+"Q14566105",
+"Sanguinaria"
+],
+[
+"Q145686",
+"Iris sibirica"
+],
+[
+"Q145781",
+"Cytisus scoparius"
+],
+[
+"Q146400",
+"Solanum nigrum"
+],
+[
+"Q147010",
+"Chondrodendron tomentosum"
+],
+[
+"Q147184",
+"Laburnum"
+],
+[
+"Q147192",
+"Caltha palustris"
+],
+[
+"Q147345",
+"Viscum"
+],
+[
+"Q1475749",
+"Solanum pseudocapsicum"
+],
+[
+"Q147641",
+"Aquilegia"
+],
+[
+"Q147648",
+"Adonis vernalis"
+],
+[
+"Q147707",
+"Solanum dulcamara"
+],
+[
+"Q147834",
+"Helleborus niger"
+],
+[
+"Q147852",
+"Agrostemma githago"
+],
+[
+"Q147861",
+"Rhamnus cathartica"
+],
+[
+"Q149094",
+"Clivia miniata"
+],
+[
+"Q1509784",
+"Nicandra physalodes"
+],
+[
+"Q1521382",
+"Caladium"
+],
+[
+"Q152553",
+"Colchicum autumnale"
+],
+[
+"Q1545761",
+"Grevillea"
+],
+[
+"Q155833",
+"Nerium"
+],
+[
+"Q155867",
+"Ricinus"
+],
+[
+"Q155874",
+"Agave"
+],
+[
+"Q155904",
+"Aconitum"
+],
+[
+"Q155997",
+"Hydrangea"
+],
+[
+"Q156091",
+"Atropa bella-donna"
+],
+[
+"Q15630491",
+"Jacobaea vulgaris"
+],
+[
+"Q156807",
+"Chelidonium majus"
+],
+[
+"Q156811",
+"Lupinus"
+],
+[
+"Q156969",
+"Areca catechu"
+],
+[
+"Q1572090",
+"Podophyllum peltatum"
+],
+[
+"Q157428",
+"Hyacinthus orientalis"
+],
+[
+"Q157508",
+"Prunus laurocerasus"
+],
+[
+"Q157555",
+"Digitalis purpurea"
+],
+[
+"Q157591",
+"Consolida"
+],
+[
+"Q157968",
+"Parthenocissus quinquefolia"
+],
+[
+"Q159116",
+"Wisteria sinensis"
+],
+[
+"Q159370",
+"Erysimum cheiri"
+],
+[
+"Q160107",
+"Delphinium"
+],
+[
+"Q161058",
+"Hyoscyamus niger"
+],
+[
+"Q161120",
+"Passiflora caerulea"
+],
+[
+"Q161171",
+"Lamprocapnos"
+],
+[
+"Q161235",
+"Mentha pulegium"
+],
+[
+"Q161378",
+"Dioscorea communis"
+],
+[
+"Q161379",
+"Euonymus europaeus"
+],
+[
+"Q161517",
+"Cycas revoluta"
+],
+[
+"Q161809",
+"Epipremnum aureum"
+],
+[
+"Q161828",
+"Lycoris radiata"
+],
+[
+"Q161870",
+"Veratrum"
+],
+[
+"Q162075",
+"Phytolacca"
+],
+[
+"Q162088",
+"Lolium temulentum"
+],
+[
+"Q162093",
+"Lathyrus sativus"
+],
+[
+"Q162171",
+"Melia azedarach"
+],
+[
+"Q1627106",
+"Melianthus major"
+],
+[
+"Q165424",
+"Prunus padus"
+],
+[
+"Q1664523",
+"Dermatophyllum secundiflorum"
+],
+[
+"Q1721924",
+"Physostigma venenosum"
+],
+[
+"Q1777115",
+"Toxicodendron"
+],
+[
+"Q1786332",
+"Scopolia carniolica"
+],
+[
+"Q179729",
+"Taxus baccata"
+],
+[
+"Q1818309",
+"Oenanthe crocata"
+],
+[
+"Q1822458",
+"Acokanthera"
+],
+[
+"Q189393",
+"Rhododendron"
+],
+[
+"Q190545",
+"Prunus"
+],
+[
+"Q190887",
+"Abrus precatorius"
+],
+[
+"Q191019",
+"Vitis"
+],
+[
+"Q191514",
+"Cerbera odollam"
+],
+[
+"Q192190",
+"Ilex aquifolium"
+],
+[
+"Q192497",
+"Datura"
+],
+[
+"Q1944342",
+"Menispermum"
+],
+[
+"Q1945905",
+"Zantedeschia aethiopica"
+],
+[
+"Q1945962",
+"Calla"
+],
+[
+"Q2024246",
+"Urtica ferox"
+],
+[
+"Q207848",
+"Arnica montana"
+],
+[
+"Q208253",
+"Poinsettia"
+],
+[
+"Q2093588",
+"Cicuta"
+],
+[
+"Q213548",
+"Pteridium aquilinum"
+],
+[
+"Q2175092",
+"Gloriosa superba"
+],
+[
+"Q218041",
+"Conium maculatum"
+],
+[
+"Q218123",
+"Plumeria"
+],
+[
+"Q2249031",
+"Heliotropium indicum"
+],
+[
+"Q2333372",
+"Pieris japonica"
+],
+[
+"Q23501",
+"Tomato"
+],
+[
+"Q239835",
+"Anthurium"
+],
+[
+"Q247714",
+"Rhododendron tomentosum"
+],
+[
+"Q2499207",
+"Dicentra cucullaria"
+],
+[
+"Q2591210",
+"Rhododendron luteum"
+],
+[
+"Q2600107",
+"Heracleum sosnowskyi"
+],
+[
+"Q26354",
+"Hedera helix"
+],
+[
+"Q26899",
+"Aesculus hippocastanum"
+],
+[
+"Q2705512",
+"Strophanthus gratus"
+],
+[
+"Q2707469",
+"Zigadenus"
+],
+[
+"Q2714447",
+"Actaea pachypoda"
+],
+[
+"Q2714475",
+"Coriaria myrtifolia"
+],
+[
+"Q2724976",
+"Myristica fragrans"
+],
+[
+"Q272945",
+"Strychnos nux-vomica"
+],
+[
+"Q2732360",
+"Duranta erecta"
+],
+[
+"Q28367",
+"Asparagus"
+],
+[
+"Q2842189",
+"Malus florentina"
+],
+[
+"Q287809",
+"Pulsatilla cernua"
+],
+[
+"Q29465",
+"Narcissus (plant)"
+],
+[
+"Q30056",
+"Daucus carota"
+],
+[
+"Q310041",
+"Macadamia"
+],
+[
+"Q311994",
+"Adenium obesum"
+],
+[
+"Q3271463",
+"Ageratina altissima"
+],
+[
+"Q332469",
+"Lantana camara"
+],
+[
+"Q3845272",
+"Marah oregana"
+],
+[
+"Q3919027",
+"Mangifera indica"
+],
+[
+"Q417145",
+"Ackee"
+],
+[
+"Q42339",
+"Phaseolus vulgaris"
+],
+[
+"Q42708572",
+"Notobubon galbanum"
+],
+[
+"Q472943",
+"Robinia"
+],
+[
+"Q49391",
+"Allium"
+],
+[
+"Q4992358",
+"Cephalanthus occidentalis"
+],
+[
+"Q5194627",
+"Lilium"
+],
+[
+"Q5247669",
+"Deathcamas"
+],
+[
+"Q5272451",
+"Dichapetalum cymosum"
+],
+[
+"Q5419710",
+"Excoecaria agallocha"
+],
+[
+"Q545550",
+"Mandragora officinarum"
+],
+[
+"Q549418",
+"Kentucky coffeetree"
+],
+[
+"Q55813553",
+"Anemonoides nemorosa"
+],
+[
+"Q598601",
+"Xanthium"
+],
+[
+"Q636480",
+"Manchineel"
+],
+[
+"Q6373814",
+"Karwinskia humboldtiana"
+],
+[
+"Q683404",
+"Argemone mexicana"
+],
+[
+"Q7218332",
+"Rheum rhaponticum"
+],
+[
+"Q738915",
+"Dieffenbachia"
+],
+[
+"Q753099",
+"Privet"
+],
+[
+"Q757262",
+"Brugmansia"
+],
+[
+"Q81513",
+"Citrus"
+],
+[
+"Q826602",
+"Heracleum mantegazzianum"
+],
+[
+"Q83124",
+"Cassava"
+],
+[
+"Q836366",
+"Arum maculatum"
+],
+[
+"Q882908",
+"Nicotiana glauca"
+],
+[
+"Q89",
+"Apple"
+],
+[
+"Q978130",
+"Gelsemium sempervirens"
+]
+],
+"revid": 1388713570,
+"retrieved": "2026-11-30",
+"url": "https://en.wikipedia.org/w/index.php?title=List+of+poisonous+plants&oldid=1388713570"
+},
+"List of poisonous mushroom species": {
+"tag": "hazard/toxic-part",
+"genus": true,
+"method": "list-items",
+"items": [
+[
+"Q104095368",
+"Paralepistopsis acromelalga"
+],
+[
+"Q1043730",
+"Omphalotus olearius"
+],
+[
+"Q10458525",
+"Conocybe rugosa"
+],
+[
+"Q10543371",
+"Panaeolus cinctulus"
+],
+[
+"Q10597630",
+"Neonothopanus nambi"
+],
+[
+"Q1063083",
+"Amanita gemmata"
+],
+[
+"Q107151017",
+"Inocybe rimosa"
+],
+[
+"Q107690086",
+"Galerina indica"
+],
+[
+"Q1084167",
+"Cortinarius cinnamomeus"
+],
+[
+"Q1111372",
+"Amanita altipes"
+],
+[
+"Q11287021",
+"Amanita ibotengutake"
+],
+[
+"Q11326253",
+"Tricholoma muscarium"
+],
+[
+"Q1142857",
+"Suillus granulatus"
+],
+[
+"Q1154887",
+"Sarcosphaera"
+],
+[
+"Q1210127",
+"Scleroderma citrinum"
+],
+[
+"Q124173578",
+"Amanita petalinivolva"
+],
+[
+"Q1257786",
+"Ramaria formosa"
+],
+[
+"Q131227",
+"Amanita muscaria"
+],
+[
+"Q1333853",
+"Inocybe geophylla"
+],
+[
+"Q1349044",
+"Agaricus xanthodermus"
+],
+[
+"Q1377524",
+"Lactarius helvus"
+],
+[
+"Q1393937",
+"Leucocoprinus birnbaumii"
+],
+[
+"Q1402263",
+"Clitocybe dealbata"
+],
+[
+"Q1424216",
+"Entoloma sinuatum"
+],
+[
+"Q1462244",
+"Helvella lacunosa"
+],
+[
+"Q146693",
+"Chlorophyllum molybdites"
+],
+[
+"Q1500783",
+"Mycena pura"
+],
+[
+"Q1516648",
+"Helvella crispa"
+],
+[
+"Q1530713",
+"Lactarius chrysorrheus"
+],
+[
+"Q1552361",
+"Stropharia aeruginosa"
+],
+[
+"Q15632920",
+"Helvella dryophila"
+],
+[
+"Q15632922",
+"Helvella vespertina"
+],
+[
+"Q15637423",
+"Trogia venenata"
+],
+[
+"Q1614842",
+"Agaricus moelleri"
+],
+[
+"Q1615287",
+"Agaricus californicus"
+],
+[
+"Q1673664",
+"Amanita eliae"
+],
+[
+"Q16974092",
+"Amanita roseotincta"
+],
+[
+"Q1710523",
+"Paralepistopsis amoenolens"
+],
+[
+"Q1757505",
+"Mycena rosea"
+],
+[
+"Q1784198",
+"Amanita ceciliae"
+],
+[
+"Q180150",
+"Hebeloma crustuliniforme"
+],
+[
+"Q1824920",
+"Inocybe lilacina"
+],
+[
+"Q18477767",
+"Amanita chlorinosma"
+],
+[
+"Q18760400",
+"Amanita gioiosa"
+],
+[
+"Q188643",
+"Amanita phalloides"
+],
+[
+"Q1928462",
+"Tricholoma pardinum"
+],
+[
+"Q1934877",
+"Amanita farinosa"
+],
+[
+"Q1935987",
+"Amanita flavoconia"
+],
+[
+"Q1943327",
+"Amanita abrupta"
+],
+[
+"Q1946154",
+"Amanita parvipantherina"
+],
+[
+"Q1947219",
+"Amanita smithiana"
+],
+[
+"Q1951851",
+"Amanita cokeri"
+],
+[
+"Q19595857",
+"Amanita breckonii"
+],
+[
+"Q198709",
+"Hypholoma lateritium"
+],
+[
+"Q2031545",
+"Turbinellus floccosus"
+],
+[
+"Q204117",
+"Hapalopilus rutilans"
+],
+[
+"Q20721676",
+"Rubroboletus lupinus"
+],
+[
+"Q21239535",
+"Amanita heterochroma"
+],
+[
+"Q241024",
+"Russula olivacea"
+],
+[
+"Q2422232",
+"Entoloma rhodopolium"
+],
+[
+"Q248829",
+"Galerina marginata"
+],
+[
+"Q25428169",
+"Amanita viscidolutea"
+],
+[
+"Q256970",
+"Calocera viscosa"
+],
+[
+"Q259135",
+"Amanita porphyria"
+],
+[
+"Q2614222",
+"Cortinarius gentilis"
+],
+[
+"Q26203731",
+"Rubroboletus satanas"
+],
+[
+"Q2656745",
+"Rubroboletus legaliae"
+],
+[
+"Q2669175",
+"Agaricus placomyces"
+],
+[
+"Q2712563",
+"Inocybe hystrix"
+],
+[
+"Q2713909",
+"Amanita echinocephala"
+],
+[
+"Q2714643",
+"Hebeloma sinapizans"
+],
+[
+"Q28164779",
+"Amanita velatipes"
+],
+[
+"Q2992882",
+"Inocybe lacera"
+],
+[
+"Q312756",
+"Tricholoma equestre"
+],
+[
+"Q3817466",
+"Clitocybe fragrans"
+],
+[
+"Q4033852",
+"Amanita albocreata"
+],
+[
+"Q4033854",
+"Amanita frostiana"
+],
+[
+"Q4033859",
+"Amanita parcivolvata"
+],
+[
+"Q4033863",
+"Amanita wellsii"
+],
+[
+"Q4033869",
+"Amanita xanthocephala"
+],
+[
+"Q4347254",
+"Aureonarius callisteus"
+],
+[
+"Q4519918",
+"Agaricus phaeolepidotus"
+],
+[
+"Q45547",
+"Amanita pantherina"
+],
+[
+"Q4691340",
+"Agaricus hondensis"
+],
+[
+"Q473745",
+"Armillaria mellea"
+],
+[
+"Q4739867",
+"Amanita aprica"
+],
+[
+"Q4739878",
+"Amanita nehuta"
+],
+[
+"Q4739882",
+"Amanita pseudoporphyria"
+],
+[
+"Q4739887",
+"Amanita rubrovolvata"
+],
+[
+"Q49627917",
+"Amanita neo-ovoidea"
+],
+[
+"Q503359",
+"Psilocybe semilanceata"
+],
+[
+"Q5173328",
+"Cortinarius smithii"
+],
+[
+"Q5228355",
+"Entoloma albidum"
+],
+[
+"Q54356860",
+"Ampulloclitocybe clavipes"
+],
+[
+"Q56556387",
+"Turbinellus kauffmanii"
+],
+[
+"Q583388",
+"Tricholoma sulphureum"
+],
+[
+"Q590843",
+"Imperator torosus"
+],
+[
+"Q614625",
+"Russula emetica"
+],
+[
+"Q61944831",
+"Discina ancilis"
+],
+[
+"Q7090729",
+"Omphalotus illudens"
+],
+[
+"Q7090731",
+"Omphalotus japonicus"
+],
+[
+"Q7090734",
+"Omphalotus olivascens"
+],
+[
+"Q728673",
+"Coprinopsis atramentaria"
+],
+[
+"Q7382388",
+"Russula subnigricans"
+],
+[
+"Q742673",
+"Amanita regalis"
+],
+[
+"Q752507",
+"Hypholoma fasciculare"
+],
+[
+"Q757119",
+"Shaggy parasol"
+],
+[
+"Q757125",
+"Clitocybe nebularis"
+],
+[
+"Q811152",
+"Ramaria pallida"
+],
+[
+"Q81164537",
+"Amanita pseudoregalis"
+],
+[
+"Q855482",
+"Lepiota cristata"
+],
+[
+"Q865540",
+"Lactarius torminosus"
+],
+[
+"Q882829",
+"Imperator rhodopurpureus"
+],
+[
+"Q892033",
+"Omphalotus nidiformis"
+],
+[
+"Q922887",
+"Echinoderma asperum"
+],
+[
+"Q933206",
+"Coprinellus micaceus"
+],
+[
+"Q935729",
+"Amanita citrina"
+],
+[
+"Q941733",
+"Schizophyllum commune"
+],
+[
+"Q96776498",
+"Rubroboletus pulcherrimus"
+]
+],
+"revid": 1386067128,
+"retrieved": "2026-11-30",
+"url": "https://en.wikipedia.org/w/index.php?title=List+of+poisonous+mushroom+species&oldid=1386067128"
+},
+"List of deadly mushroom species": {
+"tag": "hazard/deadly",
+"genus": false,
+"method": "list-items",
+"items": [
+[
+"Q10458525",
+"Conocybe rugosa"
+],
+[
+"Q10557687",
+"Lepiota brunneolilacea"
+],
+[
+"Q107805287",
+"Inosperma erubescens"
+],
+[
+"Q131227",
+"Amanita muscaria"
+],
+[
+"Q1345689",
+"Calonarius splendens"
+],
+[
+"Q136544771",
+"Amanita amerivirosa"
+],
+[
+"Q1367003",
+"Cortinarius orellanus"
+],
+[
+"Q1402263",
+"Clitocybe dealbata"
+],
+[
+"Q1424216",
+"Entoloma sinuatum"
+],
+[
+"Q146693",
+"Chlorophyllum molybdites"
+],
+[
+"Q15637423",
+"Trogia venenata"
+],
+[
+"Q1615505",
+"Amanita subjunquillea"
+],
+[
+"Q188643",
+"Amanita phalloides"
+],
+[
+"Q1947219",
+"Amanita smithiana"
+],
+[
+"Q19595858",
+"Amanita fuliginea"
+],
+[
+"Q217227",
+"Claviceps purpurea"
+],
+[
+"Q2375450",
+"Lepiota brunneoincarnata"
+],
+[
+"Q2450117",
+"Pleurocybella porrigens"
+],
+[
+"Q248829",
+"Galerina marginata"
+],
+[
+"Q24882907",
+"Cortinarius eartoxicus"
+],
+[
+"Q2640668",
+"Lepiota castanea"
+],
+[
+"Q2720057",
+"Lepiota helveola"
+],
+[
+"Q2720076",
+"Clitocybe rivulosa"
+],
+[
+"Q2841084",
+"Amanita exitialis"
+],
+[
+"Q2841086",
+"Amanita arocheae"
+],
+[
+"Q3094697",
+"Galerina sulciceps"
+],
+[
+"Q312756",
+"Tricholoma equestre"
+],
+[
+"Q4033858",
+"Amanita bisporigera"
+],
+[
+"Q4259141",
+"Lepiota subincarnata"
+],
+[
+"Q44109348",
+"Amanita subpallidorosea"
+],
+[
+"Q472817",
+"Amanita virosa"
+],
+[
+"Q4739877",
+"Amanita magnivelaris"
+],
+[
+"Q4739884",
+"Amanita sphaerobulbosa"
+],
+[
+"Q518069",
+"Paxillus involutus"
+],
+[
+"Q571885",
+"Amanita verna"
+],
+[
+"Q588770",
+"Amanita ocreata"
+],
+[
+"Q7090729",
+"Omphalotus illudens"
+],
+[
+"Q7090731",
+"Omphalotus japonicus"
+],
+[
+"Q7382388",
+"Russula subnigricans"
+],
+[
+"Q752507",
+"Hypholoma fasciculare"
+],
+[
+"Q864070",
+"Trichoderma cornu-damae"
+],
+[
+"Q865540",
+"Lactarius torminosus"
+],
+[
+"Q900804",
+"Gyromitra esculenta"
+],
+[
+"Q944328",
+"Cortinarius rubellus"
+],
+[
+"Q96776498",
+"Rubroboletus pulcherrimus"
+]
+],
+"revid": 1380068057,
+"retrieved": "2026-11-30",
+"url": "https://en.wikipedia.org/w/index.php?title=List+of+deadly+mushroom+species&oldid=1380068057"
+},
+"List of poisonous animals": {
+"tag": "hazard/toxic-part",
+"genus": true,
+"method": "list-items",
+"items": [
+[
+"Q10534901",
+"Colorado River toad"
+],
+[
+"Q1059055",
+"Zhenniao"
+],
+[
+"Q1149509",
+"Garter snake"
+],
+[
+"Q1205117",
+"Asiatic toad"
+],
+[
+"Q127470",
+"Sea cucumber"
+],
+[
+"Q133273013",
+"Ascarosepion pfefferi"
+],
+[
+"Q146375",
+"Common toad"
+],
+[
+"Q1545142",
+"Taricha"
+],
+[
+"Q1627754",
+"Mantella"
+],
+[
+"Q18086809",
+"Birdwing"
+],
+[
+"Q18518909",
+"Plectaster"
+],
+[
+"Q185631",
+"Nemertea"
+],
+[
+"Q18952",
+"Polychaete"
+],
+[
+"Q193921",
+"Barracuda"
+],
+[
+"Q197959",
+"Blue-capped ifrit"
+],
+[
+"Q1996924",
+"Rhabdophis"
+],
+[
+"Q201701",
+"Tetraodontidae"
+],
+[
+"Q2068481",
+"Erebidae"
+],
+[
+"Q2296149",
+"Southern corroboree frog"
+],
+[
+"Q2307787",
+"Actinopyga agassizii"
+],
+[
+"Q2324996",
+"Anaxyrus fowleri"
+],
+[
+"Q243242",
+"European green toad"
+],
+[
+"Q247412",
+"Spur-winged goose"
+],
+[
+"Q2512915",
+"Shrikethrush"
+],
+[
+"Q2776605",
+"Negombata magnifica"
+],
+[
+"Q28358",
+"Common quail"
+],
+[
+"Q297115",
+"Blister beetle"
+],
+[
+"Q321087",
+"Cane toad"
+],
+[
+"Q3314783",
+"Bipalium kewense"
+],
+[
+"Q3326583",
+"Rhodactis"
+],
+[
+"Q3389348",
+"Pitohui"
+],
+[
+"Q370444",
+"Greenland shark"
+],
+[
+"Q3952232",
+"Palythoa"
+],
+[
+"Q427688",
+"Danainae"
+],
+[
+"Q4670177",
+"Northern corroboree frog"
+],
+[
+"Q53750",
+"Poison dart frog"
+],
+[
+"Q540649",
+"Blue-ringed octopus"
+],
+[
+"Q556018",
+"Battus (butterfly)"
+],
+[
+"Q558506",
+"Diamphidia"
+],
+[
+"Q629204",
+"Carolina parakeet"
+],
+[
+"Q648406",
+"Xanthidae"
+],
+[
+"Q694496",
+"American toad"
+],
+[
+"Q74941",
+"Slow loris"
+],
+[
+"Q769234",
+"Cinnabar moth"
+],
+[
+"Q9064643",
+"Trichoplax"
+]
+],
+"revid": 1367859799,
+"retrieved": "2026-11-30",
+"url": "https://en.wikipedia.org/w/index.php?title=List+of+poisonous+animals&oldid=1367859799"
+},
+"List of venomous animals": {
+"tag": "hazard/caution",
+"genus": true,
+"method": "list-items",
+"items": [
+[
+"Q100898",
+"Missulena"
+],
+[
+"Q10282840",
+"Rattlesnake"
+],
+[
+"Q10667467",
+"Rabbitfish"
+],
+[
+"Q10820138",
+"Solenodon"
+],
+[
+"Q111446938",
+"Pygmy slow loris"
+],
+[
+"Q1245778",
+"Squalidae"
+],
+[
+"Q1248772",
+"Eastern copperhead"
+],
+[
+"Q1308639",
+"Rhabdophis tigrinus"
+],
+[
+"Q13396094",
+"Synanceia"
+],
+[
+"Q1394421",
+"Hydrophis belcheri"
+],
+[
+"Q140435",
+"Cone snail"
+],
+[
+"Q1409317",
+"Steatoda"
+],
+[
+"Q146377",
+"Parabuthus"
+],
+[
+"Q147256",
+"Sea anemone"
+],
+[
+"Q1520949",
+"Tiger snake"
+],
+[
+"Q15343",
+"Platypus"
+],
+[
+"Q163656",
+"Viper"
+],
+[
+"Q171446",
+"Coral"
+],
+[
+"Q1759945",
+"Typhlonectes compressicauda"
+],
+[
+"Q1766543",
+"Northern short-tailed shrew"
+],
+[
+"Q1769360",
+"Southern short-tailed shrew"
+],
+[
+"Q1770017",
+"Elliot's short-tailed shrew"
+],
+[
+"Q181989",
+"Hydrozoa"
+],
+[
+"Q183280",
+"Stargazer (fish)"
+],
+[
+"Q186554",
+"Elapidae"
+],
+[
+"Q192416",
+"Chaetognatha"
+],
+[
+"Q1933958",
+"Tityus (genus)"
+],
+[
+"Q194425",
+"Mamba"
+],
+[
+"Q1950866",
+"Recluse spider"
+],
+[
+"Q195293",
+"Pseudonaja"
+],
+[
+"Q195505",
+"Pseudechis"
+],
+[
+"Q195567",
+"Acanthophis"
+],
+[
+"Q207058",
+"Gila monster"
+],
+[
+"Q209067",
+"European mole"
+],
+[
+"Q2131058",
+"Ablabys taenianotus"
+],
+[
+"Q213383",
+"Tarantula"
+],
+[
+"Q2303322",
+"Cobra"
+],
+[
+"Q2369750",
+"Heteropneustes fossilis"
+],
+[
+"Q2483934",
+"Estuary cobbler"
+],
+[
+"Q2582578",
+"Atractaspis engaddensis"
+],
+[
+"Q26395",
+"Fire salamander"
+],
+[
+"Q2700678",
+"Corythomantis greeningi"
+],
+[
+"Q2702846",
+"Centruroides"
+],
+[
+"Q2707083",
+"Aipysurus duboisii"
+],
+[
+"Q282625",
+"Bruno's casque-headed frog"
+],
+[
+"Q29042843",
+"Hexophthalma"
+],
+[
+"Q2976567",
+"Glyptauchen"
+],
+[
+"Q301084",
+"Mexican beaded lizard"
+],
+[
+"Q30178",
+"Jellyfish"
+],
+[
+"Q312038",
+"Phoneutria"
+],
+[
+"Q3141170",
+"Hottentotta"
+],
+[
+"Q330548",
+"Russell's viper"
+],
+[
+"Q385932",
+"Latrodectus"
+],
+[
+"Q386535",
+"Scorpaenidae"
+],
+[
+"Q41085513",
+"Mediterranean water shrew"
+],
+[
+"Q43447",
+"Centipede"
+],
+[
+"Q465986",
+"Eurasian water shrew"
+],
+[
+"Q468875",
+"Bothrops"
+],
+[
+"Q475711",
+"Lionfish"
+],
+[
+"Q48186",
+"King cobra"
+],
+[
+"Q490800",
+"Remipedia"
+],
+[
+"Q52687525",
+"Australian funnel-web spider"
+],
+[
+"Q5290058",
+"Chimaera"
+],
+[
+"Q5328202",
+"Stingray"
+],
+[
+"Q534989",
+"Iberian ribbed newt"
+],
+[
+"Q540649",
+"Blue-ringed octopus"
+],
+[
+"Q550307",
+"Meiacanthus grammistes"
+],
+[
+"Q572669",
+"Savanna vine snake"
+],
+[
+"Q593236",
+"Fattail scorpion"
+],
+[
+"Q59576",
+"Catfish"
+],
+[
+"Q608757",
+"Siphonops annulatus"
+],
+[
+"Q649808",
+"Weever"
+],
+[
+"Q651244",
+"Coral snake"
+],
+[
+"Q7386",
+"Ant"
+],
+[
+"Q7391",
+"Bee"
+],
+[
+"Q74941",
+"Slow loris"
+],
+[
+"Q752389",
+"Bungarus"
+],
+[
+"Q766057",
+"Lachesis (genus)"
+],
+[
+"Q767055",
+"Plotosus lineatus"
+],
+[
+"Q773744",
+"Deathstalker"
+],
+[
+"Q81228",
+"Monitor lizard"
+],
+[
+"Q81825",
+"Caterpillar"
+],
+[
+"Q818485",
+"Echis carinatus"
+],
+[
+"Q83483",
+"Sea urchin"
+],
+[
+"Q852348",
+"Taipan"
+],
+[
+"Q867549",
+"Batrachoididae"
+],
+[
+"Q893048",
+"Boomslang"
+],
+[
+"Q934289",
+"Sicarius (spider)"
+],
+[
+"Q98876",
+"Macrothele"
+]
+],
+"revid": 1388386819,
+"retrieved": "2026-11-30",
+"url": "https://en.wikipedia.org/w/index.php?title=List+of+venomous+animals&oldid=1388386819"
+},
+"List of plants poisonous to equines": {
+"tag": "hazard/toxic-part",
+"genus": false,
+"method": "list-items",
+"items": [
+[
+"Q1194614",
+"Rudbeckia laciniata"
+],
+[
+"Q12004",
+"Oak"
+],
+[
+"Q1235131",
+"Kalmia latifolia"
+],
+[
+"Q131219",
+"Taraxacum officinale"
+],
+[
+"Q13182",
+"Lychee"
+],
+[
+"Q135788",
+"Moraea"
+],
+[
+"Q141267",
+"Aleurites"
+],
+[
+"Q1424322",
+"Oxytropis"
+],
+[
+"Q146130",
+"Ranunculus"
+],
+[
+"Q146555",
+"Solanum"
+],
+[
+"Q146567",
+"Euphorbia"
+],
+[
+"Q155833",
+"Nerium"
+],
+[
+"Q155867",
+"Ricinus"
+],
+[
+"Q156091",
+"Atropa bella-donna"
+],
+[
+"Q156414",
+"Centaurea"
+],
+[
+"Q156421",
+"Artemisia (plant)"
+],
+[
+"Q156533",
+"Digitalis"
+],
+[
+"Q156635",
+"Trifolium pratense"
+],
+[
+"Q156811",
+"Lupinus"
+],
+[
+"Q157184",
+"Astragalus (plant)"
+],
+[
+"Q157417",
+"Robinia pseudoacacia"
+],
+[
+"Q157522",
+"Juniperus virginiana"
+],
+[
+"Q157853",
+"Phytolacca americana"
+],
+[
+"Q158082",
+"Heliotropium"
+],
+[
+"Q158289",
+"Hypericum perforatum"
+],
+[
+"Q158295",
+"Asclepias syriaca"
+],
+[
+"Q158663",
+"Physalis"
+],
+[
+"Q159029",
+"Berteroa incana"
+],
+[
+"Q159280",
+"Echium plantagineum"
+],
+[
+"Q159568",
+"Corydalis"
+],
+[
+"Q160107",
+"Delphinium"
+],
+[
+"Q161142",
+"Melilotus"
+],
+[
+"Q161364",
+"Acer rubrum"
+],
+[
+"Q161746",
+"Vinca major"
+],
+[
+"Q162544",
+"Glechoma hederacea"
+],
+[
+"Q162811",
+"Stachys arvensis"
+],
+[
+"Q1728668",
+"Arctotheca calendula"
+],
+[
+"Q189393",
+"Rhododendron"
+],
+[
+"Q190505",
+"Cuscuta"
+],
+[
+"Q190545",
+"Prunus"
+],
+[
+"Q190887",
+"Abrus precatorius"
+],
+[
+"Q192497",
+"Datura"
+],
+[
+"Q193798",
+"Silybum marianum"
+],
+[
+"Q2093588",
+"Cicuta"
+],
+[
+"Q209596",
+"Senecio"
+],
+[
+"Q212939",
+"Solidago"
+],
+[
+"Q218041",
+"Conium maculatum"
+],
+[
+"Q2494626",
+"Swainsona"
+],
+[
+"Q2598218",
+"Apocynum cannabinum"
+],
+[
+"Q26545",
+"Horseradish"
+],
+[
+"Q26899",
+"Aesculus hippocastanum"
+],
+[
+"Q2698539",
+"Baptisia"
+],
+[
+"Q2701040",
+"Jacobaea"
+],
+[
+"Q2702875",
+"Grindelia"
+],
+[
+"Q2704494",
+"Ageratina"
+],
+[
+"Q27344",
+"Buxus sempervirens"
+],
+[
+"Q27355",
+"Taxus"
+],
+[
+"Q28017",
+"Raphanus raphanistrum"
+],
+[
+"Q28114",
+"Equisetum"
+],
+[
+"Q2897672",
+"Adonis microcarpa"
+],
+[
+"Q289811",
+"Cestrum parqui"
+],
+[
+"Q3057603",
+"Erythrophleum chlorostachys"
+],
+[
+"Q310905",
+"Duboisia"
+],
+[
+"Q311148",
+"Crotalaria"
+],
+[
+"Q322994",
+"Dryopteris filix-mas"
+],
+[
+"Q332062",
+"Sorghum"
+],
+[
+"Q332469",
+"Lantana camara"
+],
+[
+"Q3410261",
+"Pteridium esculentum"
+],
+[
+"Q37153",
+"Avocado"
+],
+[
+"Q381584",
+"Cynoglossum officinale"
+],
+[
+"Q4115447",
+"Malva parviflora"
+],
+[
+"Q421057",
+"Hypochaeris radicata"
+],
+[
+"Q42734353",
+"Cleomella refracta"
+],
+[
+"Q469628",
+"Celastrus scandens"
+],
+[
+"Q4741898",
+"Ambrosia tomentosa"
+],
+[
+"Q4748795",
+"Amsinckia menziesii"
+],
+[
+"Q50346809",
+"Lolium arundinaceum"
+],
+[
+"Q5192439",
+"Cucumis myriocarpus"
+],
+[
+"Q5263816",
+"Descurainia pinnata"
+],
+[
+"Q58677",
+"Brassica"
+],
+[
+"Q587958",
+"Romulea"
+],
+[
+"Q6085532",
+"Isocoma pluriflora"
+],
+[
+"Q6445454",
+"Ergot"
+],
+[
+"Q669582",
+"Ericameria nauseosa"
+],
+[
+"Q6773957",
+"Marsilea drummondii"
+],
+[
+"Q6967601",
+"Nassella viridula"
+],
+[
+"Q718312",
+"Onoclea sensibilis"
+],
+[
+"Q753099",
+"Privet"
+],
+[
+"Q782859",
+"Dendrocnide moroides"
+],
+[
+"Q8069320",
+"Zephyranthes atamasca"
+],
+[
+"Q829752",
+"Bassia scoparia"
+],
+[
+"Q851829",
+"Nicotiana"
+],
+[
+"Q852572",
+"Juglans nigra"
+],
+[
+"Q857159",
+"Xanthium strumarium"
+]
+],
+"revid": 1356995740,
+"retrieved": "2026-11-30",
+"url": "https://en.wikipedia.org/w/index.php?title=List+of+plants+poisonous+to+equines&oldid=1356995740"
+},
+"List of plants used in herbalism": {
+"tag": "use/medicine-ethnographic",
+"genus": false,
+"method": "list-items",
+"items": [
+[
+"Q102240169",
+"Rosemary"
+],
+[
+"Q1042288",
+"Magnolia officinalis"
+],
+[
+"Q1051710",
+"Goldenseal"
+],
+[
+"Q10521987",
+"Henna"
+],
+[
+"Q105415",
+"Galanthus"
+],
+[
+"Q10721626",
+"Xanthoparmelia scabrosa"
+],
+[
+"Q107592",
+"Equisetum arvense"
+],
+[
+"Q108728855",
+"Trema orientale"
+],
+[
+"Q10968429",
+"Piscidia piscipula"
+],
+[
+"Q1111359",
+"Salvia officinalis"
+],
+[
+"Q111158690",
+"Allaeanthus kurzii"
+],
+[
+"Q111185",
+"Ferula assa-foetida"
+],
+[
+"Q1123391",
+"Uncaria tomentosa"
+],
+[
+"Q117068",
+"Yerba mate"
+],
+[
+"Q13016344",
+"Turnera subulata"
+],
+[
+"Q131219",
+"Taraxacum officinale"
+],
+[
+"Q131584",
+"Papaver somniferum"
+],
+[
+"Q1321268",
+"Viburnum tinus"
+],
+[
+"Q1326200",
+"Ptelea trifoliata"
+],
+[
+"Q133205",
+"Fenugreek"
+],
+[
+"Q133426",
+"Echinopsis pachanoi"
+],
+[
+"Q134283",
+"Oregano"
+],
+[
+"Q135389",
+"Quassia amara"
+],
+[
+"Q137931",
+"Hyssopus officinalis"
+],
+[
+"Q1380",
+"Capsicum annuum"
+],
+[
+"Q139698",
+"Mitragyna speciosa"
+],
+[
+"Q144940",
+"Viscum album"
+],
+[
+"Q145930",
+"Calendula officinalis"
+],
+[
+"Q146136",
+"Frangula alnus"
+],
+[
+"Q147075",
+"Borage"
+],
+[
+"Q147096",
+"Bitter orange"
+],
+[
+"Q148396",
+"Lemon balm"
+],
+[
+"Q148668",
+"Thymus vulgaris"
+],
+[
+"Q149296",
+"Hoodia gordonii"
+],
+[
+"Q149397",
+"Vaccinium macrocarpon"
+],
+[
+"Q150452",
+"Watercress"
+],
+[
+"Q15390761",
+"Trifoliate orange"
+],
+[
+"Q1543811",
+"Santolina chamaecyparissus"
+],
+[
+"Q15520533",
+"Astragalus mongholicus"
+],
+[
+"Q15553972",
+"Cayaponia espelina"
+],
+[
+"Q155909",
+"Urtica dioica"
+],
+[
+"Q156037",
+"Peppermint"
+],
+[
+"Q156091",
+"Atropa bella-donna"
+],
+[
+"Q156106",
+"Alfalfa"
+],
+[
+"Q156402",
+"Veronica officinalis"
+],
+[
+"Q156635",
+"Trifolium pratense"
+],
+[
+"Q156835",
+"Malva sylvestris"
+],
+[
+"Q156918",
+"Salix alba"
+],
+[
+"Q156921",
+"Centaurea cyanus"
+],
+[
+"Q157283",
+"Summer savory"
+],
+[
+"Q157408",
+"Plantago lanceolata"
+],
+[
+"Q157561",
+"Symphytum officinale"
+],
+[
+"Q157618",
+"Fumaria officinalis"
+],
+[
+"Q157643",
+"Rumex crispus"
+],
+[
+"Q157658",
+"Oenothera"
+],
+[
+"Q157819",
+"Valerian (herb)"
+],
+[
+"Q157838",
+"Digitalis lanata"
+],
+[
+"Q158018",
+"Erythroxylum coca"
+],
+[
+"Q158289",
+"Hypericum perforatum"
+],
+[
+"Q158496",
+"Althaea officinalis"
+],
+[
+"Q158563",
+"Berberis vulgaris"
+],
+[
+"Q158711",
+"Stellaria media"
+],
+[
+"Q158746",
+"Tilia cordata"
+],
+[
+"Q158795",
+"Eschscholzia californica"
+],
+[
+"Q158832",
+"Teucrium scordium"
+],
+[
+"Q158977",
+"Euphrasia"
+],
+[
+"Q159119",
+"Leucojum aestivum"
+],
+[
+"Q159528",
+"Eucalyptus globulus"
+],
+[
+"Q160090",
+"Cinchona"
+],
+[
+"Q160095",
+"Verbascum thapsus"
+],
+[
+"Q160096",
+"Geranium robertianum"
+],
+[
+"Q160575",
+"Nigella sativa"
+],
+[
+"Q161050",
+"Anemone hepatica"
+],
+[
+"Q161067",
+"Kava"
+],
+[
+"Q161098",
+"Common wheat"
+],
+[
+"Q161185",
+"Passiflora"
+],
+[
+"Q161417",
+"Verbena officinalis"
+],
+[
+"Q161511",
+"Crataegus monogyna"
+],
+[
+"Q162544",
+"Glechoma hederacea"
+],
+[
+"Q162787",
+"Rosa majalis"
+],
+[
+"Q16528",
+"Nelumbo nucifera"
+],
+[
+"Q165378",
+"Sea buckthorn"
+],
+[
+"Q166843",
+"Psidium guajava"
+],
+[
+"Q169381",
+"Tradescantia zebrina"
+],
+[
+"Q170461",
+"Azadirachta indica"
+],
+[
+"Q17252913",
+"Mesembryanthemum tortuosum"
+],
+[
+"Q17484568",
+"Saraca indica"
+],
+[
+"Q190326",
+"Viola tricolor"
+],
+[
+"Q193798",
+"Silybum marianum"
+],
+[
+"Q2051387",
+"Angelica sinensis"
+],
+[
+"Q207642",
+"Khat"
+],
+[
+"Q207745",
+"Angelica archangelica"
+],
+[
+"Q207848",
+"Arnica montana"
+],
+[
+"Q21063",
+"Alisma plantago-aquatica"
+],
+[
+"Q210858",
+"Santalum album"
+],
+[
+"Q22701",
+"Sambucus nigra"
+],
+[
+"Q23055621",
+"Senegalia senegal"
+],
+[
+"Q23400",
+"Garlic"
+],
+[
+"Q234193",
+"Moringa oleifera"
+],
+[
+"Q234238",
+"Morinda citrifolia"
+],
+[
+"Q246234",
+"Plants for a Future"
+],
+[
+"Q2472430",
+"Sesuvium portulacastrum"
+],
+[
+"Q25408",
+"Achillea millefolium"
+],
+[
+"Q257106",
+"Liquorice"
+],
+[
+"Q259318",
+"Vitex agnus-castus"
+],
+[
+"Q26006",
+"Laurus nobilis"
+],
+[
+"Q2602813",
+"Ephedra sinica"
+],
+[
+"Q26158",
+"Bellis perennis"
+],
+[
+"Q2631281",
+"Cypripedium parviflorum"
+],
+[
+"Q26736",
+"Clove"
+],
+[
+"Q26899",
+"Aesculus hippocastanum"
+],
+[
+"Q26932",
+"Arctium lappa"
+],
+[
+"Q2715652",
+"Ruellia tuberosa"
+],
+[
+"Q2720961",
+"Senna occidentalis"
+],
+[
+"Q2724356",
+"Senna auriculata"
+],
+[
+"Q272661",
+"Echinacea purpurea"
+],
+[
+"Q27648",
+"Knautia arvensis"
+],
+[
+"Q27682",
+"Alcea rosea"
+],
+[
+"Q28298",
+"Apium graveolens"
+],
+[
+"Q28437",
+"Matricaria chamomilla"
+],
+[
+"Q2878644",
+"Illicium verum"
+],
+[
+"Q30046",
+"Vitis vinifera"
+],
+[
+"Q311426",
+"Capsicum frutescens"
+],
+[
+"Q324331",
+"Pulmonaria officinalis"
+],
+[
+"Q3271463",
+"Ageratina altissima"
+],
+[
+"Q3291604",
+"Cissampelos pareira"
+],
+[
+"Q33943",
+"A\u00e7a\u00ed palm"
+],
+[
+"Q34887",
+"Papaya"
+],
+[
+"Q35625",
+"Ginger"
+],
+[
+"Q36177",
+"Euphorbia hirta"
+],
+[
+"Q3744526",
+"Vernonia amygdalina"
+],
+[
+"Q378568",
+"Chrysopogon zizanioides"
+],
+[
+"Q4117752",
+"Euonymus atropurpureus"
+],
+[
+"Q42081",
+"Lavandula angustifolia"
+],
+[
+"Q42562",
+"Turmeric"
+],
+[
+"Q428750",
+"Momordica charantia"
+],
+[
+"Q43284",
+"Ginkgo biloba"
+],
+[
+"Q45108",
+"Flax"
+],
+[
+"Q500",
+"Lemon"
+],
+[
+"Q5079636",
+"Vaccinium"
+],
+[
+"Q515610",
+"Jasminum officinale"
+],
+[
+"Q5389331",
+"Eriodictyon crassifolium"
+],
+[
+"Q5413585",
+"Vaccinium myrtillus"
+],
+[
+"Q5704919",
+"Youngia japonica"
+],
+[
+"Q6104555",
+"Reichardia tingitana"
+],
+[
+"Q648261",
+"Polemonium reptans"
+],
+[
+"Q6711834",
+"Stachytarpheta cayennensis"
+],
+[
+"Q674443",
+"Amorphophallus konjac"
+],
+[
+"Q682257",
+"Actaea racemosa"
+],
+[
+"Q697416",
+"Elecampane"
+],
+[
+"Q7213683",
+"Panax"
+],
+[
+"Q7624200",
+"Strobilanthes callosa"
+],
+[
+"Q782073",
+"Melaleuca alternifolia"
+],
+[
+"Q792835",
+"Centaurea benedicta"
+],
+[
+"Q79817",
+"Cannabis"
+],
+[
+"Q80079",
+"Aloe vera"
+],
+[
+"Q805322",
+"Platycodon"
+],
+[
+"Q818481",
+"Tanacetum parthenium"
+],
+[
+"Q852660",
+"Withania somnifera"
+],
+[
+"Q900994",
+"Pelargonium sidoides"
+],
+[
+"Q913129",
+"Hamamelis virginiana"
+],
+[
+"Q94857",
+"Peganum harmala"
+],
+[
+"Q960124",
+"Ocimum tenuiflorum"
+],
+[
+"Q965954",
+"Larrea tridentata"
+]
+],
+"revid": 1380693170,
+"retrieved": "2026-11-30",
+"url": "https://en.wikipedia.org/w/index.php?title=List+of+plants+used+in+herbalism&oldid=1380693170"
+},
+"List of medicinal plants of the American West": {
+"tag": "use/medicine-ethnographic",
+"genus": false,
+"method": "list-items",
+"items": [
+[
+"Q157154",
+"Plantago major"
+],
+[
+"Q158795",
+"Eschscholzia californica"
+],
+[
+"Q15933047",
+"Umbellularia"
+],
+[
+"Q2535357",
+"Romneya"
+],
+[
+"Q25408",
+"Achillea millefolium"
+],
+[
+"Q28114",
+"Equisetum"
+],
+[
+"Q3009692",
+"Salvia mellifera"
+],
+[
+"Q36050",
+"Willow"
+],
+[
+"Q838000",
+"Ephedra (plant)"
+]
+],
+"revid": 1324399813,
+"retrieved": "2026-11-30",
+"url": "https://en.wikipedia.org/w/index.php?title=List+of+medicinal+plants+of+the+American+West&oldid=1324399813"
+},
+"List of psychoactive plants": {
+"tag": "use/psychoactive",
+"genus": false,
+"method": "list-items",
+"items": [
+[
+"Q1005204",
+"Laurelia novae-zelandiae"
+],
+[
+"Q104249197",
+"Senegalia berlandieri"
+],
+[
+"Q1074438",
+"Citrus myrtifolia"
+],
+[
+"Q10786205",
+"Calycanthus occidentalis"
+],
+[
+"Q10832694",
+"Virola carinata"
+],
+[
+"Q109196",
+"Bergamot orange"
+],
+[
+"Q10919698",
+"Tetradium ruticarpum"
+],
+[
+"Q10953444",
+"Psychotria forsteriana"
+],
+[
+"Q10960341",
+"Carex parva"
+],
+[
+"Q1152711",
+"Orange blossom"
+],
+[
+"Q119787409",
+"Zapoteca portoricensis subsp. portoricensis"
+],
+[
+"Q121234672",
+"Pseudalbizzia inundata"
+],
+[
+"Q12210412",
+"Phalaris brachystachys"
+],
+[
+"Q125337",
+"Mandarin orange"
+],
+[
+"Q1280639",
+"Echinopsis tacaquirensis"
+],
+[
+"Q128939",
+"Passiflora incarnata"
+],
+[
+"Q130201",
+"Papaver rhoeas"
+],
+[
+"Q131584",
+"Papaver somniferum"
+],
+[
+"Q1316058",
+"Acacia confusa"
+],
+[
+"Q1331299",
+"Nauclea diderrichii"
+],
+[
+"Q133533",
+"Psychotria viridis"
+],
+[
+"Q133573",
+"Banisteriopsis caapi"
+],
+[
+"Q1337058",
+"Vachellia tortilis"
+],
+[
+"Q133876",
+"Coryphantha"
+],
+[
+"Q136763",
+"Opuntia basilaris"
+],
+[
+"Q137539",
+"Echinopsis spachiana"
+],
+[
+"Q141733",
+"Vestia foetida"
+],
+[
+"Q144950",
+"Pelecyphora aselliformis"
+],
+[
+"Q149437",
+"Cylindropuntia echinocarpa"
+],
+[
+"Q149739",
+"Burkea africana"
+],
+[
+"Q1498322",
+"Tetradium"
+],
+[
+"Q150064",
+"Citron"
+],
+[
+"Q150216",
+"Echinopsis lageniformis"
+],
+[
+"Q150468",
+"Echinopsis macrogona"
+],
+[
+"Q150584",
+"Anadenanthera peregrina"
+],
+[
+"Q15079655",
+"Akuammicine"
+],
+[
+"Q15246164",
+"Symplocos racemosa"
+],
+[
+"Q15287963",
+"Acacia neurophylla"
+],
+[
+"Q15289214",
+"Acacia stricta"
+],
+[
+"Q15312094",
+"Strychnos usambarensis"
+],
+[
+"Q15369371",
+"Grewia mollis"
+],
+[
+"Q15373057",
+"Pleiocarpa mutica"
+],
+[
+"Q15384122",
+"Tetrapterys styloptera"
+],
+[
+"Q15396016",
+"Zanthoxylum juniperinum"
+],
+[
+"Q15489792",
+"Virola michelii"
+],
+[
+"Q15493766",
+"Virola theiodora"
+],
+[
+"Q15497435",
+"Passiflora actinia"
+],
+[
+"Q15525126",
+"Vachellia nilotica"
+],
+[
+"Q15525147",
+"Vachellia seyal"
+],
+[
+"Q15536213",
+"Ohwia caudata"
+],
+[
+"Q15540248",
+"Petalostylis labicheoides"
+],
+[
+"Q15544357",
+"Vachellia caven"
+],
+[
+"Q15544592",
+"Vachellia aroma"
+],
+[
+"Q15565945",
+"Delosperma esterhuyseniae"
+],
+[
+"Q15611277",
+"Delosperma hirtum"
+],
+[
+"Q156790",
+"Passiflora edulis"
+],
+[
+"Q157419",
+"Phalaris arundinacea"
+],
+[
+"Q157969",
+"Elaeagnus angustifolia"
+],
+[
+"Q158301",
+"Acer saccharinum"
+],
+[
+"Q159105",
+"Passiflora quadrangularis"
+],
+[
+"Q159188",
+"Elaeagnus commutata"
+],
+[
+"Q161114",
+"Arundo donax"
+],
+[
+"Q161120",
+"Passiflora caerulea"
+],
+[
+"Q161722",
+"Lolium perenne"
+],
+[
+"Q1634458",
+"Virola sebifera"
+],
+[
+"Q165378",
+"Sea buckthorn"
+],
+[
+"Q17140410",
+"Virola calophylloidea"
+],
+[
+"Q17310777",
+"Quinoline alkaloids"
+],
+[
+"Q174701",
+"Codariocalyx motorius"
+],
+[
+"Q174723",
+"Codeine"
+],
+[
+"Q1750612",
+"Phalaris aquatica"
+],
+[
+"Q1766333",
+"Passiflora foetida"
+],
+[
+"Q18075477",
+"Nitraria schoberi"
+],
+[
+"Q18076741",
+"Picrasma javanica"
+],
+[
+"Q1939784",
+"Diplopterys cabrerana"
+],
+[
+"Q1950833",
+"Lespedeza capitata"
+],
+[
+"Q1955610",
+"Mimosa tenuiflora"
+],
+[
+"Q2110253",
+"Ailanthus triphysa"
+],
+[
+"Q22311160",
+"Vachellia horrida"
+],
+[
+"Q23055621",
+"Senegalia senegal"
+],
+[
+"Q23055981",
+"Vachellia farnesiana"
+],
+[
+"Q232652",
+"Lespedeza bicolor"
+],
+[
+"Q235889",
+"Tribulus terrestris"
+],
+[
+"Q247980",
+"Shepherdia canadensis"
+],
+[
+"Q2587160",
+"Acacia decurrens"
+],
+[
+"Q2598218",
+"Apocynum cannabinum"
+],
+[
+"Q2617639",
+"Carex brevicollis"
+],
+[
+"Q2658110",
+"Shepherdia argentea"
+],
+[
+"Q2666767",
+"Acacia retinodes"
+],
+[
+"Q2669089",
+"Passiflora subpeltata"
+],
+[
+"Q2673511",
+"Acacia mangium"
+],
+[
+"Q2673522",
+"Acacia auriculiformis"
+],
+[
+"Q2701053",
+"Acacia longifolia"
+],
+[
+"Q2701186",
+"Acacia podalyriifolia"
+],
+[
+"Q2705176",
+"Acacia acinacea"
+],
+[
+"Q2705505",
+"Acacia implexa"
+],
+[
+"Q2707277",
+"Eriogonum"
+],
+[
+"Q2707367",
+"Acacia elata"
+],
+[
+"Q2709221",
+"Acacia obtusifolia"
+],
+[
+"Q2710011",
+"Acacia georginae"
+],
+[
+"Q2710338",
+"Acacia penninervis"
+],
+[
+"Q2712372",
+"Acacia beauverdiana"
+],
+[
+"Q2714635",
+"Delosperma cooperi"
+],
+[
+"Q2714641",
+"Neltuma nigra"
+],
+[
+"Q2715292",
+"Acacia falcata"
+],
+[
+"Q2719018",
+"Anadenanthera colubrina"
+],
+[
+"Q2719026",
+"Aspidosperma polyneuron"
+],
+[
+"Q271937",
+"Peyote"
+],
+[
+"Q2822200",
+"Acacia drummondii"
+],
+[
+"Q2822208",
+"Acacia vestita"
+],
+[
+"Q2822210",
+"Acacia victoriae"
+],
+[
+"Q2844500",
+"Amsonia tabernaemontana"
+],
+[
+"Q28557",
+"Phragmites australis"
+],
+[
+"Q28936635",
+"Senegalia laeta"
+],
+[
+"Q2914497",
+"Passiflora alata"
+],
+[
+"Q3023794",
+"Acacia cultriformis"
+],
+[
+"Q309958",
+"Cylindropuntia acanthocarpa"
+],
+[
+"Q310127",
+"Fagonia cretica"
+],
+[
+"Q311430",
+"Acacia mearnsii"
+],
+[
+"Q3215910",
+"Lactucarium"
+],
+[
+"Q3295119",
+"Acacia simplex"
+],
+[
+"Q3296747",
+"Acacia floribunda"
+],
+[
+"Q3303870",
+"Meconopsis horridula"
+],
+[
+"Q3437553",
+"Passiflora capsularis"
+],
+[
+"Q3846792",
+"Zornia latifolia"
+],
+[
+"Q386585",
+"Acacia melanoxylon"
+],
+[
+"Q4015906",
+"Voacanga africana"
+],
+[
+"Q402385",
+"Acacia saligna"
+],
+[
+"Q4059358",
+"Acacia verticillata"
+],
+[
+"Q410169",
+"Thebaine"
+],
+[
+"Q4133798",
+"Peganum nigellastrum"
+],
+[
+"Q414299",
+"Mitragynine"
+],
+[
+"Q415619",
+"Noscapine"
+],
+[
+"Q420639",
+"Oripavine"
+],
+[
+"Q42755394",
+"Senegalia mellifera"
+],
+[
+"Q43375449",
+"Vachellia oerfota"
+],
+[
+"Q43375469",
+"Vachellia sieberiana"
+],
+[
+"Q4642872",
+"7-Hydroxymitragynine"
+],
+[
+"Q4670897",
+"Acacia colei"
+],
+[
+"Q4670898",
+"Acacia complanata"
+],
+[
+"Q4670923",
+"Acacia delibrata"
+],
+[
+"Q4670955",
+"Acacia leprosa"
+],
+[
+"Q4670959",
+"Acacia macradenia"
+],
+[
+"Q4670993",
+"Acacia phlebophylla"
+],
+[
+"Q4671005",
+"Vachellia schaffneri"
+],
+[
+"Q4671007",
+"Acacia sassa"
+],
+[
+"Q4671011",
+"Acacia sophorae"
+],
+[
+"Q4701917",
+"Akuammine"
+],
+[
+"Q471914",
+"Pandanus"
+],
+[
+"Q4750749",
+"Anadenanthera peregrina var. peregrina"
+],
+[
+"Q4967162",
+"Scutellaria nana"
+],
+[
+"Q500",
+"Lemon"
+],
+[
+"Q5021702",
+"Callaeum antifebrile"
+],
+[
+"Q50346809",
+"Lolium arundinaceum"
+],
+[
+"Q50870338",
+"Senegalia polyacantha"
+],
+[
+"Q50880311",
+"Vachellia cornigera"
+],
+[
+"Q50880333",
+"Vachellia rigidula"
+],
+[
+"Q50923723",
+"Senegalia polyacantha subsp. campylacantha"
+],
+[
+"Q516233",
+"Acacia pycnantha"
+],
+[
+"Q521478",
+"Acaciella angustissima"
+],
+[
+"Q5264595",
+"Desmanthus leptolobus"
+],
+[
+"Q5264596",
+"Desmanthus illinoensis"
+],
+[
+"Q5433718",
+"Horsfieldia superba"
+],
+[
+"Q5434805",
+"Mimosa verrucosa"
+],
+[
+"Q5454387",
+"Flindersia laevicarpa"
+],
+[
+"Q5462032",
+"Picrasma excelsa"
+],
+[
+"Q55925656",
+"Palicourea tomentosa"
+],
+[
+"Q5615677",
+"Guiera"
+],
+[
+"Q578200",
+"Papaver bracteatum"
+],
+[
+"Q5801953",
+"Delosperma ecklonis"
+],
+[
+"Q5801955",
+"Delosperma harazianum"
+],
+[
+"Q5801974",
+"Delosperma tradescantioides"
+],
+[
+"Q5876160",
+"Hodgkinsine"
+],
+[
+"Q591330",
+"Zygophyllum fabago"
+],
+[
+"Q6075181",
+"Iryanthera"
+],
+[
+"Q6527864",
+"Leptactina densiflora"
+],
+[
+"Q65939797",
+"Grona triflora"
+],
+[
+"Q65945782",
+"Pleurolobus gangeticus"
+],
+[
+"Q678446",
+"Acacia maidenii"
+],
+[
+"Q6862336",
+"Mimosa ophthalmocentra"
+],
+[
+"Q6862341",
+"Mimosa scabrella"
+],
+[
+"Q6994473",
+"Meconopsis napaulensis"
+],
+[
+"Q7132528",
+"Papaver setigerum"
+],
+[
+"Q7168395",
+"Pericine"
+],
+[
+"Q7180271",
+"Phalaris coerulescens"
+],
+[
+"Q7188821",
+"Phyllodium pulchellum"
+],
+[
+"Q7191077",
+"Picrasma crenata"
+],
+[
+"Q7242050",
+"Prestonia amazonica"
+],
+[
+"Q7256517",
+"Psychotria carthagenensis"
+],
+[
+"Q7256518",
+"Psychotria colorata"
+],
+[
+"Q7256519",
+"Eumachia montana"
+],
+[
+"Q7256522",
+"Psychotria insularum"
+],
+[
+"Q7256529",
+"Psychotria rostrata"
+],
+[
+"Q7256530",
+"Psychotria rufipilis"
+],
+[
+"Q757123",
+"Acacia dealbata"
+],
+[
+"Q7705957",
+"Testulea"
+],
+[
+"Q7934853",
+"Virola calophylla"
+],
+[
+"Q7934856",
+"Virola cuspidata"
+],
+[
+"Q7934857",
+"Virola divergens"
+],
+[
+"Q7934860",
+"Virola multinervia"
+],
+[
+"Q7934862",
+"Virola pavonis"
+],
+[
+"Q7934863",
+"Virola peruviana"
+],
+[
+"Q7934864",
+"Virola rufula"
+],
+[
+"Q7934865",
+"Virola venosa"
+],
+[
+"Q81225",
+"Morphine"
+],
+[
+"Q829752",
+"Bassia scoparia"
+],
+[
+"Q8470859",
+"Dictyoloma"
+],
+[
+"Q88992158",
+"Cylindropuntia spinosior"
+],
+[
+"Q9049792",
+"Newbouldia"
+],
+[
+"Q92390028",
+"Leucostele terscheckii"
+],
+[
+"Q935616",
+"Limonia acidissima"
+],
+[
+"Q94857",
+"Peganum harmala"
+],
+[
+"Q953611",
+"Mucuna pruriens"
+],
+[
+"Q956027",
+"Delosperma nubigenum"
+],
+[
+"Q9562555",
+"Acacia baileyana"
+],
+[
+"Q9563216",
+"Anadenanthera colubrina var. cebil"
+],
+[
+"Q9563805",
+"Acacia cuthbertsonii"
+]
+],
+"revid": 1386037098,
+"retrieved": "2026-11-30",
+"url": "https://en.wikipedia.org/w/index.php?title=List+of+psychoactive+plants&oldid=1386037098"
+},
+"List of psychoactive plants, fungi, and animals": {
+"tag": "use/psychoactive",
+"genus": false,
+"method": "list-items",
+"items": [
+[
+"Q10534901",
+"Colorado River toad"
+],
+[
+"Q1145301",
+"Rauvolfia serpentina"
+],
+[
+"Q1156848",
+"Monotropa uniflora"
+],
+[
+"Q117068",
+"Yerba mate"
+],
+[
+"Q1205117",
+"Asiatic toad"
+],
+[
+"Q131584",
+"Papaver somniferum"
+],
+[
+"Q131726",
+"Echinopsis"
+],
+[
+"Q132102",
+"Lophophora"
+],
+[
+"Q132677",
+"Tabernanthe iboga"
+],
+[
+"Q133426",
+"Echinopsis pachanoi"
+],
+[
+"Q133533",
+"Psychotria viridis"
+],
+[
+"Q134172",
+"Solanaceae"
+],
+[
+"Q139698",
+"Mitragyna speciosa"
+],
+[
+"Q141457618",
+"Nutmeg as a drug"
+],
+[
+"Q146668",
+"Paramuricea clavata"
+],
+[
+"Q1499972",
+"Phyllomedusa"
+],
+[
+"Q150216",
+"Echinopsis lageniformis"
+],
+[
+"Q150468",
+"Echinopsis macrogona"
+],
+[
+"Q150591",
+"Silene undulata"
+],
+[
+"Q150607",
+"Calea ternifolia"
+],
+[
+"Q156091",
+"Atropa bella-donna"
+],
+[
+"Q1566",
+"Tobacco"
+],
+[
+"Q157819",
+"Valerian (herb)"
+],
+[
+"Q157916",
+"Glaucium flavum"
+],
+[
+"Q158795",
+"Eschscholzia californica"
+],
+[
+"Q161058",
+"Hyoscyamus niger"
+],
+[
+"Q161067",
+"Kava"
+],
+[
+"Q1639832",
+"Heimia salicifolia"
+],
+[
+"Q17077413",
+"Hallucinogenic fish"
+],
+[
+"Q17252913",
+"Mesembryanthemum tortuosum"
+],
+[
+"Q1816679",
+"Areca nut"
+],
+[
+"Q192497",
+"Datura"
+],
+[
+"Q1955610",
+"Mimosa tenuiflora"
+],
+[
+"Q207642",
+"Khat"
+],
+[
+"Q209089",
+"Guarana"
+],
+[
+"Q211036",
+"Stimulant"
+],
+[
+"Q213938",
+"Amanita"
+],
+[
+"Q2247061",
+"Verongula rigida"
+],
+[
+"Q2583942",
+"Leonotis leonurus"
+],
+[
+"Q259135",
+"Amanita porphyria"
+],
+[
+"Q2628515",
+"Villogorgia rubra"
+],
+[
+"Q2645787",
+"Rhodocollybia maculata"
+],
+[
+"Q2687773",
+"Smenospongia echina"
+],
+[
+"Q2719018",
+"Anadenanthera colubrina"
+],
+[
+"Q271937",
+"Peyote"
+],
+[
+"Q320584",
+"Salvia divinorum"
+],
+[
+"Q336358",
+"Psilocybin mushroom"
+],
+[
+"Q3516463",
+"Smenospongia aurea"
+],
+[
+"Q39810156",
+"Corynanthe johimbe"
+],
+[
+"Q407217",
+"Dimethyltryptamine"
+],
+[
+"Q42385",
+"Theobroma cacao"
+],
+[
+"Q45547",
+"Amanita pantherina"
+],
+[
+"Q4911071",
+"Eudistoma fragum"
+],
+[
+"Q50897106",
+"Nymphaea nouchali var. caerulea"
+],
+[
+"Q5225969",
+"Rauvolfia vomitoria"
+],
+[
+"Q545550",
+"Mandragora officinarum"
+],
+[
+"Q60472372",
+"Dictyonema huaorani"
+],
+[
+"Q6097",
+"Tea"
+],
+[
+"Q6560437",
+"List of Acacia species known to contain psychoactive alkaloids"
+],
+[
+"Q66793593",
+"Coca"
+],
+[
+"Q7256322",
+"Psychoactive cactus"
+],
+[
+"Q7537167",
+"Morning glory"
+],
+[
+"Q79817",
+"Cannabis"
+],
+[
+"Q838000",
+"Ephedra (plant)"
+],
+[
+"Q8486",
+"Coffee"
+],
+[
+"Q912522",
+"Kola nut"
+],
+[
+"Q932516",
+"Turnera diffusa"
+],
+[
+"Q935729",
+"Amanita citrina"
+],
+[
+"Q953611",
+"Mucuna pruriens"
+]
+],
+"revid": 1388452446,
+"retrieved": "2026-11-30",
+"url": "https://en.wikipedia.org/w/index.php?title=List+of+psychoactive+plants%2C+fungi%2C+and+animals&oldid=1388452446"
+},
+"List of psilocybin mushroom species": {
+"tag": "use/psychoactive",
+"genus": false,
+"method": "list-items",
+"items": [
+[
+"Q10502145",
+"Galerina steglichii"
+],
+[
+"Q105066196",
+"Psilocybe alutacea"
+],
+[
+"Q10543371",
+"Panaeolus cinctulus"
+],
+[
+"Q10644848",
+"Psilocybe subaeruginascens"
+],
+[
+"Q10644852",
+"Psilocybe tasmaniana"
+],
+[
+"Q10763390",
+"Gymnopilus lateritius"
+],
+[
+"Q10763398",
+"Gymnopilus subspectabilis"
+],
+[
+"Q107690086",
+"Galerina indica"
+],
+[
+"Q108300984",
+"Psilocybe angulospora"
+],
+[
+"Q1150021",
+"Psilocybe allenii"
+],
+[
+"Q127030233",
+"Psilocybe maluti"
+],
+[
+"Q133154734",
+"Psilocybe caeruleorhiza"
+],
+[
+"Q136719706",
+"Psilocybe ingeli"
+],
+[
+"Q139805480",
+"Psilocybe ochraceocentrata"
+],
+[
+"Q1477279",
+"Psilocybe mexicana"
+],
+[
+"Q15633879",
+"Psilocybe liniformans"
+],
+[
+"Q15637416",
+"Psilocybe galindoi"
+],
+[
+"Q15637430",
+"Psilocybe singeri"
+],
+[
+"Q18207348",
+"Psilocybe chuxiongensis"
+],
+[
+"Q18211298",
+"Psilocybe congolensis"
+],
+[
+"Q18211299",
+"Psilocybe thaiaerugineomaculans"
+],
+[
+"Q18211300",
+"Psilocybe thaicordispora"
+],
+[
+"Q18211301",
+"Psilocybe thaiduplicatocystidiata"
+],
+[
+"Q18345364",
+"Psilocybe medullosa"
+],
+[
+"Q1939109",
+"Psilocybe azurescens"
+],
+[
+"Q1951108",
+"Psilocybe tampanensis"
+],
+[
+"Q1955777",
+"Conocybula cyanopus"
+],
+[
+"Q20154721",
+"Pluteus americanus"
+],
+[
+"Q20650183",
+"Deconica neorhombispora"
+],
+[
+"Q20720360",
+"Psilocybe eximia"
+],
+[
+"Q20963099",
+"Psilocybe serbica"
+],
+[
+"Q2406982",
+"Panaeolus cyanescens"
+],
+[
+"Q2980417",
+"Pluteus salicinus"
+],
+[
+"Q29920265",
+"Psilocybe wayanadensis"
+],
+[
+"Q3018608",
+"Inocybe haemacta"
+],
+[
+"Q3330447",
+"Psilocybe subaeruginosa"
+],
+[
+"Q3330893",
+"Psilocybe baeocystis"
+],
+[
+"Q3915707",
+"Inocybe corydalina var. corydalina"
+],
+[
+"Q4387845",
+"Gymnopilus aeruginosus"
+],
+[
+"Q4405497",
+"Panaeolus fimicola"
+],
+[
+"Q503359",
+"Psilocybe semilanceata"
+],
+[
+"Q5162128",
+"Conocybe siligineoides"
+],
+[
+"Q5231707",
+"Gymnopilus dilepis"
+],
+[
+"Q5624734",
+"Gymnopilus braendlei"
+],
+[
+"Q5624773",
+"Gymnopilus cyanopalmicola"
+],
+[
+"Q5624834",
+"Gymnopilus intermedius"
+],
+[
+"Q5624853",
+"Gymnopilus luteoviridis"
+],
+[
+"Q5624855",
+"Gymnopilus luteus"
+],
+[
+"Q5624857",
+"Gymnopilus luteofolius"
+],
+[
+"Q5624916",
+"Gymnopilus palmicola"
+],
+[
+"Q5624954",
+"Gymnopilus purpuratus"
+],
+[
+"Q5625008",
+"Gymnopilus subpurpuratus"
+],
+[
+"Q5625033",
+"Gymnopilus validipes"
+],
+[
+"Q5625040",
+"Gymnopilus viridans"
+],
+[
+"Q6036490",
+"Inocybe coelestium"
+],
+[
+"Q65058875",
+"Panaeolus affinis"
+],
+[
+"Q65059107",
+"Panaeolus lentisporus"
+],
+[
+"Q690450",
+"Psilocybe cubensis"
+],
+[
+"Q7129779",
+"Panaeolus africanus"
+],
+[
+"Q7129781",
+"Panaeolus bisporus"
+],
+[
+"Q7129783",
+"Panaeolus cambodginiensis"
+],
+[
+"Q7129787",
+"Panaeolus microsporus"
+],
+[
+"Q7129788",
+"Panaeolus moellerianus"
+],
+[
+"Q7129790",
+"Panaeolus olivaceus"
+],
+[
+"Q7129791",
+"Panaeolus rubricaulis"
+],
+[
+"Q7129793",
+"Panaeolus venezolanus"
+],
+[
+"Q7129794",
+"Panaeolus tropicalis"
+],
+[
+"Q7205662",
+"Pluteus glaucus"
+],
+[
+"Q7205663",
+"Pluteus nigroviridis"
+],
+[
+"Q7205665",
+"Pluteus phaeocyanopus"
+],
+[
+"Q7205667",
+"Pluteus villosus"
+],
+[
+"Q7255838",
+"Psilocybe acutipilea"
+],
+[
+"Q7255841",
+"Psilocybe antioquiensis"
+],
+[
+"Q7255842",
+"Psilocybe aquamarina"
+],
+[
+"Q7255846",
+"Psilocybe atlantis"
+],
+[
+"Q7255848",
+"Psilocybe aucklandiae"
+],
+[
+"Q7255849",
+"Psilocybe banderillensis"
+],
+[
+"Q7255851",
+"Psilocybe brunneocystidiata"
+],
+[
+"Q7255852",
+"Psilocybe brasiliensis"
+],
+[
+"Q7255853",
+"Psilocybe caeruleoannulata"
+],
+[
+"Q7255854",
+"Psilocybe caerulescens"
+],
+[
+"Q7255856",
+"Psilocybe caerulipes"
+],
+[
+"Q7255858",
+"Psilocybe carbonaria"
+],
+[
+"Q7255860",
+"Psilocybe collybioides"
+],
+[
+"Q7255861",
+"Psilocybe columbiana"
+],
+[
+"Q7255865",
+"Psilocybe cordispora"
+],
+[
+"Q7255866",
+"Psilocybe cyanofibrillosa"
+],
+[
+"Q7255867",
+"Psilocybe dumontii"
+],
+[
+"Q7255868",
+"Psilocybe egonii"
+],
+[
+"Q7255869",
+"Psilocybe farinacea"
+],
+[
+"Q7255870",
+"Psilocybe fagicola"
+],
+[
+"Q7255872",
+"Psilocybe fuliginosa"
+],
+[
+"Q7255873",
+"Psilocybe fimetaria"
+],
+[
+"Q7255874",
+"Psilocybe furtadoana"
+],
+[
+"Q7255877",
+"Psilocybe gallaeciae"
+],
+[
+"Q7255879",
+"Psilocybe graveolens"
+],
+[
+"Q7255880",
+"Psilocybe guilartensis"
+],
+[
+"Q7255881",
+"Psilocybe guatapensis"
+],
+[
+"Q7255882",
+"Psilocybe heimii"
+],
+[
+"Q7255884",
+"Psilocybe herrerae"
+],
+[
+"Q7255885",
+"Psilocybe hispanica"
+],
+[
+"Q7255886",
+"Psilocybe hoogshagenii"
+],
+[
+"Q7255887",
+"Psilocybe inconspicua"
+],
+[
+"Q7255889",
+"Psilocybe isabelae"
+],
+[
+"Q7255890",
+"Psilocybe indica"
+],
+[
+"Q7255891",
+"Psilocybe jacobsii"
+],
+[
+"Q7255892",
+"Psilocybe jaliscana"
+],
+[
+"Q7255893",
+"Psilocybe laurae"
+],
+[
+"Q7255894",
+"Psilocybe kumaenorum"
+],
+[
+"Q7255895",
+"Psilocybe lazoi"
+],
+[
+"Q7255896",
+"Psilocybe mairei"
+],
+[
+"Q7255897",
+"Psilocybe mammillata"
+],
+[
+"Q7255898",
+"Psilocybe makarorae"
+],
+[
+"Q7255899",
+"Psilocybe meridensis"
+],
+[
+"Q7255901",
+"Psilocybe mescaleroensis"
+],
+[
+"Q7255902",
+"Psilocybe moseri"
+],
+[
+"Q7255903",
+"Psilocybe muliercula"
+],
+[
+"Q7255904",
+"Psilocybe naematoliformis"
+],
+[
+"Q7255905",
+"Psilocybe natalensis"
+],
+[
+"Q7255906",
+"Psilocybe natarajanii"
+],
+[
+"Q7255909",
+"Psilocybe neoxalapensis"
+],
+[
+"Q7255911",
+"Psilocybe ovoideocystidiata"
+],
+[
+"Q7255913",
+"Psilocybe papuana"
+],
+[
+"Q7255915",
+"Psilocybe paulensis"
+],
+[
+"Q7255918",
+"Psilocybe pelliculosa"
+],
+[
+"Q7255919",
+"Psilocybe pleurocystidiosa"
+],
+[
+"Q7255920",
+"Psilocybe pintonii"
+],
+[
+"Q7255921",
+"Psilocybe plutonia"
+],
+[
+"Q7255922",
+"Psilocybe portoricensis"
+],
+[
+"Q7255923",
+"Psilocybe pseudoaztecorum"
+],
+[
+"Q7255926",
+"Psilocybe rickii"
+],
+[
+"Q7255927",
+"Psilocybe rostrata"
+],
+[
+"Q7255928",
+"Psilocybe rzedowskii"
+],
+[
+"Q7255929",
+"Psilocybe quebecensis"
+],
+[
+"Q7255930",
+"Psilocybe samuiensis"
+],
+[
+"Q7255931",
+"Psilocybe schultesii"
+],
+[
+"Q7255933",
+"Psilocybe septentrionalis"
+],
+[
+"Q7255934",
+"Psilocybe sierrae"
+],
+[
+"Q7255936",
+"Psilocybe strictipes"
+],
+[
+"Q7255937",
+"Psilocybe subacutipilea"
+],
+[
+"Q7255938",
+"Psilocybe stuntzii"
+],
+[
+"Q7255941",
+"Psilocybe subcaerulipes"
+],
+[
+"Q7255943",
+"Psilocybe subpsilocybioides"
+],
+[
+"Q7255944",
+"Psilocybe subcubensis"
+],
+[
+"Q7255946",
+"Psilocybe subtropicalis"
+],
+[
+"Q7255948",
+"Psilocybe uruguayensis"
+],
+[
+"Q7255949",
+"Psilocybe venenata"
+],
+[
+"Q7255950",
+"Psilocybe uxpanapensis"
+],
+[
+"Q7255955",
+"Psilocybe weldenii"
+],
+[
+"Q7255960",
+"Psilocybe weraroa"
+],
+[
+"Q7255962",
+"Psilocybe yungensis"
+],
+[
+"Q7255963",
+"Psilocybe zapotecocaribaea"
+],
+[
+"Q7255964",
+"Psilocybe zapotecoantillarum"
+],
+[
+"Q7255965",
+"Psilocybe zapotecorum"
+],
+[
+"Q76801",
+"Psilocybe liniformans var. americana"
+],
+[
+"Q76831",
+"Psilocybe silvatica"
+],
+[
+"Q76835",
+"Psilocybe puberula"
+],
+[
+"Q76840",
+"Inocybe tricolor"
+],
+[
+"Q76852",
+"Inocybe aeruginascens"
+],
+[
+"Q76855",
+"Pluteus cyanopus"
+],
+[
+"Q794194",
+"Psilocybe aztecorum"
+],
+[
+"Q882592",
+"Psilocybe cyanescens"
+],
+[
+"Q9064071",
+"Psilocybe meridionalis"
+]
+],
+"revid": 1386067519,
+"retrieved": "2026-11-30",
+"url": "https://en.wikipedia.org/w/index.php?title=List+of+psilocybin+mushroom+species&oldid=1386067519"
+},
+"List of substances used in rituals": {
+"tag": "use/ritual-myth",
+"genus": false,
+"method": "list-items",
+"items": [
+[
+"Q10388631",
+"Kambo (drug)"
+],
+[
+"Q104974015",
+"Ipomoea corymbosa"
+],
+[
+"Q10534901",
+"Colorado River toad"
+],
+[
+"Q131227",
+"Amanita muscaria"
+],
+[
+"Q132677",
+"Tabernanthe iboga"
+],
+[
+"Q133533",
+"Psychotria viridis"
+],
+[
+"Q135270",
+"Harmaline"
+],
+[
+"Q135689",
+"Ipomoea violacea"
+],
+[
+"Q139698",
+"Mitragyna speciosa"
+],
+[
+"Q150216",
+"Echinopsis lageniformis"
+],
+[
+"Q150468",
+"Echinopsis macrogona"
+],
+[
+"Q150584",
+"Anadenanthera peregrina"
+],
+[
+"Q150591",
+"Silene undulata"
+],
+[
+"Q150607",
+"Calea ternifolia"
+],
+[
+"Q154",
+"Alcoholic beverage"
+],
+[
+"Q15493766",
+"Virola theiodora"
+],
+[
+"Q157151",
+"Salvia"
+],
+[
+"Q159698",
+"Ipomoea tricolor"
+],
+[
+"Q161058",
+"Hyoscyamus niger"
+],
+[
+"Q161067",
+"Kava"
+],
+[
+"Q1634458",
+"Virola sebifera"
+],
+[
+"Q165199",
+"Chili pepper"
+],
+[
+"Q1671107",
+"Mad honey"
+],
+[
+"Q170219",
+"Sake"
+],
+[
+"Q174723",
+"Codeine"
+],
+[
+"Q184442",
+"Mead"
+],
+[
+"Q192497",
+"Datura"
+],
+[
+"Q1939784",
+"Diplopterys cabrerana"
+],
+[
+"Q1955610",
+"Mimosa tenuiflora"
+],
+[
+"Q19877103",
+"Pituri"
+],
+[
+"Q2041643",
+"Ergine"
+],
+[
+"Q207104",
+"Sacramental bread"
+],
+[
+"Q207642",
+"Khat"
+],
+[
+"Q208008",
+"Cocoa bean"
+],
+[
+"Q208118",
+"Psilocybin"
+],
+[
+"Q21096201",
+"1P-LSD"
+],
+[
+"Q218198",
+"Holy water"
+],
+[
+"Q2290771",
+"Brosimum"
+],
+[
+"Q229942",
+"2C-B"
+],
+[
+"Q23118",
+"LSD"
+],
+[
+"Q243547",
+"Ketamine"
+],
+[
+"Q249775",
+"Labrador tea"
+],
+[
+"Q25339922",
+"Changa (drug)"
+],
+[
+"Q2719018",
+"Anadenanthera colubrina"
+],
+[
+"Q271937",
+"Peyote"
+],
+[
+"Q2720364",
+"Tesg\u00fcino"
+],
+[
+"Q2723010",
+"Dipropyltryptamine"
+],
+[
+"Q27271318",
+"Isoergine"
+],
+[
+"Q282",
+"Wine"
+],
+[
+"Q2845",
+"Cannabis (drug)"
+],
+[
+"Q2896889",
+"Kosher wine"
+],
+[
+"Q336358",
+"Psilocybin mushroom"
+],
+[
+"Q3491364",
+"4-AcO-DMT"
+],
+[
+"Q3772280",
+"Ilex guayusa"
+],
+[
+"Q380436",
+"Ayahuasca"
+],
+[
+"Q383947",
+"Argyreia nervosa"
+],
+[
+"Q4032934",
+"ALD-52"
+],
+[
+"Q407217",
+"Dimethyltryptamine"
+],
+[
+"Q408171",
+"Kavalactone"
+],
+[
+"Q408915",
+"Bufotenin"
+],
+[
+"Q409455",
+"Ibogaine"
+],
+[
+"Q412504",
+"Muscimol"
+],
+[
+"Q413512",
+"Salvinorin A"
+],
+[
+"Q41576",
+"Cocaine"
+],
+[
+"Q423797",
+"Cathine"
+],
+[
+"Q42385",
+"Theobroma cacao"
+],
+[
+"Q44",
+"Beer"
+],
+[
+"Q45547",
+"Amanita pantherina"
+],
+[
+"Q46452",
+"Opium"
+],
+[
+"Q47146337",
+"Alcohol (drug)"
+],
+[
+"Q4850250",
+"Balch\u00e9"
+],
+[
+"Q50897106",
+"Nymphaea nouchali var. caerulea"
+],
+[
+"Q511700",
+"Pulque"
+],
+[
+"Q516592",
+"Chicha"
+],
+[
+"Q5380081",
+"Entada rheedei"
+],
+[
+"Q56139",
+"Liquor"
+],
+[
+"Q570757",
+"5-MeO-DMT"
+],
+[
+"Q60235",
+"Caffeine"
+],
+[
+"Q602633",
+"Nicotiana rustica"
+],
+[
+"Q60472372",
+"Dictyonema huaorani"
+],
+[
+"Q6097",
+"Tea"
+],
+[
+"Q66793593",
+"Coca"
+],
+[
+"Q69488",
+"MDMA"
+],
+[
+"Q73901",
+"Paraponera clavata"
+],
+[
+"Q757262",
+"Brugmansia"
+],
+[
+"Q81225",
+"Morphine"
+],
+[
+"Q829540",
+"Chrism"
+],
+[
+"Q8486",
+"Coffee"
+],
+[
+"Q899812",
+"Salvia apiana"
+],
+[
+"Q909436",
+"Copal"
+],
+[
+"Q931946",
+"Rakia"
+],
+[
+"Q94857",
+"Peganum harmala"
+]
+],
+"revid": 1387194623,
+"retrieved": "2026-11-30",
+"url": "https://en.wikipedia.org/w/index.php?title=List+of+substances+used+in+rituals&oldid=1387194623"
+},
+"List of edible seeds": {
+"tag": "use/food/nuts-seeds",
+"genus": false,
+"method": "list-items",
+"items": [
+[
+"Q1053368",
+"Artocarpus integer"
+],
+[
+"Q106094",
+"Pinus pinea"
+],
+[
+"Q1066106",
+"Maclura pomifera"
+],
+[
+"Q1076906",
+"Sunflower seed"
+],
+[
+"Q10771593",
+"Egusi"
+],
+[
+"Q1160961",
+"Aleurites moluccanus"
+],
+[
+"Q1166136",
+"Lima bean"
+],
+[
+"Q129324",
+"Chestnut"
+],
+[
+"Q1308043",
+"Panicum sumatrense"
+],
+[
+"Q131226",
+"Lentil"
+],
+[
+"Q13158",
+"Strawberry"
+],
+[
+"Q1317365",
+"Canavalia rosea"
+],
+[
+"Q13178",
+"Blueberry"
+],
+[
+"Q13179",
+"Raspberry"
+],
+[
+"Q13188",
+"Pomegranate"
+],
+[
+"Q13194",
+"Kiwifruit"
+],
+[
+"Q13241",
+"Vanilla"
+],
+[
+"Q132624",
+"Cumin"
+],
+[
+"Q132634",
+"Vigna"
+],
+[
+"Q133096",
+"Pinus edulis"
+],
+[
+"Q133098",
+"Brachychiton"
+],
+[
+"Q133205",
+"Fenugreek"
+],
+[
+"Q1340738",
+"Digitaria exilis"
+],
+[
+"Q134185",
+"Durian"
+],
+[
+"Q1348567",
+"Vitellaria"
+],
+[
+"Q136811054",
+"Lecythis zabucajo"
+],
+[
+"Q137280",
+"Fabeae"
+],
+[
+"Q139925",
+"Quinoa"
+],
+[
+"Q141198",
+"Phaseoleae"
+],
+[
+"Q141908",
+"Millettieae"
+],
+[
+"Q142788",
+"Hickory"
+],
+[
+"Q14625808",
+"Cardamom"
+],
+[
+"Q147337",
+"Vicia"
+],
+[
+"Q148694",
+"Triticeae"
+],
+[
+"Q153697",
+"Coffee bean"
+],
+[
+"Q15378937",
+"Pachira glabra"
+],
+[
+"Q15386544",
+"Bruguiera gymnorhiza"
+],
+[
+"Q15545507",
+"Almond"
+],
+[
+"Q155931",
+"Amaranthaceae"
+],
+[
+"Q155951",
+"Linaceae"
+],
+[
+"Q156117",
+"Polygonaceae"
+],
+[
+"Q15645384",
+"Wheat"
+],
+[
+"Q156579",
+"Moraceae"
+],
+[
+"Q156790",
+"Passiflora edulis"
+],
+[
+"Q157160",
+"Podocarpaceae"
+],
+[
+"Q157389",
+"Setaria"
+],
+[
+"Q157649",
+"Sumac"
+],
+[
+"Q158094",
+"Chenopodium"
+],
+[
+"Q158780",
+"Araucaria araucana"
+],
+[
+"Q161065",
+"Nigella"
+],
+[
+"Q161187",
+"Pedaliaceae"
+],
+[
+"Q161239",
+"Capparaceae"
+],
+[
+"Q16128920",
+"Berry"
+],
+[
+"Q161397",
+"Einkorn"
+],
+[
+"Q163915",
+"Digitaria"
+],
+[
+"Q165196",
+"Proso millet"
+],
+[
+"Q165199",
+"Chili pepper"
+],
+[
+"Q17241951",
+"Parakeelya balonensis"
+],
+[
+"Q17507129",
+"Watermelon"
+],
+[
+"Q1801446",
+"Corylus maxima"
+],
+[
+"Q1937700",
+"Mustard seed"
+],
+[
+"Q1939841",
+"Triticum turgidum"
+],
+[
+"Q19842373",
+"Blackberry"
+],
+[
+"Q2007388",
+"Poppy seed"
+],
+[
+"Q208008",
+"Cocoa bean"
+],
+[
+"Q208021",
+"Walnut"
+],
+[
+"Q212933",
+"Pine nut"
+],
+[
+"Q22699",
+"Sweet chestnut"
+],
+[
+"Q2301041",
+"Eleusine"
+],
+[
+"Q23012379",
+"Celery"
+],
+[
+"Q2311460",
+"Thinopyrum"
+],
+[
+"Q232755",
+"Dragon fruit"
+],
+[
+"Q23425",
+"Cucumber"
+],
+[
+"Q23501",
+"Tomato"
+],
+[
+"Q2351541",
+"Chenopodium pallidicaule"
+],
+[
+"Q2402130",
+"Telfairia occidentalis"
+],
+[
+"Q2429338",
+"Mongongo"
+],
+[
+"Q25403",
+"Beech"
+],
+[
+"Q25662",
+"Juniper"
+],
+[
+"Q2601238",
+"Carya ovata"
+],
+[
+"Q2670252",
+"Oryza glaberrima"
+],
+[
+"Q26811",
+"Caraway"
+],
+[
+"Q2703335",
+"Themeda"
+],
+[
+"Q2708577",
+"Atriplex nummularia"
+],
+[
+"Q271179",
+"Terminalia catappa"
+],
+[
+"Q2716551",
+"Gevuina"
+],
+[
+"Q2738823",
+"Paniceae"
+],
+[
+"Q2763698",
+"Sesame"
+],
+[
+"Q279728",
+"Melicoccus bijugatus"
+],
+[
+"Q28692",
+"Anise"
+],
+[
+"Q2878644",
+"Illicium verum"
+],
+[
+"Q2978108",
+"Urochloa"
+],
+[
+"Q301636",
+"Pinus koraiensis"
+],
+[
+"Q3056521",
+"Pumpkin seed"
+],
+[
+"Q310041",
+"Macadamia"
+],
+[
+"Q310438",
+"Phaseolus"
+],
+[
+"Q310500",
+"Pachira aquatica"
+],
+[
+"Q310795",
+"Euryale ferox"
+],
+[
+"Q311395",
+"Glycine (plant)"
+],
+[
+"Q311473",
+"Canarium ovatum"
+],
+[
+"Q3181909",
+"Guava"
+],
+[
+"Q3281753",
+"Entada phaseoloides"
+],
+[
+"Q3285379",
+"Pinus gerardiana"
+],
+[
+"Q3301040",
+"Oryzeae"
+],
+[
+"Q333877",
+"Pecan"
+],
+[
+"Q3342808",
+"Coconut"
+],
+[
+"Q3362116",
+"Panicum decompositum"
+],
+[
+"Q338219",
+"Vigna subterranea"
+],
+[
+"Q34007",
+"Cashew"
+],
+[
+"Q34887",
+"Papaya"
+],
+[
+"Q3506511",
+"Pinus cembroides"
+],
+[
+"Q36071",
+"Pistachio"
+],
+[
+"Q369447",
+"Vigna mungo"
+],
+[
+"Q3699895",
+"Cynodonteae"
+],
+[
+"Q380279",
+"Adzuki bean"
+],
+[
+"Q380329",
+"Triticale"
+],
+[
+"Q3914781",
+"Acorn"
+],
+[
+"Q41611",
+"Coriander"
+],
+[
+"Q42339",
+"Phaseolus vulgaris"
+],
+[
+"Q425902",
+"Annatto"
+],
+[
+"Q43084",
+"Black pepper"
+],
+[
+"Q4310422",
+"Poeae"
+],
+[
+"Q431138",
+"Cucurbita ficifolia"
+],
+[
+"Q43238",
+"Poaceae"
+],
+[
+"Q43284",
+"Ginkgo biloba"
+],
+[
+"Q44448",
+"Fabaceae"
+],
+[
+"Q44789",
+"Morus (plant)"
+],
+[
+"Q45757",
+"Jackfruit"
+],
+[
+"Q484447",
+"Mung bean"
+],
+[
+"Q498940",
+"Cowpea"
+],
+[
+"Q5031157",
+"Canarium australianum"
+],
+[
+"Q53476",
+"Lamiaceae"
+],
+[
+"Q542456",
+"Zea (plant)"
+],
+[
+"Q5429994",
+"Eragrostideae"
+],
+[
+"Q578307",
+"Hazelnut"
+],
+[
+"Q583885",
+"Pinus monophylla"
+],
+[
+"Q65067421",
+"Vincetoxicum lineare"
+],
+[
+"Q6773957",
+"Marsilea drummondii"
+],
+[
+"Q699584",
+"Castanea mollissima"
+],
+[
+"Q7131127",
+"Panicum effusum"
+],
+[
+"Q7150699",
+"Hemp"
+],
+[
+"Q717827",
+"Castanea crenata"
+],
+[
+"Q7215110",
+"Secale"
+],
+[
+"Q72368",
+"Gnetum gnemon"
+],
+[
+"Q7533",
+"Zucchini"
+],
+[
+"Q7992569",
+"Lotus seed"
+],
+[
+"Q81666",
+"Acacia"
+],
+[
+"Q81671",
+"Brazil nut"
+],
+[
+"Q83165",
+"Nutmeg"
+],
+[
+"Q831681",
+"Wild rice"
+],
+[
+"Q843942",
+"Teff"
+],
+[
+"Q852572",
+"Juglans nigra"
+],
+[
+"Q868844",
+"Irvingia gabonensis"
+],
+[
+"Q899179",
+"Araucaria angustifolia"
+],
+[
+"Q901278",
+"Dalbergieae"
+],
+[
+"Q912522",
+"Kola nut"
+],
+[
+"Q913609",
+"Citrullus colocynthis"
+],
+[
+"Q934037",
+"Panicum"
+]
+],
+"revid": 1377863952,
+"retrieved": "2026-11-30",
+"url": "https://en.wikipedia.org/w/index.php?title=List+of+edible+seeds&oldid=1377863952"
+},
+"List of culinary nuts": {
+"tag": "use/food/nuts-seeds",
+"genus": false,
+"method": "list-items",
+"items": [
+[
+"Q106094",
+"Pinus pinea"
+],
+[
+"Q11006",
+"Soybean"
+],
+[
+"Q11009",
+"Nut (fruit)"
+],
+[
+"Q1160961",
+"Aleurites moluccanus"
+],
+[
+"Q124969",
+"Corylus avellana"
+],
+[
+"Q129324",
+"Chestnut"
+],
+[
+"Q133096",
+"Pinus edulis"
+],
+[
+"Q133098",
+"Brachychiton"
+],
+[
+"Q133712",
+"Gymnosperm"
+],
+[
+"Q1373999",
+"Torreya nucifera"
+],
+[
+"Q138789",
+"Macrozamia"
+],
+[
+"Q142788",
+"Hickory"
+],
+[
+"Q1440975",
+"Torreya californica"
+],
+[
+"Q1459818",
+"Caryocar nuciferum"
+],
+[
+"Q146149",
+"Fagus sylvatica"
+],
+[
+"Q14712",
+"Drupe"
+],
+[
+"Q149219",
+"Fagus grandifolia"
+],
+[
+"Q15378937",
+"Pachira glabra"
+],
+[
+"Q1548337",
+"Torreya grandis"
+],
+[
+"Q15545507",
+"Almond"
+],
+[
+"Q15576825",
+"Pandanus brosimos"
+],
+[
+"Q15578194",
+"Karuka"
+],
+[
+"Q157114",
+"Cycad"
+],
+[
+"Q157214",
+"Araucaria"
+],
+[
+"Q158780",
+"Araucaria araucana"
+],
+[
+"Q1655870",
+"Juglans ailantifolia"
+],
+[
+"Q1786738",
+"Lecythis"
+],
+[
+"Q1801446",
+"Corylus maxima"
+],
+[
+"Q1816679",
+"Areca nut"
+],
+[
+"Q1852702",
+"Hardiness (plants)"
+],
+[
+"Q20748171",
+"Conifer nut"
+],
+[
+"Q208021",
+"Walnut"
+],
+[
+"Q212933",
+"Pine nut"
+],
+[
+"Q22699",
+"Sweet chestnut"
+],
+[
+"Q2367663",
+"Canarium"
+],
+[
+"Q2429338",
+"Mongongo"
+],
+[
+"Q251762",
+"Artocarpus camansi"
+],
+[
+"Q25314",
+"Flowering plant"
+],
+[
+"Q25403",
+"Beech"
+],
+[
+"Q2601238",
+"Carya ovata"
+],
+[
+"Q2705848",
+"Butia capitata"
+],
+[
+"Q2715516",
+"Dipteryx alata"
+],
+[
+"Q2716551",
+"Gevuina"
+],
+[
+"Q292603",
+"Macadamia tetraphylla"
+],
+[
+"Q2998754",
+"Coula"
+],
+[
+"Q301636",
+"Pinus koraiensis"
+],
+[
+"Q310041",
+"Macadamia"
+],
+[
+"Q310500",
+"Pachira aquatica"
+],
+[
+"Q311178",
+"Macadamia integrifolia"
+],
+[
+"Q311473",
+"Canarium ovatum"
+],
+[
+"Q3285379",
+"Pinus gerardiana"
+],
+[
+"Q333877",
+"Pecan"
+],
+[
+"Q3342808",
+"Coconut"
+],
+[
+"Q34007",
+"Cashew"
+],
+[
+"Q3506511",
+"Pinus cembroides"
+],
+[
+"Q36071",
+"Pistachio"
+],
+[
+"Q3733836",
+"Apricot"
+],
+[
+"Q37383",
+"Peanut"
+],
+[
+"Q3914781",
+"Acorn"
+],
+[
+"Q4118238",
+"Sterculia quadrifida"
+],
+[
+"Q4215101",
+"Carya laciniosa"
+],
+[
+"Q43284",
+"Ginkgo biloba"
+],
+[
+"Q45757",
+"Jackfruit"
+],
+[
+"Q468659",
+"Corylus americana"
+],
+[
+"Q46871",
+"Juglans regia"
+],
+[
+"Q471914",
+"Pandanus"
+],
+[
+"Q4881244",
+"Beilschmiedia bancroftii"
+],
+[
+"Q5047673",
+"Carya tomentosa"
+],
+[
+"Q5157337",
+"Canarium album"
+],
+[
+"Q5353076",
+"Elaeocarpus bancroftii"
+],
+[
+"Q5751425",
+"Hicksbeachia pinnatifolia"
+],
+[
+"Q578307",
+"Hazelnut"
+],
+[
+"Q583885",
+"Pinus monophylla"
+],
+[
+"Q621471",
+"Water chestnut"
+],
+[
+"Q630288",
+"Juglans cinerea"
+],
+[
+"Q655403",
+"Irvingia"
+],
+[
+"Q699584",
+"Castanea mollissima"
+],
+[
+"Q7130430",
+"Panda oleosa"
+],
+[
+"Q7449189",
+"Semecarpus australiensis"
+],
+[
+"Q7609983",
+"Elaeis"
+],
+[
+"Q782275",
+"Araucaria bidwillii"
+],
+[
+"Q81671",
+"Brazil nut"
+],
+[
+"Q852572",
+"Juglans nigra"
+],
+[
+"Q868844",
+"Irvingia gabonensis"
+],
+[
+"Q899179",
+"Araucaria angustifolia"
+],
+[
+"Q912522",
+"Kola nut"
+],
+[
+"Q958569",
+"Plukenetia volubilis"
+],
+[
+"Q972950",
+"Corylus cornuta"
+],
+[
+"Q990886",
+"Brosimum alicastrum"
+]
+],
+"revid": 1369809307,
+"retrieved": "2026-11-30",
+"url": "https://en.wikipedia.org/w/index.php?title=List+of+culinary+nuts&oldid=1369809307"
+},
+"List of culinary herbs and spices": {
+"tag": "use/food/spice-flavoring",
+"genus": false,
+"method": "list-items",
+"items": [
+[
+"Q102240169",
+"Rosemary"
+],
+[
+"Q104901429",
+"Use of saffron"
+],
+[
+"Q1074199",
+"Boesenbergia rotunda"
+],
+[
+"Q1076038",
+"Perilla frutescens"
+],
+[
+"Q10876842",
+"Chinese cuisine"
+],
+[
+"Q1111359",
+"Salvia officinalis"
+],
+[
+"Q1113398",
+"Kaempferia galanga"
+],
+[
+"Q1134038",
+"Limnophila aromatica"
+],
+[
+"Q1137175",
+"Cicely"
+],
+[
+"Q1146782",
+"Eryngium foetidum"
+],
+[
+"Q12248164",
+"Satureja thymbra"
+],
+[
+"Q1225350",
+"Gaultheria ovatifolia"
+],
+[
+"Q1281083",
+"Alpinia officinarum"
+],
+[
+"Q131224",
+"Thymus (plant)"
+],
+[
+"Q131448",
+"Sambucus"
+],
+[
+"Q131532",
+"Sassafras"
+],
+[
+"Q131748",
+"Mustard (condiment)"
+],
+[
+"Q13241",
+"Vanilla"
+],
+[
+"Q132624",
+"Cumin"
+],
+[
+"Q133205",
+"Fenugreek"
+],
+[
+"Q133290",
+"Syzygium"
+],
+[
+"Q134283",
+"Oregano"
+],
+[
+"Q1352532",
+"Cryptotaenia japonica"
+],
+[
+"Q135389",
+"Quassia amara"
+],
+[
+"Q1357371",
+"Elsholtzia ciliata"
+],
+[
+"Q1369048",
+"Black cardamom"
+],
+[
+"Q13714507",
+"Origanum syriacum"
+],
+[
+"Q137931",
+"Hyssopus officinalis"
+],
+[
+"Q1418112",
+"Heracleum persicum"
+],
+[
+"Q141840",
+"Solanum centrale"
+],
+[
+"Q1451844",
+"Tanacetum balsamita"
+],
+[
+"Q146202",
+"White mustard"
+],
+[
+"Q14625808",
+"Cardamom"
+],
+[
+"Q147075",
+"Borage"
+],
+[
+"Q147251",
+"Thymus serpyllum"
+],
+[
+"Q148306",
+"Za'atar"
+],
+[
+"Q148396",
+"Lemon balm"
+],
+[
+"Q148668",
+"Thymus vulgaris"
+],
+[
+"Q15031771",
+"Black cumin"
+],
+[
+"Q1503476",
+"Grains of paradise"
+],
+[
+"Q15110770",
+"Spikenard"
+],
+[
+"Q15232227",
+"Gaultheria fragrantissima"
+],
+[
+"Q15347492",
+"Lemon basil"
+],
+[
+"Q15350096",
+"Clinopodium nepeta"
+],
+[
+"Q15401777",
+"Monascus purpureus"
+],
+[
+"Q15432268",
+"Lippia abyssinica"
+],
+[
+"Q15578898",
+"Pandanus odorifer"
+],
+[
+"Q155814",
+"Tarragon"
+],
+[
+"Q15592453",
+"Lithospermum erythrorhizon"
+],
+[
+"Q15599610",
+"Porophyllum linaria"
+],
+[
+"Q15602582",
+"Rumex rugosus"
+],
+[
+"Q156037",
+"Peppermint"
+],
+[
+"Q156153",
+"Menyanthes"
+],
+[
+"Q156251",
+"Caper"
+],
+[
+"Q156421",
+"Artemisia (plant)"
+],
+[
+"Q156551",
+"Malvaceae"
+],
+[
+"Q156625",
+"Safflower"
+],
+[
+"Q156771",
+"Geum"
+],
+[
+"Q1570745",
+"Silphium"
+],
+[
+"Q157283",
+"Summer savory"
+],
+[
+"Q157407",
+"Geum urbanum"
+],
+[
+"Q15750255",
+"Shiso"
+],
+[
+"Q157649",
+"Sumac"
+],
+[
+"Q157872",
+"Salvia sclarea"
+],
+[
+"Q158496",
+"Althaea officinalis"
+],
+[
+"Q158503",
+"Berberis"
+],
+[
+"Q1587547",
+"Grains of Selim"
+],
+[
+"Q1587861",
+"Helichrysum italicum"
+],
+[
+"Q15933047",
+"Umbellularia"
+],
+[
+"Q159546",
+"Rhus coriaria"
+],
+[
+"Q1600726",
+"Leptotes bicolor"
+],
+[
+"Q160113",
+"Persicaria hydropiper"
+],
+[
+"Q160114",
+"Spearmint"
+],
+[
+"Q160186",
+"Winter savory"
+],
+[
+"Q160575",
+"Nigella sativa"
+],
+[
+"Q161090",
+"Galium odoratum"
+],
+[
+"Q161235",
+"Mentha pulegium"
+],
+[
+"Q161927",
+"Piper cubeba"
+],
+[
+"Q162194",
+"Houttuynia"
+],
+[
+"Q163045",
+"Dracocephalum moldavica"
+],
+[
+"Q163799",
+"Sanguisorba minor"
+],
+[
+"Q164849",
+"Trigonella caerulea"
+],
+[
+"Q165199",
+"Chili pepper"
+],
+[
+"Q165250",
+"Ruta"
+],
+[
+"Q16530385",
+"Asafoetida"
+],
+[
+"Q1661611",
+"Cinnamomum tamala"
+],
+[
+"Q16988115",
+"Jimbu"
+],
+[
+"Q171892",
+"Lavandula"
+],
+[
+"Q1761719",
+"Lippia graveolens"
+],
+[
+"Q1785217",
+"Wintergreen"
+],
+[
+"Q18187249",
+"Garcinia gummi-gutta"
+],
+[
+"Q1937700",
+"Mustard seed"
+],
+[
+"Q1963621",
+"Allspice"
+],
+[
+"Q2007388",
+"Poppy seed"
+],
+[
+"Q204148",
+"Cinnamomum cassia"
+],
+[
+"Q206425",
+"Thymus citriodorus"
+],
+[
+"Q206532",
+"Aloysia citrodora"
+],
+[
+"Q206733",
+"Curcuma zedoaria"
+],
+[
+"Q207745",
+"Angelica archangelica"
+],
+[
+"Q2086536",
+"Abelmoschus moschatus"
+],
+[
+"Q2095514",
+"Garcinia indica"
+],
+[
+"Q2097498",
+"Acmella oleracea"
+],
+[
+"Q218462",
+"Chervil"
+],
+[
+"Q219666",
+"Angelica"
+],
+[
+"Q22694",
+"Marjoram"
+],
+[
+"Q22858",
+"Satureja"
+],
+[
+"Q23012379",
+"Celery"
+],
+[
+"Q23400",
+"Garlic"
+],
+[
+"Q2355390",
+"Ocimum gratissimum"
+],
+[
+"Q2359202",
+"Coleus amboinicus"
+],
+[
+"Q244731",
+"Curry tree"
+],
+[
+"Q2500191",
+"Saigon cinnamon"
+],
+[
+"Q25062",
+"Ruta graveolens"
+],
+[
+"Q25284",
+"Parsley"
+],
+[
+"Q25408",
+"Achillea millefolium"
+],
+[
+"Q25434",
+"Saffron"
+],
+[
+"Q2544599",
+"Chicory"
+],
+[
+"Q2559069",
+"Eucalyptus dives"
+],
+[
+"Q25674130",
+"Lanxangia tsaoko"
+],
+[
+"Q25686",
+"Artemisia absinthium"
+],
+[
+"Q257106",
+"Liquorice"
+],
+[
+"Q2593236",
+"Persicaria odorata"
+],
+[
+"Q26006",
+"Laurus nobilis"
+],
+[
+"Q26297",
+"Sorrel"
+],
+[
+"Q26545",
+"Horseradish"
+],
+[
+"Q26686",
+"Dill"
+],
+[
+"Q26736",
+"Clove"
+],
+[
+"Q26811",
+"Caraway"
+],
+[
+"Q2697123",
+"Thymus praecox"
+],
+[
+"Q2706419",
+"Canella"
+],
+[
+"Q2708073",
+"Backhousia citriodora"
+],
+[
+"Q2714382",
+"Thymus pseudolanuginosus"
+],
+[
+"Q2714490",
+"Ruta chalepensis"
+],
+[
+"Q27282",
+"Cinnamomum"
+],
+[
+"Q27615",
+"Lovage"
+],
+[
+"Q2763698",
+"Sesame"
+],
+[
+"Q28165",
+"Cinnamon"
+],
+[
+"Q2822210",
+"Acacia victoriae"
+],
+[
+"Q2843829",
+"Wurfbainia villosa"
+],
+[
+"Q28692",
+"Anise"
+],
+[
+"Q2878644",
+"Illicium verum"
+],
+[
+"Q2920624",
+"Eucalyptus staigeriana"
+],
+[
+"Q29951",
+"Rumex acetosella"
+],
+[
+"Q3006257",
+"Tasmannia lanceolata"
+],
+[
+"Q3073413",
+"Thai basil"
+],
+[
+"Q311090",
+"Pandanus amaryllifolius"
+],
+[
+"Q3127593",
+"Paprika"
+],
+[
+"Q318367",
+"Mastic (plant resin)"
+],
+[
+"Q3214940",
+"Hops"
+],
+[
+"Q3251025",
+"Juniper berry"
+],
+[
+"Q3301501",
+"Fil\u00e9 powder"
+],
+[
+"Q3389025",
+"Piper borbonense"
+],
+[
+"Q33913",
+"Cymbopogon citratus"
+],
+[
+"Q3442435",
+"Etlingera elatior"
+],
+[
+"Q3485328",
+"Sison amomum"
+],
+[
+"Q35625",
+"Ginger"
+],
+[
+"Q3652549",
+"Agasyllis"
+],
+[
+"Q37153",
+"Avocado"
+],
+[
+"Q381942",
+"Rhamphospermum nigrum"
+],
+[
+"Q386770",
+"Gaultheria procumbens"
+],
+[
+"Q38859",
+"Basil"
+],
+[
+"Q402971",
+"Alpinia galanga"
+],
+[
+"Q4115136",
+"Cinnamomum burmanni"
+],
+[
+"Q413254",
+"Ajwain"
+],
+[
+"Q41611",
+"Coriander"
+],
+[
+"Q42285",
+"Allium tuberosum"
+],
+[
+"Q42562",
+"Turmeric"
+],
+[
+"Q425902",
+"Annatto"
+],
+[
+"Q43084",
+"Black pepper"
+],
+[
+"Q43511",
+"Fennel"
+],
+[
+"Q465554",
+"Mahleb"
+],
+[
+"Q465934",
+"Kaffir lime"
+],
+[
+"Q4670972",
+"Acacia murrayana"
+],
+[
+"Q4689432",
+"Aframomum corrorima"
+],
+[
+"Q4732667",
+"Alligator pepper"
+],
+[
+"Q47334",
+"Sesamum"
+],
+[
+"Q4750898",
+"New Mexico chile"
+],
+[
+"Q47859",
+"Mentha"
+],
+[
+"Q4839673",
+"Backhousia myrtifolia"
+],
+[
+"Q49391",
+"Allium"
+],
+[
+"Q49855",
+"Wasabi"
+],
+[
+"Q504133",
+"Jalape\u00f1o"
+],
+[
+"Q504781",
+"Brassica juncea"
+],
+[
+"Q51148",
+"Chives"
+],
+[
+"Q5200200",
+"Cyperus articulatus"
+],
+[
+"Q5405658",
+"Eucalyptus olida"
+],
+[
+"Q541476",
+"Litsea cubeba"
+],
+[
+"Q55614842",
+"Jakhya"
+],
+[
+"Q5687643",
+"Piper guineense"
+],
+[
+"Q5727732",
+"Cymbopogon"
+],
+[
+"Q5854145",
+"Pseudowintera colorata"
+],
+[
+"Q585844",
+"Piper auritum"
+],
+[
+"Q599870",
+"Tagetes minuta"
+],
+[
+"Q628360",
+"Smyrnium olusatrum"
+],
+[
+"Q6331754",
+"Cymbopogon flexuosus"
+],
+[
+"Q63385991",
+"Wurfbainia"
+],
+[
+"Q640032",
+"Dysphania ambrosioides"
+],
+[
+"Q6598",
+"Cayenne pepper"
+],
+[
+"Q6648734",
+"Litsea glaucescens"
+],
+[
+"Q685336",
+"Long pepper"
+],
+[
+"Q68763",
+"Carob"
+],
+[
+"Q6901558",
+"Monodora myristica"
+],
+[
+"Q7104100",
+"Orris root"
+],
+[
+"Q7168518",
+"Perilla"
+],
+[
+"Q7261568",
+"Purslane"
+],
+[
+"Q7331166",
+"Ricinodendron"
+],
+[
+"Q734727",
+"Galangal"
+],
+[
+"Q7456020",
+"Sesamum radiatum"
+],
+[
+"Q756800",
+"Sichuan pepper"
+],
+[
+"Q7663970",
+"Syzygium anisatum"
+],
+[
+"Q7687553",
+"Tasmannia stipitata"
+],
+[
+"Q7706672",
+"Tetrapleura tetraptera"
+],
+[
+"Q7974996",
+"Wattleseed"
+],
+[
+"Q8052544",
+"Yerba buena"
+],
+[
+"Q812057",
+"Pimenta racemosa"
+],
+[
+"Q82014",
+"Jasmine"
+],
+[
+"Q826059",
+"Vietnamese cuisine"
+],
+[
+"Q83127",
+"Buchanania lanzan"
+],
+[
+"Q83165",
+"Nutmeg"
+],
+[
+"Q833994",
+"Boldo"
+],
+[
+"Q847098",
+"Angelica dahurica"
+],
+[
+"Q855896",
+"Schinus molle"
+],
+[
+"Q856964",
+"Alkanna tinctoria"
+],
+[
+"Q891381",
+"Porophyllum ruderale"
+],
+[
+"Q899313",
+"Schinus terebinthifolia"
+],
+[
+"Q901484",
+"Dipteryx odorata"
+],
+[
+"Q960124",
+"Ocimum tenuiflorum"
+],
+[
+"Q974608",
+"Pangium"
+],
+[
+"Q978609",
+"Solanum torvum"
+]
+],
+"revid": 1372608818,
+"retrieved": "2026-11-30",
+"url": "https://en.wikipedia.org/w/index.php?title=List+of+culinary+herbs+and+spices&oldid=1372608818"
+},
+"List of leaf vegetables": {
+"tag": "use/food/greens",
+"genus": false,
+"method": "list-items",
+"items": [
+[
+"Q1027615",
+"Crassocephalum crepidioides"
+],
+[
+"Q1044186",
+"Pinus densiflora"
+],
+[
+"Q1044230",
+"Taraxacum albidum"
+],
+[
+"Q104783552",
+"Pseudopodospermum hispanicum"
+],
+[
+"Q1065570",
+"Sonchus asper"
+],
+[
+"Q1067933",
+"Oxalis violacea"
+],
+[
+"Q1069046",
+"Roystonea regia"
+],
+[
+"Q1070109",
+"Lysimachia clethroides"
+],
+[
+"Q1076038",
+"Perilla frutescens"
+],
+[
+"Q1077055",
+"Viola sororia"
+],
+[
+"Q1079824",
+"Ulmus pumila"
+],
+[
+"Q10863879",
+"Stenochlaena palustris"
+],
+[
+"Q108684",
+"Viola odorata"
+],
+[
+"Q11116561",
+"Setaria palmifolia"
+],
+[
+"Q112917",
+"Bistorta officinalis"
+],
+[
+"Q1130368",
+"Basella alba"
+],
+[
+"Q1134038",
+"Limnophila aromatica"
+],
+[
+"Q1136311",
+"Crithmum"
+],
+[
+"Q1137175",
+"Cicely"
+],
+[
+"Q1146782",
+"Eryngium foetidum"
+],
+[
+"Q1160937",
+"Galinsoga parviflora"
+],
+[
+"Q1166136",
+"Lima bean"
+],
+[
+"Q1209690",
+"Paederia foetida"
+],
+[
+"Q12219768",
+"Phytolacca rivinoides"
+],
+[
+"Q1247964",
+"Erythrina fusca"
+],
+[
+"Q1277255",
+"Calabash"
+],
+[
+"Q12861234",
+"Pansy"
+],
+[
+"Q131219",
+"Taraxacum officinale"
+],
+[
+"Q1327535",
+"Hylotelephium telephium"
+],
+[
+"Q1329209",
+"Wisteria floribunda"
+],
+[
+"Q13360268",
+"Napa cabbage"
+],
+[
+"Q133617",
+"Rosa multiflora"
+],
+[
+"Q1339103",
+"Silene acaulis"
+],
+[
+"Q13418151",
+"Xanthoceras"
+],
+[
+"Q134364",
+"Vitis amurensis"
+],
+[
+"Q134422",
+"Pereskia aculeata"
+],
+[
+"Q1345772",
+"Tragopogon pratensis"
+],
+[
+"Q1352532",
+"Cryptotaenia japonica"
+],
+[
+"Q1355893",
+"Oxalis tuberosa"
+],
+[
+"Q136334357",
+"Rheum rhabarbarum"
+],
+[
+"Q1365567",
+"Pringlea"
+],
+[
+"Q1367334",
+"Vitis coignetiae"
+],
+[
+"Q1376670",
+"Claytonia perfoliata"
+],
+[
+"Q13940293",
+"Pergularia daemia"
+],
+[
+"Q139925",
+"Quinoa"
+],
+[
+"Q1403748",
+"Scolymus hispanicus"
+],
+[
+"Q141233",
+"Roystonea oleracea"
+],
+[
+"Q1430370",
+"Cirsium oleraceum"
+],
+[
+"Q1432188",
+"Rorippa"
+],
+[
+"Q143525",
+"Salvadora persica"
+],
+[
+"Q1444183",
+"Oxyria digyna"
+],
+[
+"Q1444376",
+"Mertensia maritima"
+],
+[
+"Q1455929",
+"Brassica carinata"
+],
+[
+"Q146202",
+"White mustard"
+],
+[
+"Q146212",
+"Brassica oleracea"
+],
+[
+"Q146604",
+"Blackcurrant"
+],
+[
+"Q146623",
+"Galactites tomentosus"
+],
+[
+"Q147075",
+"Borage"
+],
+[
+"Q1473991",
+"Pimpinella saxifraga"
+],
+[
+"Q1474",
+"Belgian endive"
+],
+[
+"Q1478038",
+"Ullucus"
+],
+[
+"Q148668",
+"Thymus vulgaris"
+],
+[
+"Q148675",
+"Trifolium repens"
+],
+[
+"Q149265",
+"Lepidium virginicum"
+],
+[
+"Q149268",
+"Puya chilensis"
+],
+[
+"Q149376",
+"Ribes aureum"
+],
+[
+"Q149447",
+"Lepidium campestre"
+],
+[
+"Q1496720",
+"Urena lobata"
+],
+[
+"Q150452",
+"Watercress"
+],
+[
+"Q150463",
+"Brussels sprout"
+],
+[
+"Q1520956",
+"Silaum silaus"
+],
+[
+"Q15231386",
+"Typha elephantina"
+],
+[
+"Q15247947",
+"Calamus erectus"
+],
+[
+"Q1532800",
+"Oxalis tetraphylla"
+],
+[
+"Q153343",
+"Malva neglecta"
+],
+[
+"Q15347492",
+"Lemon basil"
+],
+[
+"Q15371019",
+"Plukenetia conophora"
+],
+[
+"Q15375017",
+"Vitex doniana"
+],
+[
+"Q15380267",
+"Pachira insignis"
+],
+[
+"Q15385987",
+"Syzygium polycephalum"
+],
+[
+"Q15390761",
+"Trifoliate orange"
+],
+[
+"Q15396518",
+"Valeriana eriocarpa"
+],
+[
+"Q154013",
+"Savoy cabbage"
+],
+[
+"Q154500",
+"Spirodela polyrhiza"
+],
+[
+"Q15469050",
+"Raphia hookeri"
+],
+[
+"Q1548077",
+"Trillium grandiflorum"
+],
+[
+"Q15484800",
+"Rhodiola rhodantha"
+],
+[
+"Q1548650",
+"Tragopogon dubius"
+],
+[
+"Q15506590",
+"Tulbaghia alliacea"
+],
+[
+"Q155909",
+"Urtica dioica"
+],
+[
+"Q15597187",
+"Campanula versicolor"
+],
+[
+"Q15602582",
+"Rumex rugosus"
+],
+[
+"Q15607364",
+"Micranthes pensylvanica"
+],
+[
+"Q15610979",
+"Pipturus argenteus"
+],
+[
+"Q15612105",
+"Myrianthus arboreus"
+],
+[
+"Q156251",
+"Caper"
+],
+[
+"Q156288",
+"Tropaeolum majus"
+],
+[
+"Q15629257",
+"Lactuca muralis"
+],
+[
+"Q156307",
+"Salix babylonica"
+],
+[
+"Q156635",
+"Trifolium pratense"
+],
+[
+"Q156835",
+"Malva sylvestris"
+],
+[
+"Q156884",
+"Eruca sativa"
+],
+[
+"Q1569312",
+"Phytolacca acinosa"
+],
+[
+"Q157154",
+"Plantago major"
+],
+[
+"Q157175",
+"Urtica urens"
+],
+[
+"Q15732517",
+"Kleinhovia"
+],
+[
+"Q157347",
+"Sanguisorba officinalis"
+],
+[
+"Q157353",
+"Oenothera biennis"
+],
+[
+"Q157393",
+"Paulownia tomentosa"
+],
+[
+"Q157408",
+"Plantago lanceolata"
+],
+[
+"Q157552",
+"Primula veris"
+],
+[
+"Q157557",
+"Ficaria verna"
+],
+[
+"Q157561",
+"Symphytum officinale"
+],
+[
+"Q157619",
+"Lamium purpureum"
+],
+[
+"Q157626",
+"Lamium album"
+],
+[
+"Q157663",
+"Amaranthus retroflexus"
+],
+[
+"Q157698",
+"Sisymbrium officinale"
+],
+[
+"Q157853",
+"Phytolacca americana"
+],
+[
+"Q157920",
+"Malva moschata"
+],
+[
+"Q157954",
+"Chard"
+],
+[
+"Q158015",
+"Portulaca oleracea"
+],
+[
+"Q158332",
+"Oxalis stricta"
+],
+[
+"Q158469",
+"Prunella vulgaris"
+],
+[
+"Q158496",
+"Althaea officinalis"
+],
+[
+"Q158505",
+"Atriplex hortensis"
+],
+[
+"Q158576",
+"Oxalis acetosella"
+],
+[
+"Q158610",
+"Chenopodium album"
+],
+[
+"Q158711",
+"Stellaria media"
+],
+[
+"Q158954",
+"Valeriana locusta"
+],
+[
+"Q159002",
+"Saxifraga stolonifera"
+],
+[
+"Q159008",
+"Lamium amplexicaule"
+],
+[
+"Q159100",
+"Wolffia arrhiza"
+],
+[
+"Q159191",
+"Amaranthus cruentus"
+],
+[
+"Q159453",
+"Suaeda maritima"
+],
+[
+"Q159476",
+"Salix daphnoides"
+],
+[
+"Q159537",
+"Primula vulgaris"
+],
+[
+"Q159711",
+"Veronica anagallis-aquatica"
+],
+[
+"Q159743",
+"Nymphoides peltata"
+],
+[
+"Q159745",
+"Trifolium hybridum"
+],
+[
+"Q159753",
+"Phaseolus coccineus"
+],
+[
+"Q160113",
+"Persicaria hydropiper"
+],
+[
+"Q160585",
+"Mentha arvensis"
+],
+[
+"Q161283",
+"Tropaeolum minus"
+],
+[
+"Q161417",
+"Verbena officinalis"
+],
+[
+"Q161426",
+"Oryza sativa"
+],
+[
+"Q161473",
+"Mesembryanthemum crystallinum"
+],
+[
+"Q161665",
+"Rhodiola rosea"
+],
+[
+"Q161816",
+"Celosia argentea"
+],
+[
+"Q161867",
+"Thlaspi arvense"
+],
+[
+"Q161924",
+"Mentha longifolia"
+],
+[
+"Q162412",
+"Symphytum \u00d7 uplandicum"
+],
+[
+"Q162544",
+"Glechoma hederacea"
+],
+[
+"Q162795",
+"Oxalis corniculata"
+],
+[
+"Q163109",
+"Salix gracilistyla"
+],
+[
+"Q163199",
+"Malva verticillata"
+],
+[
+"Q163223",
+"Sisymbrium irio"
+],
+[
+"Q163273",
+"Pistacia chinensis"
+],
+[
+"Q1633480",
+"Puntarelle"
+],
+[
+"Q163505",
+"Hirschfeldia"
+],
+[
+"Q163655",
+"Salsola kali"
+],
+[
+"Q163799",
+"Sanguisorba minor"
+],
+[
+"Q163805",
+"Blitum bonus-henricus"
+],
+[
+"Q163812",
+"Diplotaxis tenuifolia"
+],
+[
+"Q164030",
+"Plantago coronopus"
+],
+[
+"Q164053",
+"Veronica beccabunga"
+],
+[
+"Q164056",
+"Barbarea verna"
+],
+[
+"Q164091",
+"Houttuynia cordata"
+],
+[
+"Q164145",
+"Sisymbrium altissimum"
+],
+[
+"Q164849",
+"Trigonella caerulea"
+],
+[
+"Q165191",
+"Beta vulgaris"
+],
+[
+"Q165299",
+"Crambe maritima"
+],
+[
+"Q165343",
+"Corchorus olitorius"
+],
+[
+"Q165437",
+"Beetroot"
+],
+[
+"Q16625423",
+"Lablab"
+],
+[
+"Q16758088",
+"Rhexia virginica"
+],
+[
+"Q1677369",
+"Gai lan"
+],
+[
+"Q167881",
+"Zanthoxylum piperitum"
+],
+[
+"Q17271799",
+"Oxybasis glauca"
+],
+[
+"Q17271894",
+"Oxybasis rubra"
+],
+[
+"Q17416052",
+"Hydrophyllum canadense"
+],
+[
+"Q17715922",
+"Sesamum alatum"
+],
+[
+"Q17746419",
+"Erythranthe guttata"
+],
+[
+"Q17759750",
+"Petrosedum rupestre"
+],
+[
+"Q177932",
+"Rapeseed"
+],
+[
+"Q1802734",
+"Osmundastrum cinnamomeum"
+],
+[
+"Q18079229",
+"Bistorta bistortoides"
+],
+[
+"Q188614",
+"Parsnip"
+],
+[
+"Q18968514",
+"Chinese cabbage"
+],
+[
+"Q193798",
+"Silybum marianum"
+],
+[
+"Q1990136",
+"Rhopalostylis sapida"
+],
+[
+"Q1997222",
+"Petasites frigidus"
+],
+[
+"Q202532",
+"Peucedanum ostruthium"
+],
+[
+"Q2029489",
+"Ribes divaricatum"
+],
+[
+"Q2035606",
+"Piper sarmentosum"
+],
+[
+"Q2048275",
+"Lacinato kale"
+],
+[
+"Q2052735",
+"Parkinsonia florida"
+],
+[
+"Q2097498",
+"Acmella oleracea"
+],
+[
+"Q21126",
+"Plantago maritima"
+],
+[
+"Q21314347",
+"Pediomelum esculentum"
+],
+[
+"Q21877255",
+"Rumex spinosus"
+],
+[
+"Q2223143",
+"Claytonia sibirica"
+],
+[
+"Q2248481",
+"Barringtonia acutangula"
+],
+[
+"Q2267727",
+"Hyoseris radiata"
+],
+[
+"Q2275493",
+"Vitis californica"
+],
+[
+"Q227997",
+"Taro"
+],
+[
+"Q234193",
+"Moringa oleifera"
+],
+[
+"Q234238",
+"Morinda citrifolia"
+],
+[
+"Q2383292",
+"Pisonia grandis"
+],
+[
+"Q239291",
+"Sonchus arvensis"
+],
+[
+"Q2402130",
+"Telfairia occidentalis"
+],
+[
+"Q242573",
+"Polygonum aviculare"
+],
+[
+"Q2472430",
+"Sesuvium portulacastrum"
+],
+[
+"Q2481534",
+"Portulacaria afra"
+],
+[
+"Q24851904",
+"Wollastonia biflora"
+],
+[
+"Q25237",
+"Pea"
+],
+[
+"Q25284",
+"Parsley"
+],
+[
+"Q2544599",
+"Chicory"
+],
+[
+"Q26297",
+"Sorrel"
+],
+[
+"Q26302",
+"Tussilago"
+],
+[
+"Q2659683",
+"Rhododendron arboreum"
+],
+[
+"Q2671165",
+"Ximenia americana"
+],
+[
+"Q2700468",
+"Schleichera"
+],
+[
+"Q27033",
+"Garden cress"
+],
+[
+"Q2704877",
+"Strychnos spinosa"
+],
+[
+"Q2705473",
+"Rubus rosifolius"
+],
+[
+"Q2705497",
+"Viola adunca"
+],
+[
+"Q27079",
+"Tansy"
+],
+[
+"Q2710060",
+"Sanguisorba canadensis"
+],
+[
+"Q2714304",
+"Honckenya"
+],
+[
+"Q2716687",
+"Coleus rotundifolius"
+],
+[
+"Q2717584",
+"Cleome gynandra"
+],
+[
+"Q2720961",
+"Senna occidentalis"
+],
+[
+"Q272754",
+"Ipomoea aquatica"
+],
+[
+"Q27615",
+"Lovage"
+],
+[
+"Q2763698",
+"Sesame"
+],
+[
+"Q278283",
+"Tetragonia tetragonioides"
+],
+[
+"Q279280",
+"Xanthosoma sagittifolium"
+],
+[
+"Q27943",
+"Salicornia europaea"
+],
+[
+"Q27986",
+"Rhamphospermum arvense"
+],
+[
+"Q28017",
+"Raphanus raphanistrum"
+],
+[
+"Q28298",
+"Apium graveolens"
+],
+[
+"Q28557",
+"Phragmites australis"
+],
+[
+"Q28604477",
+"Endive"
+],
+[
+"Q28692",
+"Anise"
+],
+[
+"Q28801933",
+"Lippia dulcis"
+],
+[
+"Q2881023",
+"Amaranthus spinosus"
+],
+[
+"Q288558",
+"Styphnolobium japonicum"
+],
+[
+"Q293168",
+"Moringa ovalifolia"
+],
+[
+"Q2948337",
+"Sterculia foetida"
+],
+[
+"Q30046",
+"Vitis vinifera"
+],
+[
+"Q3005858",
+"Trillium sessile"
+],
+[
+"Q3006736",
+"Cucumis prophetarum"
+],
+[
+"Q30109404",
+"Claytosmunda"
+],
+[
+"Q3012590",
+"Mirabilis expansa"
+],
+[
+"Q3017185",
+"Vitis shuttleworthii"
+],
+[
+"Q3021919",
+"Moringa stenopetala"
+],
+[
+"Q3024523",
+"Viola canadensis"
+],
+[
+"Q304969",
+"Matteuccia"
+],
+[
+"Q3073413",
+"Thai basil"
+],
+[
+"Q310050",
+"Phyllanthus emblica"
+],
+[
+"Q310455",
+"Scolymus maculatus"
+],
+[
+"Q310500",
+"Pachira aquatica"
+],
+[
+"Q311088",
+"Parkia speciosa"
+],
+[
+"Q311101",
+"Cyclanthera pedata"
+],
+[
+"Q311346",
+"Sphenoclea zeylanica"
+],
+[
+"Q311426",
+"Capsicum frutescens"
+],
+[
+"Q311720",
+"Vitis labrusca"
+],
+[
+"Q31936",
+"Syzygium malaccense"
+],
+[
+"Q319390",
+"Roselle (plant)"
+],
+[
+"Q3206585",
+"Sesbania sesban"
+],
+[
+"Q3242205",
+"Amaranthus tricolor"
+],
+[
+"Q324331",
+"Pulmonaria officinalis"
+],
+[
+"Q3245265",
+"Amaranthus viridis"
+],
+[
+"Q32465",
+"Lepidium latifolium"
+],
+[
+"Q324714",
+"Centella asiatica"
+],
+[
+"Q3276822",
+"Talinum fruticosum"
+],
+[
+"Q331676",
+"Sonchus oleraceus"
+],
+[
+"Q3335516",
+"Trianthema portulacastrum"
+],
+[
+"Q3336975",
+"Cratoxylum formosum"
+],
+[
+"Q3337038",
+"Peperomia pellucida"
+],
+[
+"Q3339674",
+"Limnocharis flava"
+],
+[
+"Q3410386",
+"Pteris ensiformis"
+],
+[
+"Q34887",
+"Papaya"
+],
+[
+"Q35051",
+"Cabbage"
+],
+[
+"Q3537295",
+"Launaea sarmentosa"
+],
+[
+"Q3539176",
+"Trillium undulatum"
+],
+[
+"Q3539177",
+"Trillium erectum"
+],
+[
+"Q3546125",
+"Typha capensis"
+],
+[
+"Q35905",
+"Leucaena leucocephala"
+],
+[
+"Q3595921",
+"Sida rhombifolia"
+],
+[
+"Q36154",
+"Senna siamea"
+],
+[
+"Q3652549",
+"Agasyllis"
+],
+[
+"Q368247",
+"Tiliacora triandra"
+],
+[
+"Q3744526",
+"Vernonia amygdalina"
+],
+[
+"Q3775758",
+"Reichardia"
+],
+[
+"Q37937",
+"Sweet potato"
+],
+[
+"Q381942",
+"Rhamphospermum nigrum"
+],
+[
+"Q3830647",
+"Leontodon tuberosus"
+],
+[
+"Q38453830",
+"Leichhardtia australis"
+],
+[
+"Q38646266",
+"Chayote"
+],
+[
+"Q386887",
+"Sphenostylis stenocarpa"
+],
+[
+"Q38859",
+"Basil"
+],
+[
+"Q3916957",
+"Turnip"
+],
+[
+"Q4115447",
+"Malva parviflora"
+],
+[
+"Q4117827",
+"Sambucus javanica"
+],
+[
+"Q41611",
+"Coriander"
+],
+[
+"Q421057",
+"Hypochaeris radicata"
+],
+[
+"Q4217123",
+"Pluchea indica"
+],
+[
+"Q42339",
+"Phaseolus vulgaris"
+],
+[
+"Q4236769",
+"Lactuca indica"
+],
+[
+"Q4282451",
+"Marsilea crenata"
+],
+[
+"Q43511",
+"Fennel"
+],
+[
+"Q4383692",
+"Komatsuna"
+],
+[
+"Q4384728",
+"Sicyos angulatus"
+],
+[
+"Q4425192",
+"Ribes cereum"
+],
+[
+"Q456165",
+"Neptunia oleracea"
+],
+[
+"Q45989",
+"Kale"
+],
+[
+"Q4670985",
+"Senegalia pennata"
+],
+[
+"Q47722",
+"Broccoli"
+],
+[
+"Q486904",
+"Chenopodium giganteum"
+],
+[
+"Q49855",
+"Wasabi"
+],
+[
+"Q500383",
+"Spondias dulcis"
+],
+[
+"Q504781",
+"Brassica juncea"
+],
+[
+"Q50912348",
+"Mizuna"
+],
+[
+"Q511103",
+"Silene vulgaris"
+],
+[
+"Q5174633",
+"Cosmos caudatus"
+],
+[
+"Q5188932",
+"Crotalaria longirostrata"
+],
+[
+"Q5221585",
+"Synedrella"
+],
+[
+"Q5241052",
+"Glinus lotoides"
+],
+[
+"Q533481",
+"Lactuca serriola"
+],
+[
+"Q5353042",
+"Veronicastrum sibiricum"
+],
+[
+"Q5366738",
+"Osmorhiza aristata"
+],
+[
+"Q5366747",
+"Nymphoides indica"
+],
+[
+"Q547186",
+"Campanula rapunculus"
+],
+[
+"Q54932224",
+"Soda inermis"
+],
+[
+"Q5687643",
+"Piper guineense"
+],
+[
+"Q5769787",
+"Salsola komarovii"
+],
+[
+"Q584469",
+"Sassafras albidum"
+],
+[
+"Q585844",
+"Piper auritum"
+],
+[
+"Q587353",
+"Hypochaeris maculata"
+],
+[
+"Q5903279",
+"Polyscias fruticosa"
+],
+[
+"Q5926347",
+"Chenopodium nuttalliae"
+],
+[
+"Q5955321",
+"Hydrophyllum virginianum"
+],
+[
+"Q606369",
+"Abutilon theophrasti"
+],
+[
+"Q60980",
+"Zingiber zerumbet"
+],
+[
+"Q6170892",
+"Zanthoxylum armatum"
+],
+[
+"Q621050",
+"Pontederia cordata"
+],
+[
+"Q622341",
+"Tordylium apulum"
+],
+[
+"Q625571",
+"Diplazium esculentum"
+],
+[
+"Q628360",
+"Smyrnium olusatrum"
+],
+[
+"Q63045",
+"Pistacia terebinthus"
+],
+[
+"Q635853",
+"Nymphaea odorata"
+],
+[
+"Q63598",
+"Phyteuma orbiculare"
+],
+[
+"Q640032",
+"Dysphania ambrosioides"
+],
+[
+"Q654001",
+"Pistia"
+],
+[
+"Q6585129",
+"Glebionis coronaria"
+],
+[
+"Q685852",
+"Leontodon hispidus"
+],
+[
+"Q697416",
+"Elecampane"
+],
+[
+"Q702282",
+"Rapini"
+],
+[
+"Q7078660",
+"Oenothera elata"
+],
+[
+"Q7103907",
+"Oroxylum"
+],
+[
+"Q7158989",
+"Pedalium"
+],
+[
+"Q718312",
+"Onoclea sensibilis"
+],
+[
+"Q7186137",
+"Cardoon"
+],
+[
+"Q7209780",
+"Poliomintha incana"
+],
+[
+"Q7224565",
+"Radish"
+],
+[
+"Q7232815",
+"Portulaca pilosa"
+],
+[
+"Q72368",
+"Gnetum gnemon"
+],
+[
+"Q7255940",
+"Pulicaria odora"
+],
+[
+"Q7257164",
+"Ptychosperma elegans"
+],
+[
+"Q727330",
+"Coccinia grandis"
+],
+[
+"Q7409109",
+"Sambucus sieboldiana"
+],
+[
+"Q7445425",
+"Sedum divergens"
+],
+[
+"Q7456020",
+"Sesamum radiatum"
+],
+[
+"Q749221",
+"Abelmoschus manihot"
+],
+[
+"Q7507988",
+"Sidalcea neomexicana"
+],
+[
+"Q7537",
+"Cauliflower"
+],
+[
+"Q754672",
+"Lapsana communis"
+],
+[
+"Q7557954",
+"Solidago missouriensis"
+],
+[
+"Q766182",
+"Tropaeolum tuberosum"
+],
+[
+"Q767765",
+"Radicchio"
+],
+[
+"Q7679537",
+"Talinum paniculatum"
+],
+[
+"Q768222",
+"Bistorta vivipara"
+],
+[
+"Q7688261",
+"Tatsoi"
+],
+[
+"Q7697835",
+"Telosma cordata"
+],
+[
+"Q7706364",
+"Tetragonia decumbens"
+],
+[
+"Q7706365",
+"Tetragonia implexicoma"
+],
+[
+"Q7840758",
+"Trichodesma zeylanicum"
+],
+[
+"Q7933080",
+"Viola pedata"
+],
+[
+"Q795158",
+"Lepidium meyenii"
+],
+[
+"Q803769",
+"Scutellaria baicalensis"
+],
+[
+"Q8043117",
+"Xanthosoma brasiliense"
+],
+[
+"Q80701821",
+"Phyllanthus androgynus"
+],
+[
+"Q81464",
+"Spinach"
+],
+[
+"Q820986",
+"Chenopodium berlandieri"
+],
+[
+"Q82151",
+"Food and Agriculture Organization"
+],
+[
+"Q83124",
+"Cassava"
+],
+[
+"Q83193",
+"Lettuce"
+],
+[
+"Q838540",
+"Lallemantia iberica"
+],
+[
+"Q851698",
+"Patrinia scabiosifolia"
+],
+[
+"Q882650",
+"Lactuca perennis"
+],
+[
+"Q888227",
+"Halimione portulacoides"
+],
+[
+"Q89279430",
+"Zanthoxylum asiaticum"
+],
+[
+"Q899338",
+"Myriophyllum aquaticum"
+],
+[
+"Q905974",
+"Oenanthe javanica"
+],
+[
+"Q9077845",
+"Sinopodophyllum"
+],
+[
+"Q918579",
+"Golden samphire"
+],
+[
+"Q9281564",
+"Pyrus betulifolia"
+],
+[
+"Q928244",
+"Cnidoscolus aconitifolius"
+],
+[
+"Q937654",
+"Phytolacca dioica"
+],
+[
+"Q941464",
+"Phyllanthus acidus"
+],
+[
+"Q941639",
+"Tragopogon porrifolius"
+],
+[
+"Q947251",
+"Sesbania grandiflora"
+],
+[
+"Q953836",
+"Oxalis oregana"
+]
+],
+"revid": 1383618832,
+"retrieved": "2026-11-30",
+"url": "https://en.wikipedia.org/w/index.php?title=List+of+leaf+vegetables&oldid=1383618832"
+},
+"Root vegetable": {
+"tag": "use/food/roots-tubers",
+"genus": false,
+"method": "list-items",
+"items": [
+[
+"Q104783552",
+"Pseudopodospermum hispanicum"
+],
+[
+"Q1075177",
+"Yac\u00f3n"
+],
+[
+"Q10998",
+"Potato"
+],
+[
+"Q1165724",
+"Cyperus esculentus"
+],
+[
+"Q117070158",
+"Elwendia persica"
+],
+[
+"Q1355893",
+"Oxalis tuberosa"
+],
+[
+"Q1361402",
+"Pachyrhizus"
+],
+[
+"Q145707",
+"Typha"
+],
+[
+"Q146190",
+"Jerusalem artichoke"
+],
+[
+"Q146628",
+"Nymphaea"
+],
+[
+"Q1478038",
+"Ullucus"
+],
+[
+"Q15225458",
+"Eddoe"
+],
+[
+"Q15315674",
+"Amorphophallus galbra"
+],
+[
+"Q15331017",
+"Hornstedtia scottiana"
+],
+[
+"Q156275",
+"Daylily"
+],
+[
+"Q157652",
+"Sagittaria"
+],
+[
+"Q161182",
+"Canna (plant)"
+],
+[
+"Q162914",
+"Lathyrus tuberosus"
+],
+[
+"Q165191",
+"Beta vulgaris"
+],
+[
+"Q16528",
+"Nelumbo nucifera"
+],
+[
+"Q1758702",
+"Stachys affinis"
+],
+[
+"Q182881",
+"Panax ginseng"
+],
+[
+"Q183319",
+"Tuber"
+],
+[
+"Q184208",
+"Rhizome"
+],
+[
+"Q188614",
+"Parsnip"
+],
+[
+"Q188748",
+"Bulb"
+],
+[
+"Q21314347",
+"Pediomelum esculentum"
+],
+[
+"Q227997",
+"Taro"
+],
+[
+"Q228122",
+"Sium sisarum"
+],
+[
+"Q23400",
+"Garlic"
+],
+[
+"Q23485",
+"Onion"
+],
+[
+"Q26545",
+"Horseradish"
+],
+[
+"Q2717614",
+"Cordyline fruticosa"
+],
+[
+"Q27257",
+"Arctium"
+],
+[
+"Q30024",
+"Taraxacum"
+],
+[
+"Q3012590",
+"Mirabilis expansa"
+],
+[
+"Q310933",
+"Petroselinum"
+],
+[
+"Q312321",
+"Ensete"
+],
+[
+"Q3410261",
+"Pteridium esculentum"
+],
+[
+"Q3506489",
+"Zamia integrifolia"
+],
+[
+"Q35625",
+"Ginger"
+],
+[
+"Q37937",
+"Sweet potato"
+],
+[
+"Q402971",
+"Alpinia galanga"
+],
+[
+"Q42562",
+"Turmeric"
+],
+[
+"Q43511",
+"Fennel"
+],
+[
+"Q4797685",
+"Arthropodium"
+],
+[
+"Q4992158",
+"Camassia quamash"
+],
+[
+"Q5279593",
+"Chinese yam"
+],
+[
+"Q568933",
+"Apios americana"
+],
+[
+"Q575174",
+"Celeriac"
+],
+[
+"Q58677",
+"Brassica"
+],
+[
+"Q6065260",
+"Ipomoea costata"
+],
+[
+"Q609336",
+"Taproot"
+],
+[
+"Q625399",
+"Arracacia xanthorrhiza"
+],
+[
+"Q672080",
+"Conopodium majus"
+],
+[
+"Q674443",
+"Amorphophallus konjac"
+],
+[
+"Q6840061",
+"Microseris lanceolata"
+],
+[
+"Q71549",
+"Dioscorea"
+],
+[
+"Q7204395",
+"Coleus maculosus subsp. edulis"
+],
+[
+"Q7224565",
+"Radish"
+],
+[
+"Q7224757",
+"Daikon"
+],
+[
+"Q763075",
+"Xanthosoma"
+],
+[
+"Q766182",
+"Tropaeolum tuberosum"
+],
+[
+"Q767103",
+"Maranta arundinacea"
+],
+[
+"Q7928945",
+"Vigna lanceolata"
+],
+[
+"Q795158",
+"Lepidium meyenii"
+],
+[
+"Q81",
+"Carrot"
+],
+[
+"Q83124",
+"Cassava"
+],
+[
+"Q858568",
+"Corm"
+],
+[
+"Q889257",
+"Tragopogon"
+],
+[
+"Q932664",
+"Eleocharis dulcis"
+]
+],
+"revid": 1386204416,
+"retrieved": "2026-11-30",
+"url": "https://en.wikipedia.org/w/index.php?title=Root+vegetable&oldid=1386204416"
+},
+"List of edible flowers": {
+"tag": "use/food/flowers",
+"genus": false,
+"method": "list-items",
+"items": [
+[
+"Q102240169",
+"Rosemary"
+],
+[
+"Q104819",
+"Malus"
+],
+[
+"Q108684",
+"Viola odorata"
+],
+[
+"Q1111359",
+"Salvia officinalis"
+],
+[
+"Q127849",
+"Tilia"
+],
+[
+"Q12861234",
+"Pansy"
+],
+[
+"Q131219",
+"Taraxacum officinale"
+],
+[
+"Q131224",
+"Thymus (plant)"
+],
+[
+"Q133897",
+"Phalaenopsis"
+],
+[
+"Q142139339",
+"Curcuma nakhonphanomensis"
+],
+[
+"Q145930",
+"Calendula officinalis"
+],
+[
+"Q146118",
+"Pelargonium"
+],
+[
+"Q146212",
+"Brassica oleracea"
+],
+[
+"Q147075",
+"Borage"
+],
+[
+"Q1521008",
+"Salvia elegans"
+],
+[
+"Q15354432",
+"Cymbopetalum costaricense"
+],
+[
+"Q15354746",
+"Cymbopetalum penduliflorum"
+],
+[
+"Q156099",
+"Dianthus"
+],
+[
+"Q156275",
+"Daylily"
+],
+[
+"Q156288",
+"Tropaeolum majus"
+],
+[
+"Q156635",
+"Trifolium pratense"
+],
+[
+"Q156884",
+"Eruca sativa"
+],
+[
+"Q156921",
+"Centaurea cyanus"
+],
+[
+"Q159534",
+"Hibiscus \u00d7 rosa-sinensis"
+],
+[
+"Q161083",
+"Lonicera japonica"
+],
+[
+"Q161090",
+"Galium odoratum"
+],
+[
+"Q161185",
+"Passiflora"
+],
+[
+"Q164010",
+"Monarda didyma"
+],
+[
+"Q171497",
+"Common sunflower"
+],
+[
+"Q171892",
+"Lavandula"
+],
+[
+"Q190326",
+"Viola tricolor"
+],
+[
+"Q218462",
+"Chervil"
+],
+[
+"Q21877280",
+"Sambucus canadensis"
+],
+[
+"Q2544599",
+"Chicory"
+],
+[
+"Q26158",
+"Bellis perennis"
+],
+[
+"Q27615",
+"Lovage"
+],
+[
+"Q28367",
+"Asparagus"
+],
+[
+"Q28437",
+"Matricaria chamomilla"
+],
+[
+"Q3245410",
+"Bauhinia purpurea"
+],
+[
+"Q34687",
+"Rose"
+],
+[
+"Q38859",
+"Basil"
+],
+[
+"Q42339",
+"Phaseolus vulgaris"
+],
+[
+"Q43511",
+"Fennel"
+],
+[
+"Q47859",
+"Mentha"
+],
+[
+"Q572693",
+"Tagetes tenuifolia"
+],
+[
+"Q59882",
+"Chrysanthemum"
+],
+[
+"Q644934",
+"Tagetes patula"
+],
+[
+"Q6565319",
+"Syringa vulgaris"
+],
+[
+"Q7229863",
+"Cucurbita pepo"
+],
+[
+"Q80531",
+"Okra"
+],
+[
+"Q8666090",
+"Musa (plant)"
+],
+[
+"Q93201",
+"Tulip"
+],
+[
+"Q947251",
+"Sesbania grandiflora"
+]
+],
+"revid": 1387240939,
+"retrieved": "2026-11-30",
+"url": "https://en.wikipedia.org/w/index.php?title=List+of+edible+flowers&oldid=1387240939"
+},
+"List of culinary fruits": {
+"tag": "use/food/fruit",
+"genus": false,
+"method": "list-items",
+"items": [
+[
+"Q1016320",
+"Mauritia flexuosa"
+],
+[
+"Q1023519",
+"Malus toringoides"
+],
+[
+"Q1023525",
+"Rubus niveus"
+],
+[
+"Q10260420",
+"Butia arenicola"
+],
+[
+"Q1031578",
+"Ficus neriifolia"
+],
+[
+"Q1031775",
+"Myrciaria dubia"
+],
+[
+"Q1033449",
+"Rubus caesius"
+],
+[
+"Q10349285",
+"Koji orange"
+],
+[
+"Q1036374",
+"Carissa carandas"
+],
+[
+"Q1037212",
+"Sorbus vilmorinii"
+],
+[
+"Q1039711",
+"Melastoma affine"
+],
+[
+"Q105085662",
+"Gaya melon"
+],
+[
+"Q105085666",
+"Kolkhoznitsa melon"
+],
+[
+"Q105085671",
+"Banana melon"
+],
+[
+"Q105085774",
+"Kajari melon"
+],
+[
+"Q105085821",
+"Mirza melon"
+],
+[
+"Q105102327",
+"Tsunonozomi"
+],
+[
+"Q1053368",
+"Artocarpus integer"
+],
+[
+"Q10544974",
+"Durio oxleyanus"
+],
+[
+"Q105615044",
+"Kobayashi mikan"
+],
+[
+"Q105615120",
+"Kinkoji unshiu"
+],
+[
+"Q1072101",
+"Gardenia jasminoides"
+],
+[
+"Q1072226",
+"Manilkara chicle"
+],
+[
+"Q1072849",
+"Ugni molinae"
+],
+[
+"Q107323636",
+"Artocarpus parvus"
+],
+[
+"Q1074153",
+"Malus spectabilis"
+],
+[
+"Q1074438",
+"Citrus myrtifolia"
+],
+[
+"Q1075968",
+"Malus asiatica"
+],
+[
+"Q10801011",
+"Elaeagnus latifolia"
+],
+[
+"Q10823721",
+"Garcinia cowa"
+],
+[
+"Q10860854",
+"Prunus apetala"
+],
+[
+"Q10878191",
+"Damson"
+],
+[
+"Q10880356",
+"Artocarpus styracifolius"
+],
+[
+"Q1088471",
+"Sabal palmetto"
+],
+[
+"Q10898689",
+"Rubus pectinellus"
+],
+[
+"Q10907813",
+"Citrus taiwanica"
+],
+[
+"Q10915001",
+"Malus doumeri"
+],
+[
+"Q109196",
+"Bergamot orange"
+],
+[
+"Q10933912",
+"Flacourtia rukam"
+],
+[
+"Q10951071",
+"Malus transitoria"
+],
+[
+"Q10951249",
+"Malus trilobata"
+],
+[
+"Q10951893",
+"Garcinia intermedia"
+],
+[
+"Q109581259",
+"Selenicereus costaricensis"
+],
+[
+"Q110513343",
+"Syzygium cerasiforme"
+],
+[
+"Q11083665",
+"Fergana peach"
+],
+[
+"Q11093053",
+"Pyrus xerophila"
+],
+[
+"Q11098439",
+"Pyrus armeniacifolia"
+],
+[
+"Q11105256",
+"Ficus simplicissima"
+],
+[
+"Q11116527",
+"Syzygium claviflorum"
+],
+[
+"Q111292614",
+"Lucuma bifera"
+],
+[
+"Q111292735",
+"Lucuma venosa"
+],
+[
+"Q111312993",
+"Garcinia cambogioides"
+],
+[
+"Q11143984",
+"Calligonum junceum"
+],
+[
+"Q11179544",
+"Actinidia melanandra"
+],
+[
+"Q11181633",
+"Jujube"
+],
+[
+"Q11273546",
+"Ficus erecta"
+],
+[
+"Q11275875",
+"Haruka (citrus)"
+],
+[
+"Q1135236",
+"Durio zibethinus"
+],
+[
+"Q1135881",
+"Pelecyphora macromeris"
+],
+[
+"Q1144414",
+"Theobroma grandiflorum"
+],
+[
+"Q1144822",
+"Malus sieboldii"
+],
+[
+"Q11553410",
+"Kawachi bankan"
+],
+[
+"Q11574262",
+"Kanpei"
+],
+[
+"Q116078",
+"Malus orientalis"
+],
+[
+"Q11643111",
+"Syzygium samarangense"
+],
+[
+"Q11697812",
+"Parmentiera aculeata"
+],
+[
+"Q11703351",
+"Youngberry"
+],
+[
+"Q1185081",
+"Cola nitida"
+],
+[
+"Q1195845",
+"Prunus fremontii"
+],
+[
+"Q1204856",
+"Juniperus rigida"
+],
+[
+"Q121427",
+"Juniperus horizontalis"
+],
+[
+"Q12210938",
+"Prunus arabica"
+],
+[
+"Q12210939",
+"Prunus brachypetala"
+],
+[
+"Q12237559",
+"Lodoicea"
+],
+[
+"Q12252383",
+"Rubus idaeus"
+],
+[
+"Q124344319",
+"Citrus japonica"
+],
+[
+"Q124547204",
+"Epicharis parasitica"
+],
+[
+"Q1245863",
+"Ficus tinctoria"
+],
+[
+"Q1249454",
+"Prunus pumila"
+],
+[
+"Q1250033",
+"Prunus salicina"
+],
+[
+"Q125337",
+"Mandarin orange"
+],
+[
+"Q1255770",
+"Garcinia livingstonei"
+],
+[
+"Q12639346",
+"Passiflora ambigua"
+],
+[
+"Q12639355",
+"Passiflora cinnabarina"
+],
+[
+"Q12639367",
+"Passiflora manicata"
+],
+[
+"Q126902242",
+"Berberis aquifolium"
+],
+[
+"Q12700784",
+"Lepisanthes alata"
+],
+[
+"Q127601918",
+"Limelon"
+],
+[
+"Q1283218",
+"Greengage"
+],
+[
+"Q12844016",
+"Prunus jacquemontii"
+],
+[
+"Q12844017",
+"Prunus cornuta"
+],
+[
+"Q12844021",
+"Prunus canescens"
+],
+[
+"Q12844025",
+"Prunus murrayana"
+],
+[
+"Q128939",
+"Passiflora incarnata"
+],
+[
+"Q129018",
+"Prunus spinosa"
+],
+[
+"Q1292857",
+"Pouteria sapota"
+],
+[
+"Q12981829",
+"Gomortega"
+],
+[
+"Q130172",
+"Hassaku"
+],
+[
+"Q1302736",
+"Podocarpus neriifolius"
+],
+[
+"Q130288",
+"Iyokan"
+],
+[
+"Q1304478",
+"Rangpur lime"
+],
+[
+"Q130520",
+"Hyuganatsu"
+],
+[
+"Q1308659",
+"Juniperus monosperma"
+],
+[
+"Q1313674",
+"Musa ingens"
+],
+[
+"Q131517",
+"Prunus cerasus"
+],
+[
+"Q13158",
+"Strawberry"
+],
+[
+"Q13172138",
+"Pyrus ussuriensis"
+],
+[
+"Q13182",
+"Lychee"
+],
+[
+"Q13188",
+"Pomegranate"
+],
+[
+"Q13189",
+"Peach"
+],
+[
+"Q13191",
+"Orange (fruit)"
+],
+[
+"Q1320286",
+"Dialium cochinchinense"
+],
+[
+"Q13223298",
+"Prune plum"
+],
+[
+"Q132741",
+"Actinidia kolomikta"
+],
+[
+"Q1327692",
+"Syzygium caryophyllatum"
+],
+[
+"Q132970",
+"Musa acuminata"
+],
+[
+"Q1331042",
+"Limequat"
+],
+[
+"Q133962",
+"Passiflora vitifolia"
+],
+[
+"Q1348982",
+"Rubus illecebrosus"
+],
+[
+"Q1353278",
+"Genipa americana"
+],
+[
+"Q135365",
+"Passiflora tarminiana"
+],
+[
+"Q135928",
+"Solanum muricatum"
+],
+[
+"Q1368577",
+"Carpobrotus edulis"
+],
+[
+"Q137274",
+"Adansonia rubrostipa"
+],
+[
+"Q138183",
+"Inga edulis"
+],
+[
+"Q138261",
+"Manoao"
+],
+[
+"Q1386973",
+"Rubus leucodermis"
+],
+[
+"Q13955677",
+"Syzygium eucalyptoides"
+],
+[
+"Q13962163",
+"Willughbeia sarawacensis"
+],
+[
+"Q139902",
+"Selenicereus megalanthus"
+],
+[
+"Q139936561",
+"Aria torminalis"
+],
+[
+"Q139964",
+"Prunus maximowiczii"
+],
+[
+"Q1401376",
+"Mitchella repens"
+],
+[
+"Q1404940",
+"Prunus fenzliana"
+],
+[
+"Q140991",
+"Cereus jamacaru"
+],
+[
+"Q1420828",
+"Cornus canadensis"
+],
+[
+"Q1424396",
+"Spondias purpurea"
+],
+[
+"Q1428159",
+"Butia yatay"
+],
+[
+"Q144412",
+"Opuntia ficus-indica"
+],
+[
+"Q146186",
+"Mespilus germanica"
+],
+[
+"Q146198",
+"Sorbus aucuparia"
+],
+[
+"Q146281",
+"Pyrus communis"
+],
+[
+"Q146604",
+"Blackcurrant"
+],
+[
+"Q146661",
+"Redcurrant"
+],
+[
+"Q146684",
+"Fragaria vesca"
+],
+[
+"Q14677",
+"Breadfruit"
+],
+[
+"Q146951",
+"Prunus cerasifera"
+],
+[
+"Q147096",
+"Bitter orange"
+],
+[
+"Q1478203",
+"Hovenia dulcis"
+],
+[
+"Q1482093",
+"Akebia quinata"
+],
+[
+"Q14861856",
+"Rosenbergiodendron formosum"
+],
+[
+"Q148866",
+"Tangelo"
+],
+[
+"Q148986",
+"Rhus typhina"
+],
+[
+"Q1493",
+"Pineapple"
+],
+[
+"Q149332",
+"Pyrus pyraster"
+],
+[
+"Q1493371",
+"Bouea macrophylla"
+],
+[
+"Q149392",
+"Prunus maackii"
+],
+[
+"Q149397",
+"Vaccinium macrocarpon"
+],
+[
+"Q149467",
+"Fragaria chiloensis"
+],
+[
+"Q14959",
+"Manilkara zapota"
+],
+[
+"Q149633",
+"Prunus campanulata"
+],
+[
+"Q149743",
+"Prunus glandulosa"
+],
+[
+"Q149902",
+"Selenicereus setaceus"
+],
+[
+"Q150064",
+"Citron"
+],
+[
+"Q150149",
+"Prunus cerasoides"
+],
+[
+"Q15041654",
+"Pouteria viridis"
+],
+[
+"Q1505704",
+"Loganberry"
+],
+[
+"Q151067",
+"Callicarpa americana"
+],
+[
+"Q15135918",
+"Euclea crispa"
+],
+[
+"Q151555",
+"Kabosu"
+],
+[
+"Q1520764",
+"Morus rubra"
+],
+[
+"Q1520920",
+"Persian lime"
+],
+[
+"Q15228595",
+"Rubus adenophorus"
+],
+[
+"Q15230601",
+"Rubus corchorifolius"
+],
+[
+"Q15235703",
+"Diospyros lycioides"
+],
+[
+"Q15235954",
+"Pyrus phaeocarpa"
+],
+[
+"Q15240415",
+"Sageretia theezans"
+],
+[
+"Q15245917",
+"Elaeagnus triflora"
+],
+[
+"Q15246594",
+"Artocarpus gomezianus"
+],
+[
+"Q15247947",
+"Calamus erectus"
+],
+[
+"Q15247991",
+"Litsea garciae"
+],
+[
+"Q15248609",
+"Rubus rolfei"
+],
+[
+"Q15248750",
+"Pithecellobium dulce"
+],
+[
+"Q15248858",
+"Rubus fraxinifolius"
+],
+[
+"Q15249384",
+"Syzygium simile"
+],
+[
+"Q15296858",
+"Butia lallemantii"
+],
+[
+"Q15318259",
+"Aframomum angustifolium"
+],
+[
+"Q15320686",
+"Planchonella australis"
+],
+[
+"Q15328435",
+"Pouteria glomerata"
+],
+[
+"Q15329345",
+"Manilkara jaimiqui"
+],
+[
+"Q15329649",
+"Pouteria torta"
+],
+[
+"Q15330265",
+"Manilkara obovata"
+],
+[
+"Q15333909",
+"Fuchsia microphylla"
+],
+[
+"Q15341609",
+"Diospyros nigra"
+],
+[
+"Q15356038",
+"Duguetia confinis"
+],
+[
+"Q15356668",
+"Duguetia spixiana"
+],
+[
+"Q15357170",
+"Ximenia afra"
+],
+[
+"Q15357173",
+"Duguetia vallicola"
+],
+[
+"Q15358059",
+"Couepia polyandra"
+],
+[
+"Q15358320",
+"Eugenia calycina"
+],
+[
+"Q15360485",
+"Eugenia klotzschiana"
+],
+[
+"Q15362022",
+"Malpighia emarginata"
+],
+[
+"Q15362087",
+"Cola urceolata"
+],
+[
+"Q15381284",
+"Syzygium apodophyllum"
+],
+[
+"Q15381578",
+"Syzygium acuminatissimum"
+],
+[
+"Q15381977",
+"Syzygium branderhorstii"
+],
+[
+"Q15382632",
+"Syzygium alternifolium"
+],
+[
+"Q15383267",
+"Syzygium hemilamprum"
+],
+[
+"Q15383451",
+"Syzygium curranii"
+],
+[
+"Q15383497",
+"Syzygium calophyllifolium"
+],
+[
+"Q15384653",
+"Syzygium grande"
+],
+[
+"Q15385043",
+"Syzygium forte"
+],
+[
+"Q15385890",
+"Syzygium polycephaloides"
+],
+[
+"Q15385987",
+"Syzygium polycephalum"
+],
+[
+"Q15386372",
+"Syzygium sayeri"
+],
+[
+"Q15386403",
+"Bunchosia glandulifera"
+],
+[
+"Q15387015",
+"Syzygium puberulum"
+],
+[
+"Q15387147",
+"Syzygium scortechinii"
+],
+[
+"Q15387802",
+"Syzygium tierneyanum"
+],
+[
+"Q15388245",
+"Syzygium xanthophyllum"
+],
+[
+"Q15390093",
+"Garcinia binucao"
+],
+[
+"Q15390594",
+"Garcinia parvifolia"
+],
+[
+"Q15391276",
+"Garcinia magnifolia"
+],
+[
+"Q15391557",
+"Garcinia pseudoguttifera"
+],
+[
+"Q15391908",
+"Garcinia brasiliensis"
+],
+[
+"Q15392671",
+"Garcinia celebica"
+],
+[
+"Q15395690",
+"Citrus cavaleriei"
+],
+[
+"Q15396944",
+"Alibertia edulis"
+],
+[
+"Q15398657",
+"Annona paludosa"
+],
+[
+"Q15398783",
+"Annona jahnii"
+],
+[
+"Q15399578",
+"Annona sericea"
+],
+[
+"Q15399723",
+"Annona longiflora"
+],
+[
+"Q15399724",
+"Garcinia forbesii"
+],
+[
+"Q15399791",
+"Annona stenophylla"
+],
+[
+"Q15399905",
+"Annona nitida"
+],
+[
+"Q15400003",
+"Annona nutans"
+],
+[
+"Q15400402",
+"Annona aurantiaca"
+],
+[
+"Q15401261",
+"Annona hypoglauca"
+],
+[
+"Q15428647",
+"Annona mucosa"
+],
+[
+"Q15429892",
+"Hancornia"
+],
+[
+"Q15436074",
+"Randia armata"
+],
+[
+"Q15436512",
+"Randia calycina"
+],
+[
+"Q1544966",
+"Siraitia grosvenorii"
+],
+[
+"Q15457994",
+"Butia campicola"
+],
+[
+"Q15459889",
+"Butia archeri"
+],
+[
+"Q15470865",
+"Salacca affinis"
+],
+[
+"Q15471565",
+"Artocarpus tamaran"
+],
+[
+"Q15471588",
+"Artocarpus lanceifolius"
+],
+[
+"Q15471922",
+"Artocarpus teysmannii"
+],
+[
+"Q15471987",
+"Ficus aspera"
+],
+[
+"Q15472339",
+"Artocarpus mariannensis"
+],
+[
+"Q15473958",
+"Artocarpus rigidus"
+],
+[
+"Q15475350",
+"Artocarpus glaucus"
+],
+[
+"Q15475766",
+"Artocarpus sericicarpus"
+],
+[
+"Q15478706",
+"Ficus sinuata"
+],
+[
+"Q15481400",
+"Ficus wassa"
+],
+[
+"Q15492688",
+"Passiflora membranacea"
+],
+[
+"Q15492808",
+"Passiflora platyloba"
+],
+[
+"Q15497435",
+"Passiflora actinia"
+],
+[
+"Q15517131",
+"Uapaca bojeri"
+],
+[
+"Q15525192",
+"Glenniea philippinensis"
+],
+[
+"Q15525650",
+"Rubus roseus"
+],
+[
+"Q15536537",
+"Solanum pachyandrum"
+],
+[
+"Q15539781",
+"Frangula californica"
+],
+[
+"Q15541640",
+"Canarium odontophyllum"
+],
+[
+"Q15545507",
+"Almond"
+],
+[
+"Q15545703",
+"Pyrus korshinskyi"
+],
+[
+"Q15546130",
+"Prunus gentryi"
+],
+[
+"Q15546322",
+"Rubus adenotrichos"
+],
+[
+"Q15588942",
+"Mountain papaya"
+],
+[
+"Q15613669",
+"Matisia cordata"
+],
+[
+"Q156790",
+"Passiflora edulis"
+],
+[
+"Q1571895",
+"Malus halliana"
+],
+[
+"Q1572090",
+"Podophyllum peltatum"
+],
+[
+"Q1572544",
+"Rubus phoenicolasius"
+],
+[
+"Q157307",
+"Morus alba"
+],
+[
+"Q1573972",
+"Carpobrotus rossii"
+],
+[
+"Q157508",
+"Prunus laurocerasus"
+],
+[
+"Q157522",
+"Juniperus virginiana"
+],
+[
+"Q1576933",
+"Annona macroprophyllata"
+],
+[
+"Q157699",
+"Lonicera caerulea"
+],
+[
+"Q157763",
+"Prunus mume"
+],
+[
+"Q157969",
+"Elaeagnus angustifolia"
+],
+[
+"Q1581682",
+"Prunus argentea"
+],
+[
+"Q158356",
+"Diospyros virginiana"
+],
+[
+"Q158361",
+"Rubus spectabilis"
+],
+[
+"Q158365",
+"Rubus odoratus"
+],
+[
+"Q158482",
+"Diospyros kaki"
+],
+[
+"Q158563",
+"Berberis vulgaris"
+],
+[
+"Q158569",
+"Rubus saxatilis"
+],
+[
+"Q1585952",
+"Juniperus drupacea"
+],
+[
+"Q158642",
+"Cornus mas"
+],
+[
+"Q158742",
+"Adansonia digitata"
+],
+[
+"Q158986",
+"Cherimoya"
+],
+[
+"Q158987",
+"Prunus serotina"
+],
+[
+"Q159030",
+"Amelanchier canadensis"
+],
+[
+"Q159086",
+"Crataegus rhipidophylla"
+],
+[
+"Q159105",
+"Passiflora quadrangularis"
+],
+[
+"Q159165",
+"Adansonia gregorii"
+],
+[
+"Q159188",
+"Elaeagnus commutata"
+],
+[
+"Q15920057",
+"Pentadiplandra"
+],
+[
+"Q159269",
+"Pyracantha coccinea"
+],
+[
+"Q159353",
+"Amelanchier \u00d7 spicata"
+],
+[
+"Q159398",
+"Syzygium paniculatum"
+],
+[
+"Q159406",
+"Syzygium luehmannii"
+],
+[
+"Q159447",
+"Averrhoa carambola"
+],
+[
+"Q159558",
+"Cormus domestica"
+],
+[
+"Q159560",
+"Amelanchier ovalis"
+],
+[
+"Q160019",
+"Prunus tenella"
+],
+[
+"Q160092",
+"Rubus chamaemorus"
+],
+[
+"Q16060621",
+"Eleiodoxa"
+],
+[
+"Q161040",
+"Morus nigra"
+],
+[
+"Q161077",
+"Monstera deliciosa"
+],
+[
+"Q1611106",
+"Annona conica"
+],
+[
+"Q161120",
+"Passiflora caerulea"
+],
+[
+"Q1612679",
+"Chrysophyllum cainito"
+],
+[
+"Q16128920",
+"Berry"
+],
+[
+"Q161584",
+"Lonicera periclymenum"
+],
+[
+"Q161702",
+"Amelanchier \u00d7 lamarckii"
+],
+[
+"Q162128",
+"Pyrus elaeagrifolia"
+],
+[
+"Q16251160",
+"Bailan melon"
+],
+[
+"Q162774",
+"Aronia melanocarpa"
+],
+[
+"Q162829",
+"Prunus virginiana"
+],
+[
+"Q162878",
+"Potentilla indica"
+],
+[
+"Q163039",
+"Prunus sargentii"
+],
+[
+"Q163056",
+"Rubus armeniacus"
+],
+[
+"Q163070",
+"Prunus \u00d7 subhirtella"
+],
+[
+"Q163078",
+"Prunus \u00d7 yedoensis"
+],
+[
+"Q163522",
+"Actinidia chinensis"
+],
+[
+"Q163825",
+"Amelanchier laevis"
+],
+[
+"Q164158",
+"Amelanchier alnifolia"
+],
+[
+"Q164174",
+"Prunus fruticosa"
+],
+[
+"Q164276",
+"Podocarpus totara"
+],
+[
+"Q164433",
+"Amelanchier asiatica"
+],
+[
+"Q164659",
+"Passiflora laurifolia"
+],
+[
+"Q164767",
+"Podocarpus latifolius"
+],
+[
+"Q164832",
+"Fuchsia boliviana"
+],
+[
+"Q164934",
+"Passiflora antioquiensis"
+],
+[
+"Q165063",
+"Podocarpus macrophyllus"
+],
+[
+"Q1650768",
+"Pouteria caimito"
+],
+[
+"Q165137",
+"Prunus avium"
+],
+[
+"Q165227",
+"Physalis peruviana"
+],
+[
+"Q165321",
+"Prunus serrulata"
+],
+[
+"Q165354",
+"Key lime"
+],
+[
+"Q165378",
+"Sea buckthorn"
+],
+[
+"Q16539427",
+"Butia catarinensis"
+],
+[
+"Q16539439",
+"Butia matogrossensis"
+],
+[
+"Q16539451",
+"Butia odorata"
+],
+[
+"Q16539455",
+"Butia pubispatha"
+],
+[
+"Q165403",
+"Elaeis guineensis"
+],
+[
+"Q165424",
+"Prunus padus"
+],
+[
+"Q1660647",
+"Stelechocarpus burahol"
+],
+[
+"Q166843",
+"Psidium guajava"
+],
+[
+"Q1679788",
+"Jaltomata cajacayensis"
+],
+[
+"Q1683370",
+"Malus floribunda"
+],
+[
+"Q16967862",
+"Prunus ursina"
+],
+[
+"Q16994455",
+"Rubus aboriginum"
+],
+[
+"Q170461",
+"Azadirachta indica"
+],
+[
+"Q170662",
+"Mangosteen"
+],
+[
+"Q1709343",
+"Soursop"
+],
+[
+"Q1712421",
+"Malus hupehensis"
+],
+[
+"Q17139594",
+"Uvaria leichhardtii"
+],
+[
+"Q1722255",
+"Juniperus californica"
+],
+[
+"Q17234416",
+"Prunus conadenia"
+],
+[
+"Q17234481",
+"Prunus cyclamina"
+],
+[
+"Q17234598",
+"Prunus alaica"
+],
+[
+"Q17234627",
+"Prunus cortapico"
+],
+[
+"Q17234910",
+"Prunus texana"
+],
+[
+"Q17235052",
+"Prunus incana"
+],
+[
+"Q17235123",
+"Prunus minutiflora"
+],
+[
+"Q17235187",
+"Prunus umbellata"
+],
+[
+"Q17238257",
+"Pyrus regelii"
+],
+[
+"Q17245295",
+"Malus spontanea"
+],
+[
+"Q17245524",
+"Macromeles tschonoskii"
+],
+[
+"Q17245911",
+"Rubus gratus"
+],
+[
+"Q17252394",
+"Prainea limpato"
+],
+[
+"Q17270054",
+"Amelanchier obovalis"
+],
+[
+"Q17270055",
+"Amelanchier pallida"
+],
+[
+"Q17270056",
+"Amelanchier intermedia"
+],
+[
+"Q17270057",
+"Amelanchier parviflora"
+],
+[
+"Q17431483",
+"Trichosanthes beccariana"
+],
+[
+"Q1743596",
+"Malus baccata"
+],
+[
+"Q17468623",
+"Xanthophyllum amoenum"
+],
+[
+"Q17492483",
+"Ananas macrodontes"
+],
+[
+"Q17507129",
+"Watermelon"
+],
+[
+"Q1757759",
+"Jamaican tangelo"
+],
+[
+"Q17583036",
+"Terminalia hadleyana"
+],
+[
+"Q1766333",
+"Passiflora foetida"
+],
+[
+"Q1768629",
+"Juniperus occidentalis"
+],
+[
+"Q1771825",
+"Prunus japonica"
+],
+[
+"Q17813563",
+"Psidium cattleyanum"
+],
+[
+"Q179729",
+"Taxus baccata"
+],
+[
+"Q18187249",
+"Garcinia gummi-gutta"
+],
+[
+"Q183497",
+"Juniperus phoenicea"
+],
+[
+"Q184300",
+"Juniperus oxycedrus"
+],
+[
+"Q1882542",
+"Acrocomia aculeata"
+],
+[
+"Q1888040",
+"Mammea americana"
+],
+[
+"Q1899488",
+"Juniperus coahuilensis"
+],
+[
+"Q1915137",
+"Oroblanco"
+],
+[
+"Q1915507",
+"Muntingia"
+],
+[
+"Q1915950",
+"Artocarpus odoratissimus"
+],
+[
+"Q1922056",
+"Buddha's hand"
+],
+[
+"Q193449",
+"Longan"
+],
+[
+"Q1935582",
+"Butia eriospatha"
+],
+[
+"Q1936759",
+"Malus coronaria"
+],
+[
+"Q1937366",
+"Malus kansuensis"
+],
+[
+"Q1949290",
+"Passiflora ampullacea"
+],
+[
+"Q1951316",
+"Garcinia madruno"
+],
+[
+"Q196332",
+"Lycium barbarum"
+],
+[
+"Q1973619",
+"Plinia cauliflora"
+],
+[
+"Q1975323",
+"Parkia biglobosa"
+],
+[
+"Q1981615",
+"Dacrycarpus dacrydioides"
+],
+[
+"Q1987504",
+"Kei apple"
+],
+[
+"Q1988885",
+"Malus niedzwetzkyana"
+],
+[
+"Q199132",
+"Tabernaemontana elegans"
+],
+[
+"Q1998501",
+"Grewia asiatica"
+],
+[
+"Q2004617",
+"Juniperus osteosperma"
+],
+[
+"Q202305",
+"Empetrum nigrum"
+],
+[
+"Q2024176",
+"Pourouma cecropiifolia"
+],
+[
+"Q2024713",
+"Syzygium oleosum"
+],
+[
+"Q2046782",
+"Byrsonima crassifolia"
+],
+[
+"Q2066393",
+"Juniperus deppeana"
+],
+[
+"Q20704151",
+"Micrantha (citrus)"
+],
+[
+"Q207081",
+"Ziziphus mucronata"
+],
+[
+"Q2072030",
+"Juniperus polycarpos"
+],
+[
+"Q20721311",
+"Citrus mangshanensis"
+],
+[
+"Q208032",
+"Arctostaphylos uva-ursi"
+],
+[
+"Q2081045",
+"Prunus maritima"
+],
+[
+"Q20817880",
+"Melogold"
+],
+[
+"Q2088434",
+"Mimusops elengi"
+],
+[
+"Q209089",
+"Guarana"
+],
+[
+"Q2095514",
+"Garcinia indica"
+],
+[
+"Q2097918",
+"Passiflora serratifolia"
+],
+[
+"Q210156",
+"Rubus strigosus"
+],
+[
+"Q2101601",
+"Annona purpurea"
+],
+[
+"Q210330",
+"Rubus arcticus"
+],
+[
+"Q2105272",
+"Cara Cara navel orange"
+],
+[
+"Q2114345",
+"Pyrus \u00d7 bretschneideri"
+],
+[
+"Q2114443",
+"Prunus ilicifolia"
+],
+[
+"Q21247918",
+"Shangjuan"
+],
+[
+"Q21283497",
+"Ziziphus budhensis"
+],
+[
+"Q21311676",
+"Pyrus glabra"
+],
+[
+"Q2139163",
+"Elaeagnus multiflora"
+],
+[
+"Q21446822",
+"Pseudocydonia"
+],
+[
+"Q214542",
+"Crescentia cujete"
+],
+[
+"Q2171691",
+"Rubus gunnianus"
+],
+[
+"Q21877280",
+"Sambucus canadensis"
+],
+[
+"Q2233999",
+"Citrus depressa"
+],
+[
+"Q2234016",
+"Hymenaea courbaril"
+],
+[
+"Q2249019",
+"Mangifera altissima"
+],
+[
+"Q2255075",
+"Nephelium hypoleucum"
+],
+[
+"Q22701",
+"Sambucus nigra"
+],
+[
+"Q227984",
+"Arenga pinnata"
+],
+[
+"Q2285767",
+"Phoenix sylvestris"
+],
+[
+"Q2294122",
+"Pyrus spinosa"
+],
+[
+"Q2312704",
+"White sapote"
+],
+[
+"Q2314832",
+"Passiflora picturata"
+],
+[
+"Q232571",
+"Syzygium cumini"
+],
+[
+"Q234126",
+"Aegle marmelos"
+],
+[
+"Q234238",
+"Morinda citrifolia"
+],
+[
+"Q2347464",
+"Eugenia stipitata"
+],
+[
+"Q2353550",
+"Annona glabra"
+],
+[
+"Q2365257",
+"Pulasan"
+],
+[
+"Q237465",
+"Averrhoa bilimbi"
+],
+[
+"Q2378268",
+"Cynometra cauliflora"
+],
+[
+"Q2401979",
+"Meyer lemon"
+],
+[
+"Q24025986",
+"Oriental melon"
+],
+[
+"Q2405517",
+"Citrus limetta"
+],
+[
+"Q244731",
+"Curry tree"
+],
+[
+"Q2464662",
+"Myrciaria floribunda"
+],
+[
+"Q2468560",
+"Syzygium australe"
+],
+[
+"Q2468799",
+"Acronychia acidula"
+],
+[
+"Q2475830",
+"Bunchosia argentea"
+],
+[
+"Q2477640",
+"Syzygium cordatum"
+],
+[
+"Q2504953",
+"Podocarpus elatus"
+],
+[
+"Q25115044",
+"Actinidia chinensis var. deliciosa"
+],
+[
+"Q251762",
+"Artocarpus camansi"
+],
+[
+"Q2528853",
+"Passiflora gibertii"
+],
+[
+"Q25292",
+"Date palm"
+],
+[
+"Q2537081",
+"Dovyalis hebecarpa"
+],
+[
+"Q254872",
+"Etrog"
+],
+[
+"Q2554347",
+"Passiflora rubra"
+],
+[
+"Q2561277",
+"Ficus aurea"
+],
+[
+"Q2564409",
+"Malus fusca"
+],
+[
+"Q2600407",
+"Talisia esculenta"
+],
+[
+"Q2603764",
+"Lardizabala"
+],
+[
+"Q2614003",
+"Rubus parviflorus"
+],
+[
+"Q26325",
+"Juniperus communis"
+],
+[
+"Q2654886",
+"Platonia"
+],
+[
+"Q2655434",
+"Heteromeles"
+],
+[
+"Q2658110",
+"Shepherdia argentea"
+],
+[
+"Q2669089",
+"Passiflora subpeltata"
+],
+[
+"Q2671165",
+"Ximenia americana"
+],
+[
+"Q2682807",
+"Passiflora loefgrenii"
+],
+[
+"Q2700694",
+"Prunus grayana"
+],
+[
+"Q2701573",
+"Vitis rotundifolia"
+],
+[
+"Q2702923",
+"Santalum acuminatum"
+],
+[
+"Q2704877",
+"Strychnos spinosa"
+],
+[
+"Q2705473",
+"Rubus rosifolius"
+],
+[
+"Q2705488",
+"Prunus speciosa"
+],
+[
+"Q2705848",
+"Butia capitata"
+],
+[
+"Q2707036",
+"Aristotelia chilensis"
+],
+[
+"Q2707920",
+"Prunus pensylvanica"
+],
+[
+"Q2710367",
+"Vangueria madagascariensis"
+],
+[
+"Q271179",
+"Terminalia catappa"
+],
+[
+"Q2715071",
+"Prunus pseudocerasus"
+],
+[
+"Q2715447",
+"Prunus cocomilia"
+],
+[
+"Q2716667",
+"Manilkara kauki"
+],
+[
+"Q2716675",
+"Ardisia elliptica"
+],
+[
+"Q2717605",
+"Garcinia dulcis"
+],
+[
+"Q2717660",
+"Rubus ellipticus"
+],
+[
+"Q2717784",
+"Choerospondias"
+],
+[
+"Q2717818",
+"Ficus virens"
+],
+[
+"Q2720933",
+"Podocarpus milanjianus"
+],
+[
+"Q2724424",
+"Cordia myxa"
+],
+[
+"Q2724971",
+"Prunus nigra"
+],
+[
+"Q2724976",
+"Myristica fragrans"
+],
+[
+"Q2725382",
+"Prunus subcordata"
+],
+[
+"Q2727171",
+"Prunus triloba"
+],
+[
+"Q275573",
+"Saguaro"
+],
+[
+"Q275620",
+"Annona squamosa"
+],
+[
+"Q276439",
+"Rubus allegheniensis"
+],
+[
+"Q279494",
+"Coccoloba uvifera"
+],
+[
+"Q279728",
+"Melicoccus bijugatus"
+],
+[
+"Q2813879",
+"Manilkara hexandra"
+],
+[
+"Q2841508",
+"Amomyrtus meli"
+],
+[
+"Q2842189",
+"Malus florentina"
+],
+[
+"Q2842647",
+"Amelanchier arborea"
+],
+[
+"Q2842651",
+"Amelanchier sanguinea"
+],
+[
+"Q284896",
+"Yucca baccata"
+],
+[
+"Q285324",
+"Pachycereus pringlei"
+],
+[
+"Q287064",
+"Myrtillocactus geometrizans"
+],
+[
+"Q28814042",
+"Syzygium thompsonii"
+],
+[
+"Q28819558",
+"Alibertia patinoi"
+],
+[
+"Q2892789",
+"Prunus alleghaniensis"
+],
+[
+"Q2906154",
+"Psidium friedrichsthalianum"
+],
+[
+"Q2914497",
+"Passiflora alata"
+],
+[
+"Q291763",
+"Coccoloba diversifolia"
+],
+[
+"Q292425",
+"Eriobotrya deflexa"
+],
+[
+"Q2938847",
+"Carissa spinarum"
+],
+[
+"Q2974484",
+"Ponderosa lemon"
+],
+[
+"Q2990943",
+"Ficus insipida"
+],
+[
+"Q2993711",
+"Baccaurea ramiflora"
+],
+[
+"Q2998776",
+"Cecropia peltata"
+],
+[
+"Q30046",
+"Vitis vinifera"
+],
+[
+"Q3005791",
+"Garcinia humilis"
+],
+[
+"Q3006736",
+"Cucumis prophetarum"
+],
+[
+"Q3007434",
+"Davidsonia pruriens"
+],
+[
+"Q3009137",
+"Prunus fasciculata"
+],
+[
+"Q3010229",
+"Prunus angustifolia"
+],
+[
+"Q3011509",
+"Prunus mexicana"
+],
+[
+"Q3011817",
+"Diploglottis campbellii"
+],
+[
+"Q3014223",
+"Prunus andersonii"
+],
+[
+"Q30160603",
+"Citron melon"
+],
+[
+"Q3017242",
+"Prunus simonii"
+],
+[
+"Q3017550",
+"Rubus hawaiensis"
+],
+[
+"Q3017634",
+"Rubus moluccanus"
+],
+[
+"Q3019406",
+"Baccaurea racemosa"
+],
+[
+"Q3024589",
+"Triphasia trifolia"
+],
+[
+"Q3027862",
+"Pleiogynium timoriense"
+],
+[
+"Q303669",
+"Blood orange"
+],
+[
+"Q3051888",
+"Tangor"
+],
+[
+"Q3061705",
+"Kunzea pomifera"
+],
+[
+"Q3062004",
+"Exocarpos cupressiformis"
+],
+[
+"Q306504",
+"Eugenia uniflora"
+],
+[
+"Q3067814",
+"Fe'i banana"
+],
+[
+"Q3079266",
+"Pyrus calleryana"
+],
+[
+"Q309873",
+"Saba senegalensis"
+],
+[
+"Q310050",
+"Phyllanthus emblica"
+],
+[
+"Q310234",
+"Passiflora morifolia"
+],
+[
+"Q310279",
+"Pandanus conoideus"
+],
+[
+"Q310674",
+"Rubus nivalis"
+],
+[
+"Q310689",
+"Eugenia reinwardtiana"
+],
+[
+"Q310887",
+"Cereus repandus"
+],
+[
+"Q311077",
+"Clausena lansium"
+],
+[
+"Q311079",
+"Gac"
+],
+[
+"Q311081",
+"Sicana odorifera"
+],
+[
+"Q311085",
+"Grumichama"
+],
+[
+"Q311094",
+"Pouteria campechiana"
+],
+[
+"Q311418",
+"Annona senegalensis"
+],
+[
+"Q311448",
+"Annona montana"
+],
+[
+"Q311473",
+"Canarium ovatum"
+],
+[
+"Q311477",
+"Antidesma bunius"
+],
+[
+"Q311617",
+"Myrica rubra"
+],
+[
+"Q311720",
+"Vitis labrusca"
+],
+[
+"Q312736",
+"Pandanus tectorius"
+],
+[
+"Q314303",
+"Dialium indum"
+],
+[
+"Q31904",
+"Syzygium aqueum"
+],
+[
+"Q31931",
+"Syzygium jambos"
+],
+[
+"Q31936",
+"Syzygium malaccense"
+],
+[
+"Q3206372",
+"Ziziphus rugosa"
+],
+[
+"Q3234251",
+"Sudachi"
+],
+[
+"Q3269605",
+"Prunus incisa"
+],
+[
+"Q3274110",
+"Nageia nagi"
+],
+[
+"Q327859",
+"Ziziphus mauritiana"
+],
+[
+"Q3281599",
+"Podocarpus lambertii"
+],
+[
+"Q3284486",
+"Manilkara elata"
+],
+[
+"Q329046",
+"Arbutus unedo"
+],
+[
+"Q3290464",
+"Eugenia luschnathiana"
+],
+[
+"Q3292023",
+"Annona cacans"
+],
+[
+"Q3299248",
+"Vaccinium parvifolium"
+],
+[
+"Q3321544",
+"Viburnum lentago"
+],
+[
+"Q3332919",
+"Malus ioensis"
+],
+[
+"Q3337308",
+"Rubus tricolor"
+],
+[
+"Q3342808",
+"Coconut"
+],
+[
+"Q3355098",
+"Citrus \u00d7 sinensis"
+],
+[
+"Q33943",
+"A\u00e7a\u00ed palm"
+],
+[
+"Q3396090",
+"Pompia"
+],
+[
+"Q34007",
+"Cashew"
+],
+[
+"Q3408630",
+"Prunus brigantina"
+],
+[
+"Q3408635",
+"Prunus buergeriana"
+],
+[
+"Q3408638",
+"Prunus davidiana"
+],
+[
+"Q3408640",
+"Prunus hortulana"
+],
+[
+"Q3408642",
+"Prunus kansuensis"
+],
+[
+"Q3408644",
+"Prunus mira"
+],
+[
+"Q3408646",
+"Prunus pedunculata"
+],
+[
+"Q3408654",
+"Prunus tangutica"
+],
+[
+"Q3408657",
+"Prunus ssiori"
+],
+[
+"Q3411901",
+"Caryocar brasiliense"
+],
+[
+"Q3437545",
+"Passiflora coccinea"
+],
+[
+"Q3441629",
+"Rubus pubescens"
+],
+[
+"Q3446528",
+"Rubus canadensis"
+],
+[
+"Q3446554",
+"Rubus xanthocarpus"
+],
+[
+"Q3448217",
+"Passiflora mixta"
+],
+[
+"Q3448227",
+"Passiflora nitida"
+],
+[
+"Q3448230",
+"Passiflora maliformis"
+],
+[
+"Q3470723",
+"Sambucus racemosa subsp. pubens"
+],
+[
+"Q3486643",
+"Maianthemum racemosum"
+],
+[
+"Q34887",
+"Papaya"
+],
+[
+"Q3489570",
+"Dialium guineense"
+],
+[
+"Q3545103",
+"Santa Claus melon"
+],
+[
+"Q3595140",
+"Artocarpus hirsutus"
+],
+[
+"Q3595461",
+"Diospyros malabarica"
+],
+[
+"Q3595464",
+"Ziziphus oenopolia"
+],
+[
+"Q36146",
+"Fig"
+],
+[
+"Q3620498",
+"Parajubaea torallyi"
+],
+[
+"Q3644219",
+"Hyphaene coriacea"
+],
+[
+"Q3644516",
+"Syzygium guineense"
+],
+[
+"Q367242",
+"Elaeagnus umbellata"
+],
+[
+"Q3678360",
+"Volkamer lemon"
+],
+[
+"Q37153",
+"Avocado"
+],
+[
+"Q3744533",
+"Ficus palmata"
+],
+[
+"Q37453",
+"Prunus armeniaca"
+],
+[
+"Q3753460",
+"Boquila"
+],
+[
+"Q3761174",
+"Artocarpus hypargyreus"
+],
+[
+"Q3769382",
+"Artocarpus elasticus"
+],
+[
+"Q3775270",
+"Rubus ursinus"
+],
+[
+"Q379747",
+"Tamarillo"
+],
+[
+"Q3811306",
+"Juniperus turbinata"
+],
+[
+"Q38224022",
+"Juniperus seravschanica"
+],
+[
+"Q382469",
+"Dacrydium cupressinum"
+],
+[
+"Q38557744",
+"Dacryodes edulis"
+],
+[
+"Q3867465",
+"Musa velutina"
+],
+[
+"Q386770",
+"Gaultheria procumbens"
+],
+[
+"Q3897284",
+"Passiflora tripartita"
+],
+[
+"Q3908544",
+"Kinnow"
+],
+[
+"Q3919027",
+"Mangifera indica"
+],
+[
+"Q392023",
+"Rubus cockburnianus"
+],
+[
+"Q3926733",
+"Annona crassiflora"
+],
+[
+"Q3927411",
+"Sorbus scopulina"
+],
+[
+"Q3927433",
+"Annona salzmannii"
+],
+[
+"Q3927438",
+"Annona scleroderma"
+],
+[
+"Q3927623",
+"Annona coriacea"
+],
+[
+"Q39822881",
+"Nauclea latifolia"
+],
+[
+"Q405596",
+"Ziziphus lotus"
+],
+[
+"Q4056140",
+"Austromyrtus dulcis"
+],
+[
+"Q4064203",
+"Elaeis oleifera"
+],
+[
+"Q41068995",
+"Aria edulis"
+],
+[
+"Q4121305",
+"King coconut"
+],
+[
+"Q41318",
+"Cucumis metuliferus"
+],
+[
+"Q4133987",
+"Garcinia prainiana"
+],
+[
+"Q41350",
+"Grapefruit"
+],
+[
+"Q41503",
+"Ribes uva-crispa"
+],
+[
+"Q41505",
+"Loquat"
+],
+[
+"Q417145",
+"Ackee"
+],
+[
+"Q420981",
+"Baccaurea motleyana"
+],
+[
+"Q42385",
+"Theobroma cacao"
+],
+[
+"Q426965",
+"Berberis darwinii"
+],
+[
+"Q42710117",
+"Planchonella maclayana"
+],
+[
+"Q4302294",
+"Rubus glaucus"
+],
+[
+"Q43284",
+"Ginkgo biloba"
+],
+[
+"Q43300",
+"Quince"
+],
+[
+"Q4356004",
+"Rubus laciniatus"
+],
+[
+"Q44120",
+"Prunus domestica"
+],
+[
+"Q44778579",
+"Shipova"
+],
+[
+"Q449401",
+"Tayberry"
+],
+[
+"Q4499976",
+"Mangifera caesia"
+],
+[
+"Q453563",
+"Amanatsu"
+],
+[
+"Q4535957",
+"Malus mandshurica"
+],
+[
+"Q4535958",
+"Malus angustifolia"
+],
+[
+"Q45757",
+"Jackfruit"
+],
+[
+"Q45824",
+"Pineberry"
+],
+[
+"Q459986",
+"Prumnopitys andina"
+],
+[
+"Q460517",
+"Clementine"
+],
+[
+"Q465934",
+"Kaffir lime"
+],
+[
+"Q46740",
+"Rose hip"
+],
+[
+"Q4676368",
+"Acronychia oblongifolia"
+],
+[
+"Q4676569",
+"Acrotriche depressa"
+],
+[
+"Q468695",
+"Vaccinium corymbosum"
+],
+[
+"Q4692841",
+"Aglaia teysmanniana"
+],
+[
+"Q469524",
+"Prunus americana"
+],
+[
+"Q470006",
+"Celtis occidentalis"
+],
+[
+"Q47161",
+"Malus sylvestris"
+],
+[
+"Q472653",
+"Annona reticulata"
+],
+[
+"Q4742173",
+"Amelanchier humilis"
+],
+[
+"Q4742175",
+"Amelanchier interior"
+],
+[
+"Q4742177",
+"Amelanchier nantucketensis"
+],
+[
+"Q4742179",
+"Amelanchier sinica"
+],
+[
+"Q4742185",
+"Amelanchier utahensis"
+],
+[
+"Q47685",
+"Coffea arabica"
+],
+[
+"Q476864",
+"Rambutan"
+],
+[
+"Q4769591",
+"Annona cornifolia"
+],
+[
+"Q477179",
+"Cantaloupe"
+],
+[
+"Q47801",
+"Honeydew (melon)"
+],
+[
+"Q4786965",
+"Archirhodomyrtus beckleri"
+],
+[
+"Q4801374",
+"Artocarpus anisophyllus"
+],
+[
+"Q4801375",
+"Artocarpus blancoi"
+],
+[
+"Q4801378",
+"Artocarpus scortechinii"
+],
+[
+"Q4801380",
+"Artocarpus nobilis"
+],
+[
+"Q4817483",
+"Atractocarpus fitzalanii"
+],
+[
+"Q48334",
+"Dillenia indica"
+],
+[
+"Q4838623",
+"Baccaurea polyneura"
+],
+[
+"Q4838624",
+"Baccaurea macrocarpa"
+],
+[
+"Q4911545",
+"Billardiera cymosa"
+],
+[
+"Q4911546",
+"Billardiera longiflora"
+],
+[
+"Q4911547",
+"Billardiera scandens"
+],
+[
+"Q4920519",
+"Garcinia atroviridis"
+],
+[
+"Q4927817",
+"Blood lime"
+],
+[
+"Q4929278",
+"Blue Java banana"
+],
+[
+"Q4982610",
+"Buchanania arborescens"
+],
+[
+"Q4982613",
+"Buchanania obovata"
+],
+[
+"Q4992558",
+"Malus sargentii"
+],
+[
+"Q4993133",
+"Prunus nipponica"
+],
+[
+"Q500",
+"Lemon"
+],
+[
+"Q5002522",
+"Butia paraguayensis"
+],
+[
+"Q5002525",
+"Butia purpurascens"
+],
+[
+"Q500383",
+"Spondias dulcis"
+],
+[
+"Q500857",
+"Borassus flabellifer"
+],
+[
+"Q5024890",
+"Cam s\u00e0nh"
+],
+[
+"Q5028502",
+"Campomanesia phaea"
+],
+[
+"Q5031209",
+"Canary melon"
+],
+[
+"Q5036129",
+"Capparis mitchellii"
+],
+[
+"Q5045838",
+"Carpobrotus glaucescens"
+],
+[
+"Q5049526",
+"Cassytha melantha"
+],
+[
+"Q50837145",
+"Citrus australasica"
+],
+[
+"Q50837160",
+"Citrus australis"
+],
+[
+"Q50839729",
+"Citrus glauca"
+],
+[
+"Q50844840",
+"Malus \u00d7 kaido"
+],
+[
+"Q5122903",
+"Kumquat"
+],
+[
+"Q5157337",
+"Canarium album"
+],
+[
+"Q516494",
+"Tangerine"
+],
+[
+"Q5171928",
+"Cornus \u00d7 unalaschkensis"
+],
+[
+"Q517283",
+"Pachyrhizus erosus"
+],
+[
+"Q5182034",
+"Crane Melon"
+],
+[
+"Q5219083",
+"Rubus deliciosus"
+],
+[
+"Q5236643",
+"Ziziphus nummularia"
+],
+[
+"Q5241680",
+"Davidsonia jerseyana"
+],
+[
+"Q5241682",
+"Davidsonia johnsonii"
+],
+[
+"Q5242762",
+"Syzygium maire"
+],
+[
+"Q5245913",
+"Pyrus pashia"
+],
+[
+"Q5279625",
+"Diospyros texana"
+],
+[
+"Q5279627",
+"Diospyros whyteana"
+],
+[
+"Q533674",
+"Juniperus scopulorum"
+],
+[
+"Q5410630",
+"Podocarpus drouynianus"
+],
+[
+"Q5410640",
+"Podocarpus elongatus"
+],
+[
+"Q5410766",
+"Podocarpus spinulosus"
+],
+[
+"Q5410884",
+"Eupomatia laurina"
+],
+[
+"Q5411368",
+"Prunus rivularis"
+],
+[
+"Q5413585",
+"Vaccinium myrtillus"
+],
+[
+"Q5419873",
+"Uvaria rufa"
+],
+[
+"Q5435813",
+"Podocarpus dispermus"
+],
+[
+"Q5438199",
+"Manilkara subsericea"
+],
+[
+"Q5446599",
+"Ficus capreifolia"
+],
+[
+"Q5446604",
+"Ficus coronata"
+],
+[
+"Q5446611",
+"Ficus fraseri"
+],
+[
+"Q5446619",
+"Ficus montana"
+],
+[
+"Q5446623",
+"Ficus opposita"
+],
+[
+"Q5446629",
+"Ficus platypoda"
+],
+[
+"Q5446651",
+"Ficus ulmifolia"
+],
+[
+"Q5454614",
+"Garcinia afzelii"
+],
+[
+"Q5454622",
+"Garcinia costata"
+],
+[
+"Q5458544",
+"Mangifera pajang"
+],
+[
+"Q5460906",
+"Florentine citron"
+],
+[
+"Q5465699",
+"Syzygium densiflorum"
+],
+[
+"Q5476242",
+"Podocarpus costalis"
+],
+[
+"Q5527671",
+"Gaultheria depressa"
+],
+[
+"Q5527674",
+"Gaultheria hispida"
+],
+[
+"Q55861828",
+"Prunus tianshanica"
+],
+[
+"Q56063891",
+"Prunus darvasica"
+],
+[
+"Q5608050",
+"Grewia retusifolia"
+],
+[
+"Q5692006",
+"Bactris guineensis"
+],
+[
+"Q571266",
+"Diospyros blancoi"
+],
+[
+"Q577669",
+"Chrysobalanus icaco"
+],
+[
+"Q577883",
+"Prunus gracilis"
+],
+[
+"Q584776",
+"Terminalia ferdinandiana"
+],
+[
+"Q5954107",
+"Hydnora africana"
+],
+[
+"Q59843",
+"Rubus ulmifolius"
+],
+[
+"Q5990804",
+"Malus \u00d7 zumi"
+],
+[
+"Q602322",
+"Maclura tricuspidata"
+],
+[
+"Q604769",
+"Syagrus romanzoffiana"
+],
+[
+"Q6048082",
+"Passiflora cincinnata"
+],
+[
+"Q6082867",
+"Poraqueiba sericea"
+],
+[
+"Q6090472",
+"Psidium guineense"
+],
+[
+"Q621082",
+"Flacourtia indica"
+],
+[
+"Q627393",
+"Prunus tomentosa"
+],
+[
+"Q631650",
+"Crataegus aestivalis"
+],
+[
+"Q63991537",
+"Syzygium smithii"
+],
+[
+"Q6419032",
+"Kiyomi"
+],
+[
+"Q6682973",
+"Artocarpus chama"
+],
+[
+"Q6712609",
+"Pyrus syriaca"
+],
+[
+"Q6744981",
+"Malus brevipes"
+],
+[
+"Q6744990",
+"Malus sikkimensis"
+],
+[
+"Q6745003",
+"Malus yunnanensis"
+],
+[
+"Q675778",
+"Sclerocarya birrea"
+],
+[
+"Q68763",
+"Carob"
+],
+[
+"Q693732",
+"Amelanchier bartramiana"
+],
+[
+"Q6994969",
+"Nephelium xerospermoides"
+],
+[
+"Q7114726",
+"Owenia acidula"
+],
+[
+"Q713794",
+"Ficus racemosa"
+],
+[
+"Q7142635",
+"Passiflora pinnatistipula"
+],
+[
+"Q7142637",
+"Passiflora tetrandra"
+],
+[
+"Q716461",
+"Sorbus randaiensis"
+],
+[
+"Q7200983",
+"Planchonia careya"
+],
+[
+"Q7224923",
+"Vanilla planifolia"
+],
+[
+"Q7253103",
+"Prunus bifrons"
+],
+[
+"Q7255785",
+"Psidium rufum"
+],
+[
+"Q7263791",
+"Pyrus cordata"
+],
+[
+"Q7263800",
+"Pyrus nivalis"
+],
+[
+"Q728441",
+"Cornus kousa"
+],
+[
+"Q728769",
+"Malus sieversii"
+],
+[
+"Q7321565",
+"Rhus integrifolia"
+],
+[
+"Q7376201",
+"Rubus argutus"
+],
+[
+"Q7376204",
+"Rubus biflorus"
+],
+[
+"Q7376205",
+"Rubus cissoides"
+],
+[
+"Q7376207",
+"Rubus flagellaris"
+],
+[
+"Q7376216",
+"Rubus pedatus"
+],
+[
+"Q7376217",
+"Rubus occidentalis"
+],
+[
+"Q7376218",
+"Rubus nepalensis"
+],
+[
+"Q7376221",
+"Rubus probus"
+],
+[
+"Q7376223",
+"Rubus sieboldii"
+],
+[
+"Q738571",
+"Malus prunifolia"
+],
+[
+"Q7409935",
+"Baccaurea angulata"
+],
+[
+"Q750217",
+"Ficus sycomorus"
+],
+[
+"Q7535",
+"Rhubarb"
+],
+[
+"Q754353",
+"Atemoya"
+],
+[
+"Q7581327",
+"Sprite melon"
+],
+[
+"Q759430",
+"Artocarpus lacucha"
+],
+[
+"Q7663973",
+"Syzygium corynanthum"
+],
+[
+"Q7663975",
+"Syzygium erythrocalyx"
+],
+[
+"Q7663980",
+"Syzygium fibrosum"
+],
+[
+"Q7663992",
+"Syzygium nervosum"
+],
+[
+"Q7663996",
+"Syzygium moorei"
+],
+[
+"Q7664000",
+"Syzygium papyraceum"
+],
+[
+"Q7664004",
+"Syzygium suborbiculare"
+],
+[
+"Q771101",
+"Date-plum"
+],
+[
+"Q773892",
+"Juniperus excelsa"
+],
+[
+"Q782859",
+"Dendrocnide moroides"
+],
+[
+"Q7876349",
+"Uapaca kirkiana"
+],
+[
+"Q790172",
+"Bactris gasipaes"
+],
+[
+"Q7907965",
+"Vaccinium floribundum"
+],
+[
+"Q7907967",
+"Vaccinium ovatum"
+],
+[
+"Q794969",
+"Spondias mombin"
+],
+[
+"Q795069",
+"Solanum quitoense"
+],
+[
+"Q797560",
+"Babaco"
+],
+[
+"Q800036",
+"Shonan Gold"
+],
+[
+"Q80024",
+"Pomelo"
+],
+[
+"Q80235",
+"Tamarind"
+],
+[
+"Q804658",
+"Manilkara bidentata"
+],
+[
+"Q8072937",
+"Ziziphus incurva"
+],
+[
+"Q8072940",
+"Ziziphus quadrilocularis"
+],
+[
+"Q8081478",
+"\u014cgonkan"
+],
+[
+"Q81602",
+"Cucumis melo"
+],
+[
+"Q81735608",
+"Moquilea platypus"
+],
+[
+"Q819226",
+"Juniperus monticola"
+],
+[
+"Q83638494",
+"Feijoa"
+],
+[
+"Q838963",
+"Pyrus pyrifolia"
+],
+[
+"Q840615",
+"Salak"
+],
+[
+"Q841330",
+"Rubus coreanus"
+],
+[
+"Q843726",
+"Nypa fruticans"
+],
+[
+"Q848074",
+"Actinidia arguta"
+],
+[
+"Q849387",
+"Calamansi"
+],
+[
+"Q854093",
+"Prunus mandshurica"
+],
+[
+"Q8563540",
+"Flacourtia inermis"
+],
+[
+"Q860731",
+"Lansium domesticum"
+],
+[
+"Q867776",
+"Yuzu"
+],
+[
+"Q868844",
+"Irvingia gabonensis"
+],
+[
+"Q875262",
+"Citrus unshiu"
+],
+[
+"Q876511",
+"Juniperus recurva"
+],
+[
+"Q882894",
+"Decaisnea fargesii"
+],
+[
+"Q8846096",
+"Eugenia involucrata"
+],
+[
+"Q89",
+"Apple"
+],
+[
+"Q89179328",
+"Morisonia speciosa"
+],
+[
+"Q89187073",
+"Passiflora pentaschista"
+],
+[
+"Q896083",
+"Boysenberry"
+],
+[
+"Q90600324",
+"Selenicereus ocamponis"
+],
+[
+"Q90600463",
+"Selenicereus undatus"
+],
+[
+"Q907007",
+"Rubus crataegifolius"
+],
+[
+"Q911501",
+"Rubus parvifolius"
+],
+[
+"Q913452",
+"Sandoricum koetjape"
+],
+[
+"Q917921",
+"Passiflora ligularis"
+],
+[
+"Q918795",
+"Synsepalum dulcificum"
+],
+[
+"Q92150581",
+"Sarcomphalus mistol"
+],
+[
+"Q927607",
+"Serenoa"
+],
+[
+"Q9281564",
+"Pyrus betulifolia"
+],
+[
+"Q93235",
+"Vaccinium vitis-idaea"
+],
+[
+"Q935616",
+"Limonia acidissima"
+],
+[
+"Q941464",
+"Phyllanthus acidus"
+],
+[
+"Q941600",
+"Gaultheria shallon"
+],
+[
+"Q94643",
+"Musa balbisiana"
+],
+[
+"Q948827",
+"Asimina triloba"
+],
+[
+"Q963202",
+"Malus prattii"
+],
+[
+"Q964938",
+"Prunus sibirica"
+],
+[
+"Q974608",
+"Pangium"
+],
+[
+"Q999157",
+"Citropsis articulata"
+]
+],
+"revid": 1388453528,
+"retrieved": "2026-11-30",
+"url": "https://en.wikipedia.org/w/index.php?title=List+of+culinary+fruits&oldid=1388453528"
+},
+"List of vegetable oils": {
+"tag": "use/food/oil-fat",
+"genus": false,
+"method": "list-items",
+"items": [
+[
+"Q1002550",
+"Calodendrum capense"
+],
+[
+"Q1016320",
+"Mauritia flexuosa"
+],
+[
+"Q10441388",
+"Canarium strictum"
+],
+[
+"Q11006",
+"Soybean"
+],
+[
+"Q1137540",
+"Kenaf"
+],
+[
+"Q1144414",
+"Theobroma grandiflorum"
+],
+[
+"Q1165724",
+"Cyperus esculentus"
+],
+[
+"Q124969",
+"Corylus avellana"
+],
+[
+"Q1277255",
+"Calabash"
+],
+[
+"Q13188",
+"Pomegranate"
+],
+[
+"Q13189",
+"Peach"
+],
+[
+"Q13382041",
+"Rubber seed oil"
+],
+[
+"Q13401598",
+"Pongamia oil"
+],
+[
+"Q137251",
+"A\u00e7a\u00ed oil"
+],
+[
+"Q138617",
+"Ceiba pentandra"
+],
+[
+"Q1434098",
+"Walnut oil"
+],
+[
+"Q1482449",
+"Candlenut oil"
+],
+[
+"Q15367908",
+"Omphalea triandra"
+],
+[
+"Q15391741",
+"Hydnocarpus pentandrus"
+],
+[
+"Q15545507",
+"Almond"
+],
+[
+"Q156625",
+"Safflower"
+],
+[
+"Q156790",
+"Passiflora edulis"
+],
+[
+"Q1568287",
+"Rose seed oil"
+],
+[
+"Q1575477",
+"Hemp oil"
+],
+[
+"Q157658",
+"Oenothera"
+],
+[
+"Q158356",
+"Diospyros virginiana"
+],
+[
+"Q160571",
+"Cucurbita moschata"
+],
+[
+"Q160575",
+"Nigella sativa"
+],
+[
+"Q16984567",
+"Limnanthes alba"
+],
+[
+"Q1722927",
+"Tea seed oil"
+],
+[
+"Q1734304",
+"Carrot seed oil"
+],
+[
+"Q17466932",
+"Pentaclethra macroloba"
+],
+[
+"Q17507129",
+"Watermelon"
+],
+[
+"Q1756748",
+"Prinsepia utilis"
+],
+[
+"Q1757003",
+"Poppy seed oil"
+],
+[
+"Q175933",
+"Rice bran oil"
+],
+[
+"Q177932",
+"Rapeseed"
+],
+[
+"Q1788652",
+"Pittosporum resiniferum"
+],
+[
+"Q181095",
+"Nicotiana tabacum"
+],
+[
+"Q184315",
+"Pine nut oil"
+],
+[
+"Q1890232",
+"Mango oil"
+],
+[
+"Q193798",
+"Silybum marianum"
+],
+[
+"Q194376",
+"Flash point"
+],
+[
+"Q19690498",
+"Simarouba glauca"
+],
+[
+"Q2001737",
+"Mesua ferrea"
+],
+[
+"Q2094522",
+"Tung oil"
+],
+[
+"Q212317",
+"Sesame oil"
+],
+[
+"Q216235",
+"Coconut oil"
+],
+[
+"Q2264972",
+"Macadamia oil"
+],
+[
+"Q231458",
+"Palm oil"
+],
+[
+"Q240620",
+"Lunaria annua"
+],
+[
+"Q2429338",
+"Mongongo"
+],
+[
+"Q2481036",
+"Copaiba"
+],
+[
+"Q251106",
+"Cocoa butter"
+],
+[
+"Q25292",
+"Date palm"
+],
+[
+"Q25403",
+"Beech"
+],
+[
+"Q265878",
+"Peanut oil"
+],
+[
+"Q2709536",
+"Oenocarpus bataua"
+],
+[
+"Q2720146",
+"Madhuca longifolia"
+],
+[
+"Q27257",
+"Arctium"
+],
+[
+"Q280159",
+"Tall oil"
+],
+[
+"Q28530676",
+"Vernolic acid"
+],
+[
+"Q2918735",
+"Avocado oil"
+],
+[
+"Q3062607",
+"Grapefruit seed extract"
+],
+[
+"Q311473",
+"Canarium ovatum"
+],
+[
+"Q3142827",
+"Stillingia oil"
+],
+[
+"Q332788",
+"Halophyte"
+],
+[
+"Q337492",
+"Castor oil"
+],
+[
+"Q34007",
+"Cashew"
+],
+[
+"Q34887",
+"Papaya"
+],
+[
+"Q3819066",
+"Watermelon seed oil"
+],
+[
+"Q3820506",
+"Pistachio oil"
+],
+[
+"Q4064203",
+"Elaeis oleifera"
+],
+[
+"Q41611",
+"Coriander"
+],
+[
+"Q41804844",
+"Cherry pit oil"
+],
+[
+"Q428750",
+"Momordica charantia"
+],
+[
+"Q4329319",
+"Sea buckthorn oil"
+],
+[
+"Q45418",
+"Argan oil"
+],
+[
+"Q456053",
+"Croton oil"
+],
+[
+"Q4740149",
+"Amaranth oil"
+],
+[
+"Q4748142",
+"Virola surinamensis"
+],
+[
+"Q4781286",
+"Apple seed oil"
+],
+[
+"Q4800855",
+"Artichoke oil"
+],
+[
+"Q4811547",
+"Astrocaryum murumuru"
+],
+[
+"Q481711",
+"Phellodendron amurense"
+],
+[
+"Q4850050",
+"Balanos oil"
+],
+[
+"Q4922769",
+"Blackcurrant seed oil"
+],
+[
+"Q4923671",
+"Bladderpod oil"
+],
+[
+"Q4944279",
+"Borage seed oil"
+],
+[
+"Q4946092",
+"Borneo tallow nut oil"
+],
+[
+"Q495857",
+"Shea butter"
+],
+[
+"Q496049",
+"Camelina oil"
+],
+[
+"Q4985918",
+"Buffalo gourd oil"
+],
+[
+"Q500",
+"Lemon"
+],
+[
+"Q5044193",
+"Carob pod oil"
+],
+[
+"Q5139635",
+"Cocklebur oil"
+],
+[
+"Q5141441",
+"Cohune oil"
+],
+[
+"Q516584",
+"Orange oil"
+],
+[
+"Q5181811",
+"Crambe oil"
+],
+[
+"Q5194463",
+"Cuphea oil"
+],
+[
+"Q5243595",
+"Trichilia emetica"
+],
+[
+"Q5479065",
+"Rubroshorea stenoptera"
+],
+[
+"Q5522366",
+"Garden cress oil"
+],
+[
+"Q621880",
+"Apricot oil"
+],
+[
+"Q6480480",
+"Lallemantia oil"
+],
+[
+"Q6777931",
+"Marula oil"
+],
+[
+"Q684877",
+"Astrocaryum vulgare"
+],
+[
+"Q697248",
+"Rapeseed oil"
+],
+[
+"Q7158627",
+"Pecan oil"
+],
+[
+"Q7166593",
+"Pequi oil"
+],
+[
+"Q720761",
+"Wheat germ oil"
+],
+[
+"Q7224565",
+"Radish"
+],
+[
+"Q7253037",
+"Prune kernel oil"
+],
+[
+"Q7272327",
+"Quinoa oil"
+],
+[
+"Q7290330",
+"Ramtil oil"
+],
+[
+"Q7396668",
+"Sacha inchi oil"
+],
+[
+"Q7404454",
+"Salicornia oil"
+],
+[
+"Q7421017",
+"Sapote oil"
+],
+[
+"Q74644",
+"Jatropha curcas"
+],
+[
+"Q7548461",
+"Snowball seed oil"
+],
+[
+"Q7680708",
+"Tamanu oil"
+],
+[
+"Q7685367",
+"Taramira oil"
+],
+[
+"Q7691623",
+"Brucea javanica"
+],
+[
+"Q770335",
+"Pumpkin seed oil"
+],
+[
+"Q7818568",
+"Tomato seed oil"
+],
+[
+"Q7821525",
+"Tonka bean oil"
+],
+[
+"Q797592",
+"Babassu oil"
+],
+[
+"Q80531",
+"Okra"
+],
+[
+"Q811663",
+"Cottonseed oil"
+],
+[
+"Q814471",
+"Ben oil"
+],
+[
+"Q81671",
+"Brazil nut"
+],
+[
+"Q818405",
+"Linseed oil"
+],
+[
+"Q83165",
+"Nutmeg"
+],
+[
+"Q856775",
+"Corn oil"
+],
+[
+"Q868844",
+"Irvingia gabonensis"
+],
+[
+"Q883685",
+"Euphorbia tirucalli"
+],
+[
+"Q889514",
+"Crop yield"
+],
+[
+"Q897783",
+"Jojoba oil"
+],
+[
+"Q898982",
+"Grape seed oil"
+],
+[
+"Q910656",
+"Neem oil"
+],
+[
+"Q910958",
+"Mustard oil"
+],
+[
+"Q921630",
+"Perilla oil"
+],
+[
+"Q926892",
+"Soybean oil"
+],
+[
+"Q93165",
+"Olive oil"
+],
+[
+"Q94787",
+"Sunflower oil"
+]
+],
+"revid": 1380693636,
+"retrieved": "2026-11-30",
+"url": "https://en.wikipedia.org/w/index.php?title=List+of+vegetable+oils&oldid=1380693636"
+},
+"List of edible cacti": {
+"tag": "use/food",
+"genus": false,
+"method": "list-items",
+"items": [
+[
+"Q109451192",
+"Cochemiea thornberi"
+],
+[
+"Q109581259",
+"Selenicereus costaricensis"
+],
+[
+"Q109768019",
+"Cochemiea mainiae"
+],
+[
+"Q1135406",
+"Corryocactus erectus"
+],
+[
+"Q1232763",
+"Echinocereus ledingii"
+],
+[
+"Q1280366",
+"Echinocereus brandegeei"
+],
+[
+"Q1280368",
+"Echinocereus cinerascens"
+],
+[
+"Q1280374",
+"Echinocereus fasciculatus"
+],
+[
+"Q1280395",
+"Echinocereus nicholii"
+],
+[
+"Q1280444",
+"Echinocereus stramineus"
+],
+[
+"Q131724",
+"Pereskia"
+],
+[
+"Q131726",
+"Echinopsis"
+],
+[
+"Q131727",
+"Ferocactus"
+],
+[
+"Q132870",
+"Selenicereus"
+],
+[
+"Q133435",
+"Stenocereus"
+],
+[
+"Q133876",
+"Coryphantha"
+],
+[
+"Q133985",
+"Harrisia (plant)"
+],
+[
+"Q134422",
+"Pereskia aculeata"
+],
+[
+"Q134510",
+"Peniocereus"
+],
+[
+"Q134515",
+"Maihuenia"
+],
+[
+"Q136230",
+"Corryocactus"
+],
+[
+"Q136590",
+"Pachycereus"
+],
+[
+"Q136763",
+"Opuntia basilaris"
+],
+[
+"Q136901",
+"Epithelantha"
+],
+[
+"Q136963",
+"Eulychnia"
+],
+[
+"Q137197",
+"Cylindropuntia"
+],
+[
+"Q1373906",
+"Eulychnia acida"
+],
+[
+"Q138387",
+"Opuntia fragilis"
+],
+[
+"Q139902",
+"Selenicereus megalanthus"
+],
+[
+"Q140336",
+"Peniocereus greggii"
+],
+[
+"Q142016",
+"Opuntia engelmannii"
+],
+[
+"Q142731",
+"Echinocereus engelmannii"
+],
+[
+"Q143948",
+"Cylindropuntia leptocaulis"
+],
+[
+"Q144412",
+"Opuntia ficus-indica"
+],
+[
+"Q144556",
+"Harrisia fragrans"
+],
+[
+"Q145195",
+"Ferocactus histrix"
+],
+[
+"Q145659",
+"Ferocactus hamatacanthus"
+],
+[
+"Q147501",
+"Ferocactus latispinus"
+],
+[
+"Q1476283",
+"Stenocereus fricii"
+],
+[
+"Q148181",
+"Echinocereus fendleri"
+],
+[
+"Q149401",
+"Acanthocereus tetragonus"
+],
+[
+"Q149889",
+"Browningia candelaris"
+],
+[
+"Q151215",
+"Echinocereus dasyacanthus"
+],
+[
+"Q15320987",
+"Lophocereus schottii"
+],
+[
+"Q1586216",
+"Harrisia adscendens"
+],
+[
+"Q1586217",
+"Harrisia aboriginum"
+],
+[
+"Q158991",
+"Opuntia"
+],
+[
+"Q1717189",
+"Stenocereus montanus"
+],
+[
+"Q1719515",
+"Stenocereus standleyi"
+],
+[
+"Q1761657",
+"Pachycereus weberi"
+],
+[
+"Q1888299",
+"Mammillaria lasiacantha"
+],
+[
+"Q1975128",
+"Stenocereus thurberi"
+],
+[
+"Q1977659",
+"Neowerdermannia vorwerkii"
+],
+[
+"Q21221524",
+"Leucostele"
+],
+[
+"Q2342864",
+"Stenocereus pruinosus"
+],
+[
+"Q2342873",
+"Stenocereus treleasei"
+],
+[
+"Q256134",
+"Stenocereus gummosus"
+],
+[
+"Q260153",
+"Harrisia simpsonii"
+],
+[
+"Q275573",
+"Saguaro"
+],
+[
+"Q285324",
+"Pachycereus pringlei"
+],
+[
+"Q287064",
+"Myrtillocactus geometrizans"
+],
+[
+"Q288535",
+"Stenocereus griseus"
+],
+[
+"Q290784",
+"Echinopsis schickendantzii"
+],
+[
+"Q291585",
+"Harrisia martinii"
+],
+[
+"Q291700",
+"Echinocereus enneacanthus"
+],
+[
+"Q291746",
+"Harrisia pomanensis"
+],
+[
+"Q309958",
+"Cylindropuntia acanthocarpa"
+],
+[
+"Q310887",
+"Cereus repandus"
+],
+[
+"Q310964",
+"Epiphyllum"
+],
+[
+"Q311120",
+"Mammillaria"
+],
+[
+"Q311156",
+"Echinocereus"
+],
+[
+"Q312263",
+"Stenocereus queretaroensis"
+],
+[
+"Q3681944",
+"Cochemiea"
+],
+[
+"Q387602",
+"Stenocereus stellatus"
+],
+[
+"Q599496",
+"Echinocereus bonkerae"
+],
+[
+"Q628938",
+"Corryocactus brevistylus"
+],
+[
+"Q7099084",
+"Opuntia matudae"
+],
+[
+"Q8181998",
+"Ortegocactus"
+],
+[
+"Q89024780",
+"Leucostele nigripilis"
+],
+[
+"Q90600463",
+"Selenicereus undatus"
+],
+[
+"Q91265856",
+"Disocactus anguliger"
+],
+[
+"Q92389852",
+"Leucostele atacamensis"
+],
+[
+"Q93343678",
+"Cochemiea grahamii"
+],
+[
+"Q951936",
+"Harrisia eriophora"
+]
+],
+"revid": 1388322495,
+"retrieved": "2026-11-30",
+"url": "https://en.wikipedia.org/w/index.php?title=List+of+edible+cacti&oldid=1388322495"
+},
+"Herbal tea": {
+"tag": "use/food/beverage-tea",
+"genus": false,
+"method": "list-items",
+"items": [
+[
+"Q101538",
+"Clover"
+],
+[
+"Q102240169",
+"Rosemary"
+],
+[
+"Q1061187",
+"Ginger tea"
+],
+[
+"Q1071940",
+"Mint tea (herbal tea)"
+],
+[
+"Q1111359",
+"Salvia officinalis"
+],
+[
+"Q1123391",
+"Uncaria tomentosa"
+],
+[
+"Q11511886",
+"Kelp tea"
+],
+[
+"Q1195324",
+"Corn tea"
+],
+[
+"Q1209922",
+"Osmanthus fragrans"
+],
+[
+"Q121671",
+"Urtica"
+],
+[
+"Q127849",
+"Tilia"
+],
+[
+"Q131448",
+"Sambucus"
+],
+[
+"Q131532",
+"Sassafras"
+],
+[
+"Q13179",
+"Raspberry"
+],
+[
+"Q132557",
+"Crataegus"
+],
+[
+"Q132677",
+"Tabernanthe iboga"
+],
+[
+"Q134253",
+"Gynostemma pentaphyllum"
+],
+[
+"Q134283",
+"Oregano"
+],
+[
+"Q139698",
+"Mitragyna speciosa"
+],
+[
+"Q14169150",
+"Chamomile"
+],
+[
+"Q144682",
+"Gentiana"
+],
+[
+"Q144940",
+"Viscum album"
+],
+[
+"Q147176",
+"Filipendula ulmaria"
+],
+[
+"Q148396",
+"Lemon balm"
+],
+[
+"Q148986",
+"Rhus typhina"
+],
+[
+"Q150591",
+"Silene undulata"
+],
+[
+"Q1544966",
+"Siraitia grosvenorii"
+],
+[
+"Q15543125",
+"Commiphora gileadensis"
+],
+[
+"Q155997",
+"Hydrangea"
+],
+[
+"Q15645384",
+"Wheat"
+],
+[
+"Q1566",
+"Tobacco"
+],
+[
+"Q156635",
+"Trifolium pratense"
+],
+[
+"Q157631",
+"Marrubium vulgare"
+],
+[
+"Q157665",
+"Monarda"
+],
+[
+"Q157819",
+"Valerian (herb)"
+],
+[
+"Q158182",
+"Lobelia"
+],
+[
+"Q158289",
+"Hypericum perforatum"
+],
+[
+"Q160095",
+"Verbascum thapsus"
+],
+[
+"Q160104",
+"Chamaenerion angustifolium"
+],
+[
+"Q161067",
+"Kava"
+],
+[
+"Q161090",
+"Galium odoratum"
+],
+[
+"Q161235",
+"Mentha pulegium"
+],
+[
+"Q161566",
+"Symphytum"
+],
+[
+"Q162194",
+"Houttuynia"
+],
+[
+"Q1627092",
+"Cyclopia (plant)"
+],
+[
+"Q1642983",
+"Echinacea"
+],
+[
+"Q165290",
+"Verbena"
+],
+[
+"Q170461",
+"Azadirachta indica"
+],
+[
+"Q171892",
+"Lavandula"
+],
+[
+"Q1747778",
+"Essiac"
+],
+[
+"Q193498",
+"Shallot"
+],
+[
+"Q203540",
+"Mate (drink)"
+],
+[
+"Q208008",
+"Cocoa bean"
+],
+[
+"Q209089",
+"Guarana"
+],
+[
+"Q22771026",
+"Chinese knotweed"
+],
+[
+"Q23041430",
+"Artichoke"
+],
+[
+"Q234126",
+"Aegle marmelos"
+],
+[
+"Q234193",
+"Moringa oleifera"
+],
+[
+"Q234238",
+"Morinda citrifolia"
+],
+[
+"Q2376648",
+"Sideritis syriaca"
+],
+[
+"Q249775",
+"Labrador tea"
+],
+[
+"Q25408",
+"Achillea millefolium"
+],
+[
+"Q257106",
+"Liquorice"
+],
+[
+"Q257757",
+"Patchouli"
+],
+[
+"Q2611017",
+"Yaupon tea"
+],
+[
+"Q2617260",
+"Goji"
+],
+[
+"Q26686",
+"Dill"
+],
+[
+"Q26782",
+"Spruce"
+],
+[
+"Q26811",
+"Caraway"
+],
+[
+"Q272181",
+"Rooibos"
+],
+[
+"Q27257",
+"Arctium"
+],
+[
+"Q28208975",
+"Butterfly pea flower tea"
+],
+[
+"Q28692",
+"Anise"
+],
+[
+"Q30043825",
+"Pine needle tea"
+],
+[
+"Q30043882",
+"Cinnamon tea"
+],
+[
+"Q3024124",
+"Lindera benzoin"
+],
+[
+"Q303820",
+"Nepeta"
+],
+[
+"Q311090",
+"Pandanus amaryllifolius"
+],
+[
+"Q3141413",
+"Ilex cassine"
+],
+[
+"Q31625",
+"Barley tea"
+],
+[
+"Q319390",
+"Roselle (plant)"
+],
+[
+"Q320584",
+"Salvia divinorum"
+],
+[
+"Q3215980",
+"Thyme"
+],
+[
+"Q324714",
+"Centella asiatica"
+],
+[
+"Q3269640",
+"Dandelion coffee"
+],
+[
+"Q3503102",
+"Cannabis tea"
+],
+[
+"Q3644010",
+"Stevia"
+],
+[
+"Q3706669",
+"Psychoactive drug"
+],
+[
+"Q3772280",
+"Ilex guayusa"
+],
+[
+"Q37937",
+"Sweet potato"
+],
+[
+"Q388245",
+"Merauke"
+],
+[
+"Q4115797",
+"Scutellaria barbata"
+],
+[
+"Q428750",
+"Momordica charantia"
+],
+[
+"Q43284",
+"Ginkgo biloba"
+],
+[
+"Q43511",
+"Fennel"
+],
+[
+"Q46740",
+"Rose hip"
+],
+[
+"Q4960627",
+"Clinacanthus nutans"
+],
+[
+"Q5055704",
+"Ceanothus americanus"
+],
+[
+"Q5090",
+"Rice"
+],
+[
+"Q5140969",
+"Coffee-leaf tea"
+],
+[
+"Q56276135",
+"Dried lime tea"
+],
+[
+"Q5727732",
+"Cymbopogon"
+],
+[
+"Q578904",
+"Rosa \u00d7 damascena"
+],
+[
+"Q6037041",
+"Ginseng tea"
+],
+[
+"Q6449330",
+"Arrowroot tea"
+],
+[
+"Q652206",
+"Wax gourd"
+],
+[
+"Q701395",
+"Wong Lo Kat"
+],
+[
+"Q708203",
+"Chrysanthemum tea"
+],
+[
+"Q7087231",
+"Olive leaf"
+],
+[
+"Q7267922",
+"Qishr"
+],
+[
+"Q7399162",
+"Sagebrush"
+],
+[
+"Q753910",
+"Soba"
+],
+[
+"Q7878345",
+"Turmeric tea"
+],
+[
+"Q81513",
+"Citrus"
+],
+[
+"Q82014",
+"Jasmine"
+],
+[
+"Q833994",
+"Boldo"
+],
+[
+"Q838000",
+"Ephedra (plant)"
+],
+[
+"Q854",
+"Sri Lanka"
+],
+[
+"Q865751",
+"Sakurayu"
+],
+[
+"Q904422",
+"Poppy tea"
+],
+[
+"Q912522",
+"Kola nut"
+],
+[
+"Q940047",
+"Hibiscus tea"
+],
+[
+"Q960124",
+"Ocimum tenuiflorum"
+],
+[
+"Q969567",
+"Coca tea"
+]
+],
+"revid": 1388484317,
+"retrieved": "2026-11-30",
+"url": "https://en.wikipedia.org/w/index.php?title=Herbal+tea&oldid=1388484317"
+},
+"Edible lichen": {
+"tag": "use/food",
+"genus": false,
+"method": "list-items",
+"items": [
+[
+"Q108311303",
+"Ramalina conduplicans"
+],
+[
+"Q1316373",
+"Umbilicaria esculenta"
+],
+[
+"Q2129975",
+"Ramalina farinacea"
+],
+[
+"Q21315930",
+"Parmotrema reticulatum"
+],
+[
+"Q248744",
+"Cladonia rangiferina"
+],
+[
+"Q2984075",
+"Bryoria fremontii"
+],
+[
+"Q310738",
+"Cladonia"
+],
+[
+"Q3501273",
+"Lobaria"
+],
+[
+"Q3678879",
+"Cladonia evansii"
+],
+[
+"Q582664",
+"Cetraria islandica"
+],
+[
+"Q6354381",
+"Parmotrema perlatum"
+],
+[
+"Q6492781",
+"Lasallia"
+],
+[
+"Q7139222",
+"Parmotrema tinctorum"
+],
+[
+"Q99860742",
+"Umbilicaria"
+]
+],
+"revid": 1370867207,
+"retrieved": "2026-11-30",
+"url": "https://en.wikipedia.org/w/index.php?title=Edible+lichen&oldid=1370867207"
+},
+"List of vegetables": {
+"tag": "use/food",
+"genus": false,
+"method": "list-items",
+"items": [],
+"revid": 1388314532,
+"retrieved": "2026-11-30",
+"url": "https://en.wikipedia.org/w/index.php?title=List+of+vegetables&oldid=1388314532"
+},
+"List of honey plants": {
+"tag": "use/ecological",
+"genus": false,
+"method": "list-items",
+"items": [
+[
+"Q1010817",
+"Paspalum notatum"
+],
+[
+"Q10306678",
+"Cariniana estrellensis"
+],
+[
+"Q1031120",
+"Ceiba speciosa"
+],
+[
+"Q10348563",
+"Aspidosperma pyrifolium"
+],
+[
+"Q10384488",
+"Trema micranthum"
+],
+[
+"Q104974015",
+"Ipomoea corymbosa"
+],
+[
+"Q1069046",
+"Roystonea regia"
+],
+[
+"Q1072851",
+"Eucryphia cordifolia"
+],
+[
+"Q1088471",
+"Sabal palmetto"
+],
+[
+"Q10954705",
+"Lippia alba"
+],
+[
+"Q11327774",
+"Tabernaemontana catharinensis"
+],
+[
+"Q1137175",
+"Cicely"
+],
+[
+"Q1148692",
+"Lagerstroemia indica"
+],
+[
+"Q114888115",
+"Smilax medica"
+],
+[
+"Q1152753",
+"Maytenus boaria"
+],
+[
+"Q11575",
+"Maize"
+],
+[
+"Q11933237",
+"Verbesina alternifolia"
+],
+[
+"Q1209219",
+"Ligustrum japonicum"
+],
+[
+"Q1209998",
+"Cosmos sulphureus"
+],
+[
+"Q121234672",
+"Pseudalbizzia inundata"
+],
+[
+"Q12222016",
+"Inula magnifica"
+],
+[
+"Q12248164",
+"Satureja thymbra"
+],
+[
+"Q1238182",
+"Eucryphia lucida"
+],
+[
+"Q125331647",
+"Alternanthera brasiliana var. villosa"
+],
+[
+"Q1264088",
+"Agastache foeniculum"
+],
+[
+"Q13035690",
+"Protea repens"
+],
+[
+"Q131219",
+"Taraxacum officinale"
+],
+[
+"Q13189",
+"Peach"
+],
+[
+"Q132734",
+"Buckwheat"
+],
+[
+"Q13399102",
+"Thymus capitatus"
+],
+[
+"Q138183",
+"Inga edulis"
+],
+[
+"Q138429",
+"Grevillea banksii"
+],
+[
+"Q13853283",
+"Anacardium humile"
+],
+[
+"Q1422363",
+"Vernicia fordii"
+],
+[
+"Q1433569",
+"Inga marginata"
+],
+[
+"Q146136",
+"Frangula alnus"
+],
+[
+"Q1461888",
+"Metrosideros umbellata"
+],
+[
+"Q146190",
+"Jerusalem artichoke"
+],
+[
+"Q146202",
+"White mustard"
+],
+[
+"Q146212",
+"Brassica oleracea"
+],
+[
+"Q146281",
+"Pyrus communis"
+],
+[
+"Q147075",
+"Borage"
+],
+[
+"Q147251",
+"Thymus serpyllum"
+],
+[
+"Q147701",
+"Bixa orellana"
+],
+[
+"Q148675",
+"Trifolium repens"
+],
+[
+"Q150584",
+"Anadenanthera peregrina"
+],
+[
+"Q1520028",
+"M\u0101nuka"
+],
+[
+"Q1521039",
+"Monarda fistulosa"
+],
+[
+"Q15250953",
+"Hyptis brevipes"
+],
+[
+"Q15290941",
+"Cassia ferruginea"
+],
+[
+"Q153347",
+"Eriogonum fasciculatum"
+],
+[
+"Q15336214",
+"Qualea multiflora"
+],
+[
+"Q15336649",
+"Qualea parviflora"
+],
+[
+"Q15339634",
+"Agastache nepetoides"
+],
+[
+"Q15357823",
+"Couepia grandiflora"
+],
+[
+"Q15363997",
+"Eugenia pyriformis"
+],
+[
+"Q15377970",
+"Myrciaria glomerata"
+],
+[
+"Q15380052",
+"Psidium grandifolium"
+],
+[
+"Q15387519",
+"Byrsonima crassa"
+],
+[
+"Q15387955",
+"Byrsonima intermedia"
+],
+[
+"Q15393341",
+"Ilex theezans"
+],
+[
+"Q15393778",
+"Clethra scabra"
+],
+[
+"Q15396461",
+"Campomanesia adamantium"
+],
+[
+"Q15400120",
+"Byrsonima coccolobifolia"
+],
+[
+"Q15429892",
+"Hancornia"
+],
+[
+"Q1543735",
+"Erica cinerea"
+],
+[
+"Q15493899",
+"Aloysia virgata"
+],
+[
+"Q1552284",
+"Spondias tuberosa"
+],
+[
+"Q15525476",
+"Tapirira obtusa"
+],
+[
+"Q15525792",
+"Magonia pubescens"
+],
+[
+"Q15537762",
+"Senna multijuga"
+],
+[
+"Q15542858",
+"Stryphnodendron obovatum"
+],
+[
+"Q15545507",
+"Almond"
+],
+[
+"Q15545669",
+"Lithraea molleoides"
+],
+[
+"Q15546599",
+"Centratherum punctatum"
+],
+[
+"Q15548105",
+"Handroanthus chrysotrichus"
+],
+[
+"Q15553086",
+"Tabebuia roseo-alba"
+],
+[
+"Q15554285",
+"Zeyheria montana"
+],
+[
+"Q15568528",
+"Solidago rigida"
+],
+[
+"Q15571171",
+"Cyanthillium cinereum"
+],
+[
+"Q155867",
+"Ricinus"
+],
+[
+"Q15589375",
+"Baccharis genistelloides"
+],
+[
+"Q15589808",
+"Gomphrena canescens"
+],
+[
+"Q15592629",
+"Chromolaena squalida"
+],
+[
+"Q15592667",
+"Baccharis gracilis"
+],
+[
+"Q156106",
+"Alfalfa"
+],
+[
+"Q156635",
+"Trifolium pratense"
+],
+[
+"Q156841",
+"Saponaria officinalis"
+],
+[
+"Q156884",
+"Eruca sativa"
+],
+[
+"Q156944",
+"Acer pseudoplatanus"
+],
+[
+"Q158301",
+"Acer saccharinum"
+],
+[
+"Q158482",
+"Diospyros kaki"
+],
+[
+"Q158596",
+"Melilotus albus"
+],
+[
+"Q158783",
+"Liriodendron tulipifera"
+],
+[
+"Q158942",
+"Phacelia tanacetifolia"
+],
+[
+"Q159204",
+"Catalpa speciosa"
+],
+[
+"Q159221",
+"Sisal"
+],
+[
+"Q159280",
+"Echium plantagineum"
+],
+[
+"Q159447",
+"Averrhoa carambola"
+],
+[
+"Q159565",
+"Salix caprea"
+],
+[
+"Q160090",
+"Cinchona"
+],
+[
+"Q161080",
+"Salvia splendens"
+],
+[
+"Q161083",
+"Lonicera japonica"
+],
+[
+"Q161130",
+"Leonurus cardiaca"
+],
+[
+"Q161139",
+"Catnip"
+],
+[
+"Q161160",
+"Melilotus officinalis"
+],
+[
+"Q161180",
+"Cucurbita maxima"
+],
+[
+"Q161364",
+"Acer rubrum"
+],
+[
+"Q161538",
+"Buddleja davidii"
+],
+[
+"Q161566",
+"Symphytum"
+],
+[
+"Q162998",
+"Echium wildpretii"
+],
+[
+"Q163004",
+"Cedrela odorata"
+],
+[
+"Q1630964",
+"Ipomoea purpurea"
+],
+[
+"Q163831",
+"Catalpa bignonioides"
+],
+[
+"Q164010",
+"Monarda didyma"
+],
+[
+"Q164094",
+"Cassia grandis"
+],
+[
+"Q164285",
+"Tamarix gallica"
+],
+[
+"Q165077",
+"Crocus vernus"
+],
+[
+"Q165137",
+"Prunus avium"
+],
+[
+"Q166843",
+"Psidium guajava"
+],
+[
+"Q1672211",
+"Ipomoea batatoides"
+],
+[
+"Q16981770",
+"Escallonia bifida"
+],
+[
+"Q171497",
+"Common sunflower"
+],
+[
+"Q171892",
+"Lavandula"
+],
+[
+"Q17507129",
+"Watermelon"
+],
+[
+"Q177932",
+"Rapeseed"
+],
+[
+"Q1788423",
+"Leonurus sibiricus"
+],
+[
+"Q1797975",
+"Liatris spicata"
+],
+[
+"Q18077452",
+"Aspidosperma parvifolium"
+],
+[
+"Q18421053",
+"Reynoutria japonica"
+],
+[
+"Q1882542",
+"Acrocomia aculeata"
+],
+[
+"Q188614",
+"Parsnip"
+],
+[
+"Q1894641",
+"Symphyotrichum novae-angliae"
+],
+[
+"Q1930962",
+"Protea cynaroides"
+],
+[
+"Q1941484",
+"Cariniana legalis"
+],
+[
+"Q1951405",
+"Eutrochium maculatum"
+],
+[
+"Q1973619",
+"Plinia cauliflora"
+],
+[
+"Q19848832",
+"Eutrochium purpureum"
+],
+[
+"Q1989614",
+"Grevillea robusta"
+],
+[
+"Q1999614",
+"Banksia integrifolia"
+],
+[
+"Q2034131",
+"Stachys byzantina"
+],
+[
+"Q2046782",
+"Byrsonima crassifolia"
+],
+[
+"Q2065350",
+"Echium virescens"
+],
+[
+"Q2078366",
+"Tradescantia virginiana"
+],
+[
+"Q208032",
+"Arctostaphylos uva-ursi"
+],
+[
+"Q208253",
+"Poinsettia"
+],
+[
+"Q2094356",
+"Lobularia maritima"
+],
+[
+"Q21177",
+"Cirsium vulgare"
+],
+[
+"Q2151255",
+"Handroanthus serratifolius"
+],
+[
+"Q2166505",
+"Podranea ricasoliana"
+],
+[
+"Q2234016",
+"Hymenaea courbaril"
+],
+[
+"Q2235341",
+"Mesosphaerum suaveolens"
+],
+[
+"Q2295155",
+"Smilax officinalis"
+],
+[
+"Q23055981",
+"Vachellia farnesiana"
+],
+[
+"Q2308434",
+"Luffa aegyptiaca"
+],
+[
+"Q2319755",
+"Nepeta racemosa"
+],
+[
+"Q23400",
+"Garlic"
+],
+[
+"Q23425",
+"Cucumber"
+],
+[
+"Q23485",
+"Onion"
+],
+[
+"Q238486",
+"Delonix regia"
+],
+[
+"Q238591",
+"Murraya paniculata"
+],
+[
+"Q239291",
+"Sonchus arvensis"
+],
+[
+"Q239507",
+"Attalea speciosa"
+],
+[
+"Q25284",
+"Parsley"
+],
+[
+"Q2544599",
+"Chicory"
+],
+[
+"Q2549523",
+"Corymbia citriodora"
+],
+[
+"Q2568862",
+"Bauhinia forficata"
+],
+[
+"Q2578880",
+"Salix bebbiana"
+],
+[
+"Q2583123",
+"Grevillea rosmarinifolia"
+],
+[
+"Q26736",
+"Clove"
+],
+[
+"Q2707018",
+"Tabebuia aurea"
+],
+[
+"Q2712730",
+"Ilex opaca"
+],
+[
+"Q2715686",
+"Lafoensia pacari"
+],
+[
+"Q2716551",
+"Gevuina"
+],
+[
+"Q2717303",
+"Gliricidia sepium"
+],
+[
+"Q2717584",
+"Cleome gynandra"
+],
+[
+"Q2719018",
+"Anadenanthera colubrina"
+],
+[
+"Q2719026",
+"Aspidosperma polyneuron"
+],
+[
+"Q2719035",
+"Enterolobium contortisiliquum"
+],
+[
+"Q2719041",
+"Myrocarpus frondosus"
+],
+[
+"Q2720967",
+"Dombeya rotundifolia"
+],
+[
+"Q27501",
+"Bidens cernua"
+],
+[
+"Q28298",
+"Apium graveolens"
+],
+[
+"Q2840379",
+"Alternanthera brasiliana"
+],
+[
+"Q2841508",
+"Amomyrtus meli"
+],
+[
+"Q2880015",
+"Senegalia lowei"
+],
+[
+"Q291005",
+"Eugenia dysenterica"
+],
+[
+"Q292483",
+"Thymbra (plant)"
+],
+[
+"Q29549903",
+"Libidibia ferrea"
+],
+[
+"Q2988986",
+"Karelinia"
+],
+[
+"Q2997134",
+"Cordia trichotoma"
+],
+[
+"Q3002674",
+"Crinodendron patagua"
+],
+[
+"Q3005092",
+"Croton salutaris"
+],
+[
+"Q30056",
+"Daucus carota"
+],
+[
+"Q306504",
+"Eugenia uniflora"
+],
+[
+"Q311085",
+"Grumichama"
+],
+[
+"Q311131",
+"Asclepias tuberosa"
+],
+[
+"Q311357",
+"Handroanthus heptaphyllus"
+],
+[
+"Q311446",
+"Copaifera langsdorffii"
+],
+[
+"Q311521",
+"Antigonon leptopus"
+],
+[
+"Q311623",
+"Knightia excelsa"
+],
+[
+"Q3124760",
+"Salix discolor"
+],
+[
+"Q3142937",
+"Pyrostegia venusta"
+],
+[
+"Q320510",
+"Rudbeckia"
+],
+[
+"Q3266951",
+"Handroanthus impetiginosus"
+],
+[
+"Q3281935",
+"Guazuma ulmifolia"
+],
+[
+"Q3303390",
+"Euphorbia mellifera"
+],
+[
+"Q332469",
+"Lantana camara"
+],
+[
+"Q3384",
+"Brassica rapa"
+],
+[
+"Q3391243",
+"Saccharum officinarum"
+],
+[
+"Q34007",
+"Cashew"
+],
+[
+"Q341600",
+"Cirsium arvense"
+],
+[
+"Q34740",
+"Genus"
+],
+[
+"Q3487324",
+"Ilex verticillata"
+],
+[
+"Q35905",
+"Leucaena leucocephala"
+],
+[
+"Q3642835",
+"Schotia brachypetala"
+],
+[
+"Q3665114",
+"Cerinthe major"
+],
+[
+"Q3695281",
+"Tabebuia rosea"
+],
+[
+"Q3695884",
+"Handroanthus albus"
+],
+[
+"Q37083",
+"Olea europaea"
+],
+[
+"Q37153",
+"Avocado"
+],
+[
+"Q37453",
+"Prunus armeniaca"
+],
+[
+"Q3919027",
+"Mangifera indica"
+],
+[
+"Q4043538",
+"Machaerium scleroxylon"
+],
+[
+"Q4059362",
+"Senegalia tenuifolia"
+],
+[
+"Q4115436",
+"Salix amygdaloides"
+],
+[
+"Q4120754",
+"Jacaranda caroba"
+],
+[
+"Q41505",
+"Loquat"
+],
+[
+"Q42675898",
+"Paubrasilia"
+],
+[
+"Q42954562",
+"Moquiniastrum polymorphum"
+],
+[
+"Q44120",
+"Prunus domestica"
+],
+[
+"Q4420618",
+"Echium simplex"
+],
+[
+"Q468695",
+"Vaccinium corymbosum"
+],
+[
+"Q4687595",
+"Aegiphila lhotskiana"
+],
+[
+"Q468778",
+"Campsis radicans"
+],
+[
+"Q469220",
+"Salix nigra"
+],
+[
+"Q4713072",
+"Alchornea triplinervia"
+],
+[
+"Q4742005",
+"Amburana cearensis"
+],
+[
+"Q4750755",
+"Anadenanthera peregrina var. falcata"
+],
+[
+"Q4754500",
+"Andira inermis"
+],
+[
+"Q47685",
+"Coffea arabica"
+],
+[
+"Q4808026",
+"Aspidosperma cylindrocarpon"
+],
+[
+"Q4808029",
+"Aspidosperma macrocarpon"
+],
+[
+"Q4808038",
+"Aspidosperma tomentosum"
+],
+[
+"Q4811633",
+"Astronium fraxinifolium"
+],
+[
+"Q4838634",
+"Baccharis dracunculifolia"
+],
+[
+"Q4856711",
+"Banksia sessilis"
+],
+[
+"Q48677",
+"Oxydendrum"
+],
+[
+"Q4881246",
+"Beilschmiedia berteroana"
+],
+[
+"Q4926081",
+"Cochlospermum regium"
+],
+[
+"Q4992358",
+"Cephalanthus occidentalis"
+],
+[
+"Q5021943",
+"Calliandra dysantha"
+],
+[
+"Q504781",
+"Brassica juncea"
+],
+[
+"Q5055742",
+"Ceanothus tomentosus"
+],
+[
+"Q51148",
+"Chives"
+],
+[
+"Q512441",
+"Vaccinium angustifolium"
+],
+[
+"Q5194426",
+"Cupania vernalis"
+],
+[
+"Q5197884",
+"Cybistax"
+],
+[
+"Q5220113",
+"Sweetia"
+],
+[
+"Q5223247",
+"Solanum paniculatum"
+],
+[
+"Q5223300",
+"Ocotea odorifera"
+],
+[
+"Q5229192",
+"Grevillea thelemanniana"
+],
+[
+"Q5239861",
+"Myracrodruon urundeuva"
+],
+[
+"Q5389376",
+"Eriogonum giganteum"
+],
+[
+"Q5558895",
+"Casearia sylvestris"
+],
+[
+"Q5675023",
+"Senecio brasiliensis"
+],
+[
+"Q570551",
+"Avicennia germinans"
+],
+[
+"Q58393",
+"Dodonaea viscosa"
+],
+[
+"Q5969963",
+"Lantana trifolia"
+],
+[
+"Q5997670",
+"Ilex decidua"
+],
+[
+"Q5997676",
+"Ilex glabra"
+],
+[
+"Q6016743",
+"Mimosa caesalpiniifolia"
+],
+[
+"Q604769",
+"Syagrus romanzoffiana"
+],
+[
+"Q6073575",
+"Petrea volubilis"
+],
+[
+"Q6110479",
+"Jacaranda brasiliana"
+],
+[
+"Q6110481",
+"Jacaranda decurrens"
+],
+[
+"Q611750",
+"Trithrinax campestris"
+],
+[
+"Q615818",
+"Dombeya wallichii"
+],
+[
+"Q624368",
+"Centaurea stoebe"
+],
+[
+"Q6405268",
+"Kielmeyera coriacea"
+],
+[
+"Q6699568",
+"Luehea divaricata"
+],
+[
+"Q6746429",
+"Anchusa strigosa"
+],
+[
+"Q6983007",
+"Calluna"
+],
+[
+"Q699330",
+"Luma apiculata"
+],
+[
+"Q702175",
+"Triadica sebifera"
+],
+[
+"Q7229863",
+"Cucurbita pepo"
+],
+[
+"Q7262901",
+"Pycnanthemum tenuifolium"
+],
+[
+"Q7262902",
+"Pycnanthemum virginianum"
+],
+[
+"Q731808",
+"George Bentham"
+],
+[
+"Q7371294",
+"Roupala brasiliensis"
+],
+[
+"Q7371296",
+"Roupala montana"
+],
+[
+"Q7431477",
+"Schinopsis brasiliensis"
+],
+[
+"Q7431595",
+"Schizolobium"
+],
+[
+"Q7439303",
+"Scrophularia californica"
+],
+[
+"Q762435",
+"Acer spicatum"
+],
+[
+"Q7625599",
+"Stryphnodendron adstringens"
+],
+[
+"Q7673005",
+"Tabebuia ochracea"
+],
+[
+"Q7684678",
+"Tapirira guianensis"
+],
+[
+"Q7690354",
+"Cayaponia tayuya"
+],
+[
+"Q794969",
+"Spondias mombin"
+],
+[
+"Q7966686",
+"Waltheria tomentosa"
+],
+[
+"Q8072438",
+"Zinnia peruviana"
+],
+[
+"Q814421",
+"Bidens pilosa"
+],
+[
+"Q81602",
+"Cucumis melo"
+],
+[
+"Q8352702",
+"Curatella"
+],
+[
+"Q84497",
+"Nikolaus Joseph von Jacquin"
+],
+[
+"Q855896",
+"Schinus molle"
+],
+[
+"Q89153111",
+"Iochroma arborescens"
+],
+[
+"Q899313",
+"Schinus terebinthifolia"
+],
+[
+"Q912457",
+"Nepeta \u00d7 faassenii"
+],
+[
+"Q930849",
+"Echinops sphaerocephalus"
+],
+[
+"Q936202",
+"Cedrela fissilis"
+],
+[
+"Q941464",
+"Phyllanthus acidus"
+],
+[
+"Q948018",
+"Baccharis halimifolia"
+],
+[
+"Q979257",
+"Weinmannia trichosperma"
+]
+],
+"revid": 1383619013,
+"retrieved": "2026-11-30",
+"url": "https://en.wikipedia.org/w/index.php?title=List+of+honey+plants&oldid=1383619013"
+},
+"List of woods": {
+"tag": "use/material/wood",
+"genus": false,
+"method": "list-items",
+"items": [
+[
+"Q1001011",
+"Quercus velutina"
+],
+[
+"Q1002550",
+"Calodendrum capense"
+],
+[
+"Q1028485",
+"Lignum vitae"
+],
+[
+"Q10438724",
+"Castanospermum"
+],
+[
+"Q1054467",
+"Swietenia humilis"
+],
+[
+"Q1066116",
+"Quercus falcata"
+],
+[
+"Q1076881",
+"Dalbergia nigra"
+],
+[
+"Q1082365",
+"Quercus macrocarpa"
+],
+[
+"Q1087592",
+"Aspen"
+],
+[
+"Q110767568",
+"Ulmus minor 'Atinia'"
+],
+[
+"Q11122366",
+"Sandalwood"
+],
+[
+"Q1112979",
+"Millettia laurentii"
+],
+[
+"Q1137143",
+"Tsuga canadensis"
+],
+[
+"Q1138533",
+"Parrotia persica"
+],
+[
+"Q113881766",
+"Pink ivory"
+],
+[
+"Q1144409",
+"Tsuga heterophylla"
+],
+[
+"Q1147786",
+"Ulmus thomasii"
+],
+[
+"Q1193369",
+"Fraxinus americana"
+],
+[
+"Q12004",
+"Oak"
+],
+[
+"Q12024",
+"Pine"
+],
+[
+"Q12302824",
+"Ochroma"
+],
+[
+"Q1247582",
+"Swietenia mahagoni"
+],
+[
+"Q1249099",
+"Magnolia acuminata"
+],
+[
+"Q12700996",
+"Intsia bijuga"
+],
+[
+"Q12701073",
+"Chukrasia"
+],
+[
+"Q127849",
+"Tilia"
+],
+[
+"Q128116",
+"Picea glauca"
+],
+[
+"Q1283223",
+"Abies procera"
+],
+[
+"Q12839331",
+"Eucalyptus loxophleba"
+],
+[
+"Q128550",
+"Cedrus"
+],
+[
+"Q128887",
+"Fraxinus"
+],
+[
+"Q129324",
+"Chestnut"
+],
+[
+"Q12955947",
+"Swietenia macrophylla"
+],
+[
+"Q13055458",
+"Chloroxylon"
+],
+[
+"Q13070310",
+"Leitneria"
+],
+[
+"Q1308113",
+"Eusideroxylon"
+],
+[
+"Q131113",
+"Elm"
+],
+[
+"Q132290472",
+"Neltuma alba"
+],
+[
+"Q132290504",
+"Neltuma chilensis"
+],
+[
+"Q132419",
+"Shorea"
+],
+[
+"Q133128",
+"Pinus sylvestris"
+],
+[
+"Q133418",
+"Swietenia"
+],
+[
+"Q134051",
+"Khaya"
+],
+[
+"Q1373999",
+"Torreya nucifera"
+],
+[
+"Q137952",
+"Triplochiton scleroxylon"
+],
+[
+"Q138446",
+"Quercus chrysolepis"
+],
+[
+"Q1394414",
+"Araucaria cunninghamii"
+],
+[
+"Q140557",
+"Eucalyptus marginata"
+],
+[
+"Q1406355",
+"Carya glabra"
+],
+[
+"Q14080",
+"Arecaceae"
+],
+[
+"Q1419734",
+"Terminalia superba"
+],
+[
+"Q142788",
+"Hickory"
+],
+[
+"Q142792",
+"Quercus bicolor"
+],
+[
+"Q144112",
+"Agathis robusta"
+],
+[
+"Q144276",
+"Gonystylus"
+],
+[
+"Q145954",
+"Pinus nigra"
+],
+[
+"Q145992",
+"Picea abies"
+],
+[
+"Q146037",
+"Cupressaceae"
+],
+[
+"Q146048",
+"Larix decidua"
+],
+[
+"Q1460497",
+"Quercus michauxii"
+],
+[
+"Q146110",
+"Populus tremula"
+],
+[
+"Q146149",
+"Fagus sylvatica"
+],
+[
+"Q146260",
+"Afzelia africana"
+],
+[
+"Q146281",
+"Pyrus communis"
+],
+[
+"Q146992",
+"Abies alba"
+],
+[
+"Q147064",
+"Populus nigra"
+],
+[
+"Q147388",
+"Cryptomeria"
+],
+[
+"Q147417",
+"Thuja plicata"
+],
+[
+"Q147426",
+"Picea sitchensis"
+],
+[
+"Q147439",
+"Larix kaempferi"
+],
+[
+"Q147468",
+"Thuja occidentalis"
+],
+[
+"Q147498",
+"Ulmus glabra"
+],
+[
+"Q147513",
+"Cupressus sempervirens"
+],
+[
+"Q147525",
+"Quercus rubra"
+],
+[
+"Q148542",
+"Longleaf pine"
+],
+[
+"Q148950",
+"Taxodium distichum"
+],
+[
+"Q1489573",
+"Ostrya virginiana"
+],
+[
+"Q149219",
+"Fagus grandifolia"
+],
+[
+"Q149319",
+"Populus deltoides"
+],
+[
+"Q149471",
+"Populus balsamifera"
+],
+[
+"Q149622",
+"Populus \u00d7 canadensis"
+],
+[
+"Q1499241",
+"Betula alleghaniensis"
+],
+[
+"Q150129",
+"Sequoia sempervirens"
+],
+[
+"Q150518",
+"Hopea odorata"
+],
+[
+"Q151013",
+"Eucalyptus resinifera"
+],
+[
+"Q1510231",
+"Betula nigra"
+],
+[
+"Q15304020",
+"Toona sureni"
+],
+[
+"Q15340072",
+"Diospyros kurzii"
+],
+[
+"Q1534893",
+"Ulmus rubra"
+],
+[
+"Q15356853",
+"Eucalyptus transcontinentalis"
+],
+[
+"Q1536353",
+"Populus grandidentata"
+],
+[
+"Q15400997",
+"Eucalyptus astringens"
+],
+[
+"Q1542486",
+"Eucalyptus regnans"
+],
+[
+"Q1543680",
+"Betula populifolia"
+],
+[
+"Q15475669",
+"Brosimum rubescens"
+],
+[
+"Q15486538",
+"Millettia stuhlmannii"
+],
+[
+"Q15543030",
+"Prioria balsamifera"
+],
+[
+"Q15545548",
+"Entandrophragma caudatum"
+],
+[
+"Q156005",
+"Ebony"
+],
+[
+"Q15608060",
+"Endiandra palmerstonii"
+],
+[
+"Q156307",
+"Salix babylonica"
+],
+[
+"Q156687",
+"Douglas fir"
+],
+[
+"Q156895",
+"Betula pendula"
+],
+[
+"Q156904",
+"Alnus glutinosa"
+],
+[
+"Q156907",
+"Fraxinus excelsior"
+],
+[
+"Q156918",
+"Salix alba"
+],
+[
+"Q156938",
+"Teak"
+],
+[
+"Q156944",
+"Acer pseudoplatanus"
+],
+[
+"Q157214",
+"Araucaria"
+],
+[
+"Q157230",
+"Pinus strobus"
+],
+[
+"Q157417",
+"Robinia pseudoacacia"
+],
+[
+"Q157522",
+"Juniperus virginiana"
+],
+[
+"Q157624",
+"Betula pubescens"
+],
+[
+"Q157650",
+"Honey locust"
+],
+[
+"Q157739",
+"Platanus occidentalis"
+],
+[
+"Q158072",
+"Catalpa"
+],
+[
+"Q1581524",
+"Fraxinus latifolia"
+],
+[
+"Q158301",
+"Acer saccharinum"
+],
+[
+"Q158513",
+"Hornbeam"
+],
+[
+"Q158722",
+"Camphora officinarum"
+],
+[
+"Q158752",
+"Aesculus"
+],
+[
+"Q158780",
+"Araucaria araucana"
+],
+[
+"Q158783",
+"Liriodendron tulipifera"
+],
+[
+"Q158987",
+"Prunus serotina"
+],
+[
+"Q159127",
+"Eucalyptus diversicolor"
+],
+[
+"Q15933047",
+"Umbellularia"
+],
+[
+"Q159528",
+"Eucalyptus globulus"
+],
+[
+"Q159545",
+"Cornus"
+],
+[
+"Q159620",
+"Aesculus flava"
+],
+[
+"Q161164",
+"Fraxinus pennsylvanica"
+],
+[
+"Q161166",
+"Acer negundo"
+],
+[
+"Q161360",
+"Chamaecyparis lawsoniana"
+],
+[
+"Q161364",
+"Acer rubrum"
+],
+[
+"Q161374",
+"London plane"
+],
+[
+"Q1621080",
+"Olive"
+],
+[
+"Q162171",
+"Melia azedarach"
+],
+[
+"Q162822",
+"Eucalyptus camaldulensis"
+],
+[
+"Q163004",
+"Cedrela odorata"
+],
+[
+"Q1633311",
+"Quercus lyrata"
+],
+[
+"Q163981",
+"Tilia americana"
+],
+[
+"Q164698",
+"Bursera simaruba"
+],
+[
+"Q165091",
+"Pinus contorta"
+],
+[
+"Q165137",
+"Prunus avium"
+],
+[
+"Q165145",
+"Quercus robur"
+],
+[
+"Q17275264",
+"Callitropsis nootkatensis"
+],
+[
+"Q1735296",
+"Quercus montana"
+],
+[
+"Q17432385",
+"Olneya"
+],
+[
+"Q1744650",
+"Chamaecyparis thyoides"
+],
+[
+"Q1758722",
+"Quercus virginiana"
+],
+[
+"Q1761876",
+"Kingwood (wood)"
+],
+[
+"Q178971",
+"Krugiodendron"
+],
+[
+"Q1790101",
+"Fraxinus nigra"
+],
+[
+"Q179729",
+"Taxus baccata"
+],
+[
+"Q18076816",
+"Guarea cedrata"
+],
+[
+"Q18077591",
+"Guarea thompsonii"
+],
+[
+"Q1813339",
+"Aesculus glabra"
+],
+[
+"Q1818806",
+"Alnus rubra"
+],
+[
+"Q1882812",
+"Rubberwood"
+],
+[
+"Q1924659",
+"List of Pinus species"
+],
+[
+"Q1930232",
+"Dalbergia cochinchinensis"
+],
+[
+"Q1935528",
+"Ocotea porosa"
+],
+[
+"Q196",
+"Cherry"
+],
+[
+"Q1989614",
+"Grevillea robusta"
+],
+[
+"Q2001737",
+"Mesua ferrea"
+],
+[
+"Q2045958",
+"Pinus resinosa"
+],
+[
+"Q2051175",
+"Guaiacum officinale"
+],
+[
+"Q210858",
+"Santalum album"
+],
+[
+"Q214733",
+"Acer saccharum"
+],
+[
+"Q2151255",
+"Handroanthus serratifolius"
+],
+[
+"Q218425",
+"Picea mariana"
+],
+[
+"Q220777",
+"Cornus nuttallii"
+],
+[
+"Q2234016",
+"Hymenaea courbaril"
+],
+[
+"Q2248958",
+"Guaiacum sanctum"
+],
+[
+"Q227763",
+"Betula lenta"
+],
+[
+"Q227779",
+"Pinus lambertiana"
+],
+[
+"Q2312121",
+"Pterocarpus soyauxii"
+],
+[
+"Q2324635",
+"Iroko"
+],
+[
+"Q239788",
+"Mahogany"
+],
+[
+"Q2453469",
+"Juglans"
+],
+[
+"Q2473668",
+"Astronium"
+],
+[
+"Q2484889",
+"Eucalyptus botryoides"
+],
+[
+"Q25239",
+"Alder"
+],
+[
+"Q25243",
+"Birch"
+],
+[
+"Q25350",
+"Fir"
+],
+[
+"Q25356",
+"Populus"
+],
+[
+"Q25403",
+"Beech"
+],
+[
+"Q25618",
+"Larch"
+],
+[
+"Q2600501",
+"Quercus stellata"
+],
+[
+"Q2601238",
+"Carya ovata"
+],
+[
+"Q2611816",
+"Quercus muehlenbergii"
+],
+[
+"Q261309",
+"Western white pine"
+],
+[
+"Q2667019",
+"Eucalyptus sideroxylon"
+],
+[
+"Q26782",
+"Spruce"
+],
+[
+"Q2687372",
+"Eucalyptus delegatensis"
+],
+[
+"Q26899",
+"Aesculus hippocastanum"
+],
+[
+"Q2707920",
+"Prunus pensylvanica"
+],
+[
+"Q2708552",
+"Poliothyrsis"
+],
+[
+"Q2711460",
+"Syncarpia glomulifera"
+],
+[
+"Q2714641",
+"Neltuma nigra"
+],
+[
+"Q27344",
+"Buxus sempervirens"
+],
+[
+"Q2738060",
+"Sudowoodo"
+],
+[
+"Q2739400",
+"Toona ciliata"
+],
+[
+"Q2837067",
+"Eucalyptus saligna"
+],
+[
+"Q286236",
+"Sapele"
+],
+[
+"Q2934367",
+"Calophyllum brasiliense"
+],
+[
+"Q2946375",
+"Ceratopetalum apetalum"
+],
+[
+"Q29549903",
+"Libidibia ferrea"
+],
+[
+"Q2988088",
+"Dipteryx"
+],
+[
+"Q2998198",
+"Corymbia calophylla"
+],
+[
+"Q3011274",
+"Eucalyptus microcorys"
+],
+[
+"Q3013277",
+"Neltuma glandulosa"
+],
+[
+"Q3019374",
+"Eucalyptus wandoo"
+],
+[
+"Q3024351",
+"Eucalyptus acmenoides"
+],
+[
+"Q309552",
+"Carapa guianensis"
+],
+[
+"Q311446",
+"Copaifera langsdorffii"
+],
+[
+"Q3179665",
+"Nyssa sylvatica"
+],
+[
+"Q3216153",
+"Lagarostrobos"
+],
+[
+"Q3237846",
+"Pinus echinata"
+],
+[
+"Q3280527",
+"Eucalyptus robusta"
+],
+[
+"Q3297849",
+"Populus heterophylla"
+],
+[
+"Q3303753",
+"Cordia alliodora"
+],
+[
+"Q3307770",
+"Guarea"
+],
+[
+"Q3315767",
+"Mesquite"
+],
+[
+"Q3335799",
+"Eucalyptus paniculata"
+],
+[
+"Q333877",
+"Pecan"
+],
+[
+"Q36050",
+"Willow"
+],
+[
+"Q368248",
+"Pinus taeda"
+],
+[
+"Q382469",
+"Dacrydium cupressinum"
+],
+[
+"Q3848694",
+"Neltuma velutina"
+],
+[
+"Q3850347",
+"Tectona philippinensis"
+],
+[
+"Q386585",
+"Acacia melanoxylon"
+],
+[
+"Q4036982",
+"Dalbergia retusa"
+],
+[
+"Q4044198",
+"Microberlinia brazzavillensis"
+],
+[
+"Q4072073",
+"Atherosperma"
+],
+[
+"Q4112143",
+"Quercus laurifolia"
+],
+[
+"Q4112855",
+"Quercus nigra"
+],
+[
+"Q4163388",
+"Quercus subg. Quercus"
+],
+[
+"Q4215101",
+"Carya laciniosa"
+],
+[
+"Q42292",
+"Maple"
+],
+[
+"Q4262384",
+"Lyonothamnus"
+],
+[
+"Q42675898",
+"Paubrasilia"
+],
+[
+"Q428023",
+"Abies balsamea"
+],
+[
+"Q4484237",
+"Phyllocladus aspleniifolius"
+],
+[
+"Q45669",
+"Eucalyptus"
+],
+[
+"Q460523",
+"Pinus ponderosa"
+],
+[
+"Q468664",
+"Carpinus caroliniana"
+],
+[
+"Q468698",
+"American chestnut"
+],
+[
+"Q46871",
+"Juglans regia"
+],
+[
+"Q469151",
+"Picea rubens"
+],
+[
+"Q469220",
+"Salix nigra"
+],
+[
+"Q469382",
+"Ulmus americana"
+],
+[
+"Q469555",
+"Quercus alba"
+],
+[
+"Q469576",
+"Populus tremuloides"
+],
+[
+"Q469652",
+"Liquidambar styraciflua"
+],
+[
+"Q470006",
+"Celtis occidentalis"
+],
+[
+"Q47161",
+"Malus sylvestris"
+],
+[
+"Q4759544",
+"Androstachys"
+],
+[
+"Q482510",
+"Eucalyptus grandis"
+],
+[
+"Q48677",
+"Oxydendrum"
+],
+[
+"Q5038821",
+"Cardwellia"
+],
+[
+"Q50843037",
+"Hesperocyparis arizonica"
+],
+[
+"Q5139862",
+"Coconut timber"
+],
+[
+"Q5279617",
+"Diospyros crassiflora"
+],
+[
+"Q5279626",
+"Diospyros ebenum"
+],
+[
+"Q5282931",
+"Distemonanthus"
+],
+[
+"Q5405669",
+"Eucalyptus pilularis"
+],
+[
+"Q5459437",
+"Flindersia brayleyana"
+],
+[
+"Q5494018",
+"Fraxinus profunda"
+],
+[
+"Q5504141",
+"Toona calantas"
+],
+[
+"Q5647550",
+"Handroanthus"
+],
+[
+"Q568254",
+"Olea capensis"
+],
+[
+"Q5711344",
+"Aucoumea"
+],
+[
+"Q576585",
+"Western larch"
+],
+[
+"Q5834163",
+"Entandrophragma angolense"
+],
+[
+"Q584469",
+"Sassafras albidum"
+],
+[
+"Q593894",
+"Tsuga mertensiana"
+],
+[
+"Q602226",
+"Eucalyptus obliqua"
+],
+[
+"Q6110479",
+"Jacaranda brasiliana"
+],
+[
+"Q6146917",
+"Tilia caroliniana"
+],
+[
+"Q630288",
+"Juglans cinerea"
+],
+[
+"Q641513",
+"Mopane"
+],
+[
+"Q6468234",
+"Lacewood"
+],
+[
+"Q6560440",
+"List of Acacia species used for timber production"
+],
+[
+"Q65931519",
+"Backhousia subargentea"
+],
+[
+"Q670887",
+"Bamboo"
+],
+[
+"Q678847",
+"Populus sect. Aigeiros"
+],
+[
+"Q687351",
+"Peltogyne"
+],
+[
+"Q7250692",
+"Strombocarpa pubescens"
+],
+[
+"Q7255680",
+"Pseudotsuga menziesii var. menziesii"
+],
+[
+"Q7271351",
+"Quercus texana"
+],
+[
+"Q734085",
+"Larix laricina"
+],
+[
+"Q739430",
+"Tsuga"
+],
+[
+"Q748888",
+"Pinus radiata"
+],
+[
+"Q757123",
+"Acacia dealbata"
+],
+[
+"Q7578203",
+"Spirostachys africana"
+],
+[
+"Q76971",
+"Betula papyrifera"
+],
+[
+"Q783224",
+"Quercus phellos"
+],
+[
+"Q8051794",
+"Yellow pine"
+],
+[
+"Q806838",
+"Jack pine"
+],
+[
+"Q83170",
+"Dalbergia melanoxylon"
+],
+[
+"Q835089",
+"Entandrophragma utile"
+],
+[
+"Q837410",
+"Pinus rigida"
+],
+[
+"Q847304",
+"Fitzroya"
+],
+[
+"Q852572",
+"Juglans nigra"
+],
+[
+"Q855853",
+"Toona sinensis"
+],
+[
+"Q857220",
+"Casuarina equisetifolia"
+],
+[
+"Q882296",
+"Fraxinus quadrangulata"
+],
+[
+"Q887221",
+"Cornus florida"
+],
+[
+"Q899179",
+"Araucaria angustifolia"
+],
+[
+"Q906454",
+"Chlorocardium rodiei"
+],
+[
+"Q909828",
+"Shorea robusta"
+],
+[
+"Q917187",
+"Chamaecyparis obtusa"
+],
+[
+"Q9250007",
+"Tectona"
+],
+[
+"Q926501",
+"Ironwood"
+],
+[
+"Q936498",
+"Abies amabilis"
+],
+[
+"Q955413",
+"Agathis australis"
+],
+[
+"Q956705",
+"Pseudotsuga menziesii var. glauca"
+],
+[
+"Q9578380",
+"Acer nigrum"
+],
+[
+"Q964952",
+"Tupelo (tree)"
+]
+],
+"revid": 1384221094,
+"retrieved": "2026-11-30",
+"url": "https://en.wikipedia.org/w/index.php?title=List+of+woods&oldid=1384221094"
+}
+}

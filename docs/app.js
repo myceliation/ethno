@@ -129,6 +129,7 @@ function applyFilters() {
     else if (est === "early") { if (!x.fh) return false; }
     else if (est === "chem") { if (!x.hc) return false; }
     else if (est === "nutr") { if (!x.hn) return false; }
+    else if (est === "ix") { if (!x.hi) return false; }
     else if (est === "threatened" ? !x.th : est && x.e !== est) return false;
     const t = x.t || {};
     if (tg) {
@@ -553,6 +554,13 @@ function directive(name, arg) {
     const ps = X.places.filter((p) => p.type === arg);
     return ps.length ? `<p class="small">${ps.length} places.</p><ul>${ps.slice(0, 400).map((p) => `<li>${p.url ? `<a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.name)}</a>` : esc(p.name)}${p.formation ? ", " + esc(p.formation) : ""}${p.age ? ", " + esc(p.age) : ""}${p.commodities ? ": " + p.commodities.map(esc).join(", ") : ""}${p.city ? ", " + esc(p.city) : ""}</li>`).join("")}</ul>` : "<p class='small'>No places of this type yet.</p>";
   }
+  if (name === "territories") {
+    const nl = S.meta.native_land;
+    if (!nl) return `<p class="small">Not harvested for ${esc(REGION.name)} yet.</p>`;
+    const grp = (k, h) => { const xs = nl.items.filter((x) => x.kind === k); return xs.length ? `<h4>${h}</h4><ul>${xs.map((x) => `<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a> <span class="small">(about ${Math.max(1, Math.round(x.share * 100))}% of the region)</span></li>`).join("")}</ul>` : ""; };
+    return grp("territory", "Territories") + grp("language", "Languages") + grp("treaty", "Treaties and cessions") +
+      `<p class="small">From Native Land Digital (native-land.ca), retrieved ${esc(nl.retrieved)}. Native Land Digital states that its map is not an authoritative or legal source; boundaries overlap and are disputed. Share is the part of a grid of sample points that falls inside each area. For accurate information, contact the nations themselves.</p>`;
+  }
   if (name === "lenape") {
     const ls = S.entries.filter((x) => x.mo && Object.values(x.mo.e).some((a) => a.includes("Delaware")));
     return `<p class="small">${ls.length} plants.</p><ul>${ls.map((x) => `<li>${entryLine(x)} <span class="small">(${Object.entries(x.mo.e).filter(([, a]) => a.includes("Delaware")).map(([c]) => c).join(", ")})</span></li>`).join("")}</ul>`;
@@ -595,7 +603,8 @@ async function wikiPage(slug) {
       <p class="small">First-hand accounts, museum studies, experiments and modern instructions. Page references are still being extracted.</p>
       <table><tr><th>Source</th><th>Evidence</th><th>Period and place</th></tr>${ms.map((m) => `<tr><td>${esc(m.author)} (${esc(m.year)}). <i>${esc(m.title)}</i></td><td>${esc(m.evidence)}</td><td>${esc(m.period)}; ${esc(m.region)}</td></tr>`).join("")}</table>
       <h3>Museum objects</h3>
-      ${ob ? `<p class="small">${ob.total.toLocaleString()} matching objects in the Smithsonian anthropology collections. A sample:</p><ul>${ob.objects.map((o) => `<li>${o.url ? `<a href="${esc(o.url)}" target="_blank" rel="noopener">${esc(o.title)}</a>` : esc(o.title)}${o.culture ? ", " + esc(o.culture) : ""}${o.date ? ", " + esc(o.date) : ""}${o.place ? " (" + esc(o.place) + ")" : ""}</li>`).join("")}</ul>` : `<p class="small">Not harvested yet. Add a free api.data.gov key in the workbench and run the museum objects step.</p>`}`;
+      ${ob ? `<p class="small">${ob.total.toLocaleString()} matching objects in the Smithsonian anthropology collections. A sample:</p><ul>${ob.objects.map((o) => `<li>${o.url ? `<a href="${esc(o.url)}" target="_blank" rel="noopener">${esc(o.title)}</a>` : esc(o.title)}${o.culture ? ", " + esc(o.culture) : ""}${o.date ? ", " + esc(o.date) : ""}${o.place ? " (" + esc(o.place) + ")" : ""}</li>`).join("")}</ul>` : `<p class="small">Not harvested yet. Add a free api.data.gov key in the workbench and run the museum objects step.</p>`}
+      ${(() => { const od = (S.meta.objects_dpla || {})[f.id]; return od && od.total ? `<p class="small">${od.total.toLocaleString()} matching records in U.S. libraries, archives and museums (DPLA). A sample:</p><ul>${od.objects.slice(0, 15).map((o) => `<li>${o.url ? `<a href="${esc(o.url)}" target="_blank" rel="noopener">${esc(o.title || "Untitled")}</a>` : esc(o.title || "Untitled")}${o.holder ? ", " + esc(o.holder) : ""}${o.date ? ", " + esc(o.date) : ""}${o.place ? " (" + esc(o.place) + ")" : ""}</li>`).join("")}</ul>` : ""; })()}`;
     return;
   }
   if (slug === "forms") {
@@ -773,6 +782,23 @@ function nutrTable(nu, name) {
     ${NU.filter(([k]) => f.some((x) => x[2][k] != null)).map(([k, l, u]) => `<tr><td>${l} (${u})</td>${f.map((x) => `<td>${x[2][k] != null ? fmtN(x[2][k]) : "–"}</td>`).join("")}</tr>`).join("")}</table>
     <p class="small">Source: USDA National Nutrient Database for Standard Reference, Release 28. Values are for the edible part as described in each column heading.</p>`;
 }
+const IX = { eats: "Eats", eatenBy: "Eaten by", preysOn: "Preys on", preyedUponBy: "Preyed on by", parasiteOf: "Parasite of",
+  hasParasite: "Its parasites", endoparasiteOf: "Internal parasite of", hasEndoparasite: "Its internal parasites",
+  ectoparasiteOf: "External parasite of", hasEctoparasite: "Its external parasites", pathogenOf: "Causes disease in",
+  hasPathogen: "Its diseases", pollinates: "Pollinates", pollinatedBy: "Pollinated by", visitsFlowersOf: "Visits flowers of",
+  flowersVisitedBy: "Flowers visited by", hostOf: "Host of", hasHost: "Its hosts", livesOn: "Lives on", hasEpibiont: "Has living on it",
+  livesInsideOf: "Lives inside", hasEndobiont: "Has living inside it", symbiontOf: "Symbiont of", mutualistOf: "Mutualist of",
+  kills: "Kills", killedBy: "Killed by", visits: "Visits", visitedBy: "Visited by", parasitoidOf: "Parasitoid of",
+  hasParasitoid: "Its parasitoids", vectorOf: "Carries", hasVector: "Carried by", commensalistOf: "Commensal with",
+  hasDispersalVector: "Seeds or spores spread by", dispersalVectorOf: "Spreads seeds or spores of", dispersedBy: "Seeds or spores spread by",
+  laysEggsOn: "Lays eggs on", hasEggsLaidOnBy: "Eggs laid on it by" };
+function ixBlock(ix) {
+  const order = Object.keys(IX);
+  const rows = Object.entries(ix).sort((a, b) => (order.indexOf(a[0]) + 99) % 999 - (order.indexOf(b[0]) + 99) % 999);
+  return `<table class="ix">${rows.map(([t, ps]) => `<tr><th>${esc(IX[t] || t.replace(/([A-Z])/g, " $1").toLowerCase())}</th><td>${ps.map(([p, c, id]) =>
+    p === "…" ? `and ${c} more` : id ? `<a href="#e/${id}" title="${esc(p)}">${esc(S.byId.get(String(id))?.c || p)}</a>` : `<i>${esc(p)}</i>`).join(", ")}</td></tr>`).join("")}</table>
+    <p class="small">Source: Global Biotic Interactions (GloBI), which gathers published and observed interaction records. Linked names are in this region's list.</p>`;
+}
 function chemBlock(c) {
   const tot = Object.values(c.pw).reduce((a, b) => a + b, 0) || 1;
   return `<p>${c.n} compounds have been reported from this species in ${c.nrefs} published ${c.nrefs === 1 ? "study" : "studies"}.</p>
@@ -792,12 +818,15 @@ document.addEventListener("click", (ev) => {
   const _ep = entryPage;
   entryPage = function (id) {
     _ep(id);
-    const x = S.byId.get(id); if (!x || !(x.hc || x.hn)) return;
+    const x = S.byId.get(id); if (!x || !(x.hc || x.hn || x.hi || x.hp)) return;
     const host = document.querySelector("#e-season")?.parentElement ? document.querySelector("#e-season") : document.querySelector("#v-entry h2");
     host.insertAdjacentHTML("afterend", `<div id="e-chem"><p class="small">Loading chemistry and nutrients…</p></div>`);
     chem().then((C) => {
       const d = C.by_id[String(id)] || {};
-      $("#e-chem").innerHTML = (d.nu ? `<h3>Nutrients</h3>${nutrTable(d.nu, x.n)}` : "") + (d.ch ? `<h3>Chemistry</h3>${chemBlock(d.ch)}` : "");
+      $("#e-chem").innerHTML = (d.ix ? `<h3>Interactions with other species</h3>${ixBlock(d.ix)}` : "") +
+        (d.nu ? `<h3>Nutrients</h3>${nutrTable(d.nu, x.n)}` : "") + (d.ch ? `<h3>Chemistry</h3>${chemBlock(d.ch)}` : "") +
+        (d.pp ? `<h3>Open-access papers</h3><ul>${d.pp.map(([t, y, doi, link]) => `<li><a href="${esc(link)}" target="_blank" rel="noopener">${esc(t)}</a>${y ? ` (${y})` : ""}</li>`).join("")}</ul>
+          <p class="small">Found through CORE, which indexes papers from university repositories and open-access journals. Search terms: the scientific name with edible, medicinal or ethnobotany. Check each paper; not all are peer-reviewed.</p>` : "");
     }).catch(() => { $("#e-chem").innerHTML = `<p class="small">Chemistry needs the data file, which has not loaded.</p>`; });
   };
 }

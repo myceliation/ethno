@@ -2,14 +2,14 @@
 
 Rewritten by `pipeline/compile.py` on every build. Do not edit by hand.
 
-- Built: 2026-11-29 04:53 UTC
+- Built: 2026-11-30 02:46 UTC
 - Region: Pennsylvania (us-pa)
-- Entries: 23,309 (4,091 with tags)
-- Tags: 18,058 (direct 14,110, Wikidata 2,450, inherited 1,498); 7,055 carry a page reference
+- Entries: 23,309 (4,214 with tags)
+- Tags: 18,997 (direct 14,110, Wikidata 3,243, inherited 1,644); 8,171 carry a page reference
 - Entries with Moerman records: 946
 - Places: 18,209
-- Topic lists: 190
-- Patterns awaiting review: 334
+- Topic lists: 191
+- Patterns awaiting review: 399
 - Rules: 7
 - Sources in registry: 66
 
@@ -57,9 +57,9 @@ Rewritten by `pipeline/compile.py` on every build. Do not edit by hand.
 
 | File | Size |
 |---|---|
-| docs/data/us-pa/chem.json | 3.0 MB |
-| docs/data/us-pa/entries.json | 4.4 MB |
-| docs/data/us-pa/meta.json | 1.2 MB |
+| docs/data/us-pa/chem.json | 8.5 MB |
+| docs/data/us-pa/entries.json | 4.5 MB |
+| docs/data/us-pa/meta.json | 1.4 MB |
 | docs/data/us-pa/places.json | 3.5 MB |
 | docs/data/us-pa/taxa.json | 0.9 MB |
 | docs/data/us-pa/topics.json | 0.2 MB |

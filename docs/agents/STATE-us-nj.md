@@ -2,14 +2,14 @@
 
 Rewritten by `pipeline/compile.py` on every build. Do not edit by hand.
 
-- Built: 2026-11-29 04:53 UTC
+- Built: 2026-11-30 02:46 UTC
 - Region: New Jersey (us-nj)
-- Entries: 18,931 (3,804 with tags)
-- Tags: 16,988 (direct 13,010, Wikidata 2,335, inherited 1,643); 6,651 carry a page reference
+- Entries: 18,931 (3,900 with tags)
+- Tags: 17,811 (direct 13,010, Wikidata 3,043, inherited 1,758); 7,633 carry a page reference
 - Entries with Moerman records: 885
 - Places: 21,482
-- Topic lists: 190
-- Patterns awaiting review: 414
+- Topic lists: 191
+- Patterns awaiting review: 477
 - Rules: 7
 - Sources in registry: 66
 
@@ -64,9 +64,9 @@ Rewritten by `pipeline/compile.py` on every build. Do not edit by hand.
 
 | File | Size |
 |---|---|
-| docs/data/us-nj/chem.json | 2.8 MB |
+| docs/data/us-nj/chem.json | 7.9 MB |
 | docs/data/us-nj/entries.json | 3.8 MB |
-| docs/data/us-nj/meta.json | 1.3 MB |
+| docs/data/us-nj/meta.json | 1.4 MB |
 | docs/data/us-nj/places.json | 5.6 MB |
 | docs/data/us-nj/taxa.json | 0.9 MB |
 | docs/data/us-nj/topics.json | 0.2 MB |

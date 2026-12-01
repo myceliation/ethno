@@ -1,0 +1,78 @@
+{
+ "retrieved": "2026-11-30",
+ "step": 0.25,
+ "items": [
+  {
+   "kind": "language",
+   "name": "Lenape",
+   "url": "https://native-land.ca/maps/languages/delaware",
+   "share": 0.68
+  },
+  {
+   "kind": "language",
+   "name": "Munsee Delaware",
+   "url": "https://native-land.ca/maps/languages/huluniixsuwaakan-munsee",
+   "share": 0.32
+  },
+  {
+   "kind": "language",
+   "name": "Kanienʼkehá꞉ka (Mohawk)",
+   "url": "https://native-land.ca/maps/languages/mohawk-2",
+   "share": 0.15
+  },
+  {
+   "kind": "language",
+   "name": "Nanticoke",
+   "url": "https://native-land.ca/maps/languages/nanticok",
+   "share": 0.05
+  },
+  {
+   "kind": "language",
+   "name": "Wappinger",
+   "url": "https://native-land.ca/maps/languages/wappinger",
+   "share": 0.03
+  },
+  {
+   "kind": "language",
+   "name": "Montauk",
+   "url": "https://native-land.ca/maps/languages/montauk-2",
+   "share": 0.02
+  },
+  {
+   "kind": "territory",
+   "name": "Lenapehoking (Lenni-Lenape)",
+   "url": "https://native-land.ca/maps/territories/lenape",
+   "share": 0.71
+  },
+  {
+   "kind": "territory",
+   "name": "Munsee Lenape",
+   "url": "https://native-land.ca/maps/territories/munsee-lenape",
+   "share": 0.33
+  },
+  {
+   "kind": "territory",
+   "name": "Mohican",
+   "url": "https://native-land.ca/maps/territories/mohican",
+   "share": 0.3
+  },
+  {
+   "kind": "territory",
+   "name": "Susquehannock",
+   "url": "https://native-land.ca/maps/territories/susquehannock",
+   "share": 0.05
+  },
+  {
+   "kind": "territory",
+   "name": "Schaghticoke",
+   "url": "https://native-land.ca/maps/territories/schaghticoke",
+   "share": 0.03
+  },
+  {
+   "kind": "territory",
+   "name": "Wappinger",
+   "url": "https://native-land.ca/maps/territories/wappinger-2",
+   "share": 0.02
+  }
+ ]
+}

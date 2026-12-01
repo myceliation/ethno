@@ -270,6 +270,81 @@ for nm, lid in name2id.items():
 print(sum(1 for v in chem_out.values() if "ch" in v), "with chemistry;",
       sum(1 for v in chem_out.values() if "nu" in v), "with nutrients;", len(comp_idx), "named compounds")
 
+# --- 2g. Wikipedia lists (harvest_wplists.py) -------------------------------
+# Tertiary source: a species on "List of poisonous plants" gets that tag with how='w'
+# (same weight as Wikidata). A genus article on a warning or drug list tags the
+# region's species in that genus with how='i' (inherited group claim).
+qid2lid = {lem["q"]: lid for lid, lem in lemmas.items() if lem.get("q")}
+genus2lids = {}
+for lid, lem in lemmas.items():
+    if isinstance(lid, int) and " " in lem["n"]:
+        genus2lids.setdefault(lem["n"].split()[0], []).append(lid)
+wpl = json.load(open(f"{D}/wplists.json")) if os.path.exists(f"{D}/wplists.json") else {}
+n_wp = 0
+for title, L in wpl.items():
+    for item in L["items"]:
+        q, art = item if isinstance(item, list) else (item, "")
+        if q in qid2lid:
+            tag(lemmas[qid2lid[q]], L["tag"], "wplists", "w", title); n_wp += 1
+        elif L.get("genus") and re.fullmatch(r"[A-Z][a-z]+", art or "") and art in genus2lids:
+            for lid in genus2lids[art]:
+                tag(lemmas[lid], L["tag"], "wplists", "i", title); n_wp += 1
+print(n_wp, "tags from Wikipedia lists")
+
+# --- 2h. interactions (harvest_globi.py) -> chem.json detail -----------------
+globi = json.load(open(f"{D}/globi.json")) if os.path.exists(f"{D}/globi.json") else {}
+# The harvester renamed reverse-side records it knew; finish the job for the rest and merge.
+GINV = {"visits": "visitedBy", "visitedBy": "visits", "hasHost": "hostOf", "hostOf": "hasHost", "eats": "eatenBy", "eatenBy": "eats",
+        "preysOn": "preyedUponBy", "preyedUponBy": "preysOn", "pollinates": "pollinatedBy", "pollinatedBy": "pollinates",
+        "parasiteOf": "hasParasite", "hasParasite": "parasiteOf", "pathogenOf": "hasPathogen", "hasPathogen": "pathogenOf",
+        "visitsFlowersOf": "flowersVisitedBy", "flowersVisitedBy": "visitsFlowersOf", "hasVector": "vectorOf", "vectorOf": "hasVector",
+        "hasDispersalVector": "dispersalVectorOf", "dispersalVectorOf": "hasDispersalVector", "symbiontOf": "symbiontOf",
+        "mutualistOf": "mutualistOf", "commensalistOf": "commensalistOf", "kills": "killedBy", "killedBy": "kills",
+        "ectoparasiteOf": "hasEctoparasite", "hasEctoparasite": "ectoparasiteOf", "endoparasiteOf": "hasEndoparasite",
+        "hasEndoparasite": "endoparasiteOf", "parasitoidOf": "hasParasitoid", "hasParasitoid": "parasitoidOf"}
+def gnorm(rel):
+    out = {}
+    for t, ps in rel.items():
+        if t.endswith(" (reverse)"):
+            t = GINV.get(t[:-10])
+            if not t:
+                continue
+        for p, c in ps.items():
+            out.setdefault(t, {})[p] = out.get(t, {}).get(p, 0) + c
+    return out
+globi = {k: gnorm(v) for k, v in globi.items()}
+n_ix = 0
+for nm, rel in globi.items():
+    if nm not in name2id or not rel:
+        continue
+    lid = name2id[nm]
+    keep = {}
+    for itype, partners in rel.items():
+        top = sorted(partners.items(), key=lambda kv: (-(kv[0] in name2id), -kv[1]))[:15]
+        keep[itype] = [[p, c, name2id.get(p)] for p, c in top] + ([["…", len(partners) - 15, None]] if len(partners) > 15 else [])
+    chem_out.setdefault(str(lid), {})["ix"] = keep
+    lemmas[lid]["hi"] = sum(len(v) for v in rel.values())
+    n_ix += 1
+print(n_ix, "species with interactions")
+
+# BHL title search returns loose matches; keep one only if it shares most of the work's
+# significant title words.
+_bhl = json.load(open(f"{D}/bhl_links.json")) if os.path.exists(f"{D}/bhl_links.json") else {}
+def bhl_match(b):
+    words = lambda t: {w for w in re.findall(r"[a-z]{4,}", (t or "").lower())} - {"with", "from", "their", "which", "plants", "north", "america", "american"}
+    want = words(b.get("title"))
+    keep = [h for h in (_bhl.get(b["id"]) or []) if want and len(want & words(h.get("title"))) >= max(2, int(0.6 * len(want)))]
+    return keep or None
+
+# --- 2i. open-access papers (harvest_core.py) -> chem.json detail ------------
+core = json.load(open(f"{D}/core_papers.json")) if os.path.exists(f"{D}/core_papers.json") else {}
+n_pp = 0
+for nm, rows in core.items():
+    if nm in name2id and rows:
+        chem_out.setdefault(str(name2id[nm]), {})["pp"] = rows
+        lemmas[name2id[nm]]["hp"] = len(rows); n_pp += 1
+print(n_pp, "species with open-access papers")
+
 # --- 3. curated ------------------------------------------------------------
 def apply_row(lem, row, how):
     src = row.get("source", "editor")
@@ -430,6 +505,12 @@ for k, t in [("usgs-mrds", "USGS Mineral Resources Data System"), ("pbdb", "Pale
              ("gbif-grscicoll", "GBIF Registry of Scientific Collections"), ("njdep-lulc", "NJ DEP Land Use/Land Cover, 1995–2015")]:
     srcs[k] = {"id": k, "title": t, "tier": 2}
 srcs["naeb-saved"] = {"id": "naeb-saved", "title": "Native American Ethnobotany Database (BRIT), pages saved by the editor", "tier": 2}
+srcs["wplists"] = {"id": "wplists", "title": "Wikipedia list articles (English)", "url": "https://en.wikipedia.org/wiki/Category:Lists_of_plants", "tier": 3,
+    "note": "Each tag names the list it came from; the exact revisions used are in data/wplists.json."}
+srcs["globi"] = {"id": "globi", "title": "Global Biotic Interactions (GloBI)", "url": "https://www.globalbioticinteractions.org/", "tier": 2,
+    "note": "Poelen JH, Simons JD, Mungall CJ. 2014. Global Biotic Interactions: an open infrastructure to share and analyze species-interaction datasets. Ecological Informatics 24:148-159."}
+srcs["core"] = {"id": "core", "title": "CORE: open-access research papers", "url": "https://core.ac.uk/", "tier": 2}
+srcs["dpla"] = {"id": "dpla", "title": "Digital Public Library of America", "url": "https://dp.la/", "tier": 3}
 srcs["lotus"] = {"id": "lotus", "title": "LOTUS natural products dataset (frozen, union Wikidata, 2026-04-13)", "url": "https://doi.org/10.5281/zenodo.19360665", "tier": 2,
     "note": "Rutz A et al. 2022. The LOTUS initiative for open knowledge management in natural products research. eLife 11:e70780. Each compound–organism record cites a published paper."}
 srcs["usda-sr28"] = {"id": "usda-sr28", "title": "USDA National Nutrient Database for Standard Reference, Release 28 (SR Legacy)", "url": "https://fdc.nal.usda.gov/", "tier": 1}
@@ -439,12 +520,14 @@ json.dump({"by_id": chem_out, "compounds": comp_idx}, open(f"{OUT}/chem.json", "
 json.dump(taxa_out, open(f"{OUT}/taxa.json", "w"), separators=(",", ":"), ensure_ascii=False)
 json.dump({"sources": srcs, "rules": rules, "lookalikes": lookalikes, "patterns": patterns,
            "groups": cur["group_claims"], "propagation": cur["propagation"],
-           "facets": (lambda f: (f["labels"].update(CHEM_LABELS), f)[1])(json.load(open("schema/facets.json"))), "library": lib, "bibliography": [dict(b, bhl=(json.load(open(f"{D}/bhl_links.json")).get(b["id"]) if os.path.exists(f"{D}/bhl_links.json") else None))
+           "facets": (lambda f: (f["labels"].update(CHEM_LABELS), f)[1])(json.load(open("schema/facets.json"))), "library": lib, "bibliography": [dict(b, bhl=bhl_match(b))
                             for b in json.load(open(f"{D}/sources_bibliography.json"))],
            "registry": json.load(open(f"{D}/registry.json")),
            "forms": json.load(open("schema/forms.json")),
            "methods": json.load(open(f"{D}/methods_sources.json")),
            "objects": json.load(open(f"{D}/objects_si.json")) if os.path.exists(f"{D}/objects_si.json") else {},
+           "objects_dpla": json.load(open(f"{D}/objects_dpla.json")) if os.path.exists(f"{D}/objects_dpla.json") else {},
+           "native_land": json.load(open(f"{RD}/nativeland.json")) if os.path.exists(f"{RD}/nativeland.json") else None,
            "regions": json.load(open(f"{D}/regions.json")),
            "region": {k: v for k, v in REG.items() if k != "dir"}},
           open(f"{OUT}/meta.json", "w"), separators=(",", ":"), ensure_ascii=False)

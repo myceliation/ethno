@@ -8,16 +8,23 @@ permissions: { contents: write }
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 340
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: sh pipeline/run_all.sh
-        env: { MINDAT_KEY: "${{ secrets.MINDAT_KEY }}" }
+        # Keys come only from repository secrets (set by push_to_github.bat from tools\keys.json).
+        env:
+          MINDAT_KEY: ${{ secrets.MINDAT_KEY }}
+          SI_KEY: ${{ secrets.SI_KEY }}
+          DPLA_KEY: ${{ secrets.DPLA_KEY }}
+          BHL_KEY: ${{ secrets.BHL_KEY }}
+          CORE_KEY: ${{ secrets.CORE_KEY }}
+          NATIVE_LAND_KEY: ${{ secrets.NATIVE_LAND_KEY }}
       - run: |
           git config user.name "ethno-bot"
           git config user.email "ethno-bot@users.noreply.github.com"
-          git add data docs/data
+          git add data docs/data docs/agents
           git diff --cached --quiet || git commit -m "Monthly data refresh"
           git push
