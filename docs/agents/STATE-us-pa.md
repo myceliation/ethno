@@ -2,12 +2,12 @@
 
 Rewritten by `pipeline/compile.py` on every build. Do not edit by hand.
 
-- Built: 2026-11-30 02:46 UTC
+- Built: 2026-12-02 03:14 UTC
 - Region: Pennsylvania (us-pa)
-- Entries: 23,309 (4,214 with tags)
-- Tags: 18,997 (direct 14,110, Wikidata 3,243, inherited 1,644); 8,171 carry a page reference
-- Entries with Moerman records: 946
-- Places: 18,209
+- Entries: 23,349 (4,210 with tags)
+- Tags: 18,967 (direct 14,080, Wikidata 3,241, inherited 1,646); 8,146 carry a page reference
+- Entries with Moerman records: 944
+- Places: 18,210
 - Topic lists: 191
 - Patterns awaiting review: 399
 - Rules: 7
@@ -17,10 +17,10 @@ Rewritten by `pipeline/compile.py` on every build. Do not edit by hand.
 
 | Kind | Count |
 |---|---|
-| animal | 11,960 |
-| fungus | 5,342 |
-| plant | 5,073 |
-| lichen | 394 |
+| animal | 11,964 |
+| fungus | 5,386 |
+| plant | 5,067 |
+| lichen | 392 |
 | other | 281 |
 | alga | 256 |
 | mineral | 3 |
@@ -37,7 +37,7 @@ Rewritten by `pipeline/compile.py` on every build. Do not edit by hand.
 | archaeological-site | 60 |
 | garden-botanical | 53 |
 | farm | 48 |
-| mill-or-furnace-site | 43 |
+| mill-or-furnace-site | 44 |
 | battlefield | 39 |
 | ghost-town | 31 |
 | collection-herbarium | 30 |
@@ -57,7 +57,7 @@ Rewritten by `pipeline/compile.py` on every build. Do not edit by hand.
 
 | File | Size |
 |---|---|
-| docs/data/us-pa/chem.json | 8.5 MB |
+| docs/data/us-pa/chem.json | 8.8 MB |
 | docs/data/us-pa/entries.json | 4.5 MB |
 | docs/data/us-pa/meta.json | 1.4 MB |
 | docs/data/us-pa/places.json | 3.5 MB |

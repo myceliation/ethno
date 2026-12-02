@@ -2,12 +2,12 @@
 
 Rewritten by `pipeline/compile.py` on every build. Do not edit by hand.
 
-- Built: 2026-11-30 02:46 UTC
+- Built: 2026-12-02 03:14 UTC
 - Region: New Jersey (us-nj)
-- Entries: 18,931 (3,900 with tags)
-- Tags: 17,811 (direct 13,010, Wikidata 3,043, inherited 1,758); 7,633 carry a page reference
-- Entries with Moerman records: 885
-- Places: 21,482
+- Entries: 18,945 (3,900 with tags)
+- Tags: 17,797 (direct 12,999, Wikidata 3,043, inherited 1,755); 7,627 carry a page reference
+- Entries with Moerman records: 884
+- Places: 21,481
 - Topic lists: 191
 - Patterns awaiting review: 477
 - Rules: 7
@@ -17,11 +17,11 @@ Rewritten by `pipeline/compile.py` on every build. Do not edit by hand.
 
 | Kind | Count |
 |---|---|
-| animal | 10,717 |
-| plant | 4,386 |
-| fungus | 2,926 |
+| animal | 10,720 |
+| plant | 4,389 |
+| fungus | 2,933 |
 | other | 295 |
-| lichen | 287 |
+| lichen | 288 |
 | alga | 241 |
 | mineral | 73 |
 | earth-material | 3 |
@@ -49,9 +49,9 @@ Rewritten by `pipeline/compile.py` on every build. Do not edit by hand.
 | archaeological-site | 19 |
 | garden | 12 |
 | collection-herbarium | 10 |
-| collection-institution | 8 |
 | reserve | 8 |
 | public-land | 8 |
+| collection-institution | 7 |
 | shipwreck | 6 |
 | garden-arboretum | 5 |
 | monastery | 4 |
@@ -64,7 +64,7 @@ Rewritten by `pipeline/compile.py` on every build. Do not edit by hand.
 
 | File | Size |
 |---|---|
-| docs/data/us-nj/chem.json | 7.9 MB |
+| docs/data/us-nj/chem.json | 8.2 MB |
 | docs/data/us-nj/entries.json | 3.8 MB |
 | docs/data/us-nj/meta.json | 1.4 MB |
 | docs/data/us-nj/places.json | 5.6 MB |
