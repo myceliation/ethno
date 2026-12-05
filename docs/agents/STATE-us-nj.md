@@ -2,14 +2,14 @@
 
 Rewritten by `pipeline/compile.py` on every build. Do not edit by hand.
 
-- Built: 2026-11-30 02:46 UTC
+- Built: 2026-12-05 13:04 UTC
 - Region: New Jersey (us-nj)
-- Entries: 18,931 (3,900 with tags)
-- Tags: 17,811 (direct 13,010, Wikidata 3,043, inherited 1,758); 7,633 carry a page reference
-- Entries with Moerman records: 885
+- Entries: 18,947 (4,021 with tags)
+- Tags: 17,996 (direct 13,198, Wikidata 3,045, inherited 1,753); 7,710 carry a page reference
+- Entries with Moerman records: 916
 - Places: 21,482
-- Topic lists: 191
-- Patterns awaiting review: 477
+- Topic lists: 193
+- Patterns awaiting review: 499
 - Rules: 7
 - Sources in registry: 66
 
@@ -17,11 +17,11 @@ Rewritten by `pipeline/compile.py` on every build. Do not edit by hand.
 
 | Kind | Count |
 |---|---|
-| animal | 10,717 |
-| plant | 4,386 |
-| fungus | 2,926 |
+| animal | 10,723 |
+| plant | 4,390 |
+| fungus | 2,931 |
 | other | 295 |
-| lichen | 287 |
+| lichen | 288 |
 | alga | 241 |
 | mineral | 73 |
 | earth-material | 3 |
@@ -65,7 +65,7 @@ Rewritten by `pipeline/compile.py` on every build. Do not edit by hand.
 | File | Size |
 |---|---|
 | docs/data/us-nj/chem.json | 7.9 MB |
-| docs/data/us-nj/entries.json | 3.8 MB |
+| docs/data/us-nj/entries.json | 3.9 MB |
 | docs/data/us-nj/meta.json | 1.4 MB |
 | docs/data/us-nj/places.json | 5.6 MB |
 | docs/data/us-nj/taxa.json | 0.9 MB |

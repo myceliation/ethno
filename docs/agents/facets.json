@@ -130,7 +130,8 @@
     "bone-tool",
     "antler",
     "shell",
-    "feather"
+    "feather",
+    "fur"
    ],
    "lithic": [
     "knapping",
@@ -156,7 +157,8 @@
     "jewelry",
     "decoration",
     "musical-instrument"
-   ]
+   ],
+   "bait": []
   },
   "medicine-ethnographic": {
    "respiratory": [],
@@ -678,7 +680,9 @@
   "use/form/hide-butchery/butchery": "Butchery",
   "use/form/cultivation/digging-stick-hoe": "Digging stick or hoe",
   "use/form/cultivation/storage": "Storage pit or granary",
-  "chem": "Chemistry (compound classes found)"
+  "chem": "Chemistry (compound classes found)",
+  "use/material/hide-bone-sinew/fur": "Fur and pelts",
+  "use/material/bait": "Fishing bait"
  },
  "chem": {
   "_about": "Natural-product pathway and class (NPClassifier), from LOTUS. Shows what has been found in the organism, not that it is safe, active or present in useful amounts."

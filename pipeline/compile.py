@@ -25,6 +25,16 @@ wd = json.load(open(f"{RD}/wikidata.json"))
 anc = json.load(open(f"{D}/ancestors.json"))
 cur = json.load(open(f"{D}/curated_nj.json"))
 lib = json.load(open(f"{D}/sources_library.json"))
+# Legal-harvest layer (hunting, trapping and fishing regulations), New Jersey only. See data/regs_nj.json.
+if REG["id"] == "us-nj" and os.path.exists(f"{D}/regs_nj.json"):
+    regs = json.load(open(f"{D}/regs_nj.json", encoding="utf-8"))
+    cur["sources"] += regs["sources"]
+    for r in regs["taxa"]:
+        for i, (nt, sid) in enumerate(zip(r["notes"], r["regs"])):
+            row = {"name": r["name"], "source": sid, "note": nt}
+            if i == 0:
+                row.update(uses=r["uses"], cites=r.get("cites", []))
+            cur["taxa"].append(row)
 
 WD_USE = {
     "medicinal plant": "use/medicine-ethnographic", "medication": "use/medicine-ethnographic",

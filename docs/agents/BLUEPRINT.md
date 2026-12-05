@@ -61,6 +61,7 @@ harvest_*.py ──► data/regions/<id>/*.json ──► compile.py <id> ──
 | `pipeline/polite.py` | Shared fetcher: honest User-Agent, robots.txt and Content-Signal checks, one request per second per host. `ETHNO_IGNORE_ROBOTS=1` is the editor's own switch. |
 | `pipeline/compile.py` | Merges everything into `docs/data/` and writes `docs/agents/STATE.md`. |
 | `data/curated_nj.json` | Hand-curated layer: sources, species rows with page citations, group claims, materials, rules with exceptions, propagation sources. |
+| `data/regs_nj.json` | Legal-harvest layer for New Jersey: animals the 2026 hunting, trapping and fishing digests let people take (136 taxa, 14 regulation pages, tier 2). Each row quotes the regulation in a note. Tags: `use/food/protein` only where the rule names consumption or a game/food fish or shellfish; `use/material/hide-bone-sinew/fur` for furbearer trapping seasons; `use/material/bait` for listed baitfish. Bullfrog food use cites FAO's cultured-species sheet. Species list extracted by DeepSeek, quotes checked against the saved page text; compile.py appends it to the curated rows. |
 | `data/registry.json` | Every source used or planned, with access type and status. |
 | `data/methods_sources.json` | Sources that describe how forms were made and used, with evidence type and period. |
 | `data/regions.json` | Region definitions (iNat place, bounding box, GBIF and Wikidata names). |

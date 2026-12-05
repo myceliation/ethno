@@ -79,7 +79,7 @@ function tagHtml(path, v) {
   const how = v[1];
   const hz = path.startsWith("hazard/");
   const title = { d: "Curated", w: "Wikidata", i: "Inherited from group" }[how] + ` · tier ${SRC_TIER(v[0])}` + (v[2] ? ` · ${(S.meta.sources[v[0]] || {}).title || v[0]}, ${v[2]}` : "");
-  return `<span class="tag ${hz ? "hz" : ""} ${how === "i" ? "i" : ""}" title="${esc(title)}">${esc(label(path))}</span>`;
+  return `<a href="#t/${encodeURIComponent(path)}" class="tag ${hz ? "hz" : ""} ${how === "i" ? "i" : ""}" title="${esc(title)}. Tap to list everything with this tag.">${esc(label(path))}</a>`;
 }
 function entryLine(x) {
   const tags = Object.entries(x.t || {}).filter(([p]) => p.startsWith("use/") || p.startsWith("hazard/")).slice(0, 5).map(([p, v]) => tagHtml(p, v)).join("");
@@ -198,6 +198,7 @@ function entryPage(id) {
     <p class="small">${esc(x.k)}${x.e ? ` · ${x.e} in ${esc(REGION.name)} (iNaturalist)` : ""}${x.th ? ' · <span class="warn">threatened</span>' : ""}${x.o ? ` · ${x.o.toLocaleString()} observations in ${esc(REGION.name)}` : ""}${x.where ? " · " + esc(x.where) : ""}</p>
     ${x.st ? `<p>Status: range <b>${esc(x.st[0] || "?")}</b>, behavior <b>${esc(x.st[1] || "?")}</b>.</p>` : ""}
     ${rows ? `<table>${rows}</table>` : "<p class='small'>No tags yet.</p>"}
+    ${tagKey()}
     ${(x.notes || []).map((n) => `<blockquote>${esc(n[0])} <span class="small">(${{ d: "curated", i: "inherited", w: "Wikidata" }[n[2]]})</span></blockquote>`).join("")}
     ${x.cmp ? `<p>Notable compounds recorded (Wikidata): ${x.cmp.map(esc).join(", ")}${x.nc > x.cmp.length ? `; ${x.nc} compounds recorded in all` : ""}.</p>` : x.nc ? `<p class="small">${x.nc} chemical compounds recorded on Wikidata.</p>` : ""}
     ${x.mo ? `<h3>Recorded Native American uses</h3>
@@ -216,10 +217,37 @@ function entryPage(id) {
       <li><a href="#" id="e-map">Show on map</a></li>` : ""}
       ${x.q ? `<li><a href="https://www.wikidata.org/wiki/${x.q}" target="_blank" rel="noopener">Wikidata ${x.q}</a></li>` : ""}
       <li><a href="https://www.inaturalist.org/observations/upload" target="_blank" rel="noopener">Submit your own observation to iNaturalist</a></li>
+      ${moreLinks(x)}
     </ul>
     <p>Lists: ${inList.length ? inList.map(esc).join(", ") : "none"} · <a href="#" id="e-add">Add to a list</a></p>`;
   if (num) $("#e-map").onclick = (ev) => { ev.preventDefault(); setMapSet([x], x.c || x.n); location.hash = "#map"; };
   $("#e-add").onclick = (ev) => { ev.preventDefault(); saveListUI([id], true); };
+}
+
+/* ---------- key, scale and outside lookups (critique 4 Dec 2026) ---------- */
+function tagKey() {
+  const all = [...$("#f-tag").options].map((o) => o.value).filter(Boolean);
+  const byTop = {}; for (const t of all) { const top = t.split("/").slice(0, 2).join("/"); (byTop[top] = byTop[top] || []).push(t); }
+  const tiers = [...new Set(Object.values(S.meta.sources || {}).map((s) => s.tier))].sort();
+  return `<details class="key"><summary>Key: what the tags mean, how sure they are, and every tag</summary>
+    <p><span class="tag">Curated</span> solid border: taken from a named book or study.
+    <span class="tag i">Inherited</span> dashed: recorded for the genus or family, not this species.
+    <span class="tag hz">Hazard</span> red: can harm you. Tap any tag to list every entry that has it.</p>
+    <p><b>Source tiers</b> (shown when you hover or long-press a tag): 1 is a primary scholarly source (field study, ethnography, monograph); 2 a reference work; 3 a database such as Wikidata; 4 a general site; 5 not yet rated. Lower is more trustworthy.${tiers.length ? ` This region uses tiers ${tiers.join(", ")}.` : ""}</p>
+    <p><b>Every tag</b> (${all.length}):</p>
+    ${Object.entries(byTop).map(([top, ts]) => `<details><summary>${esc(label(top))} (${ts.length})</summary><p>${ts.map((t) => `<a class="tag ${t.startsWith("hazard/") ? "hz" : ""}" href="#t/${encodeURIComponent(t)}">${esc(label(t))}</a>`).join(" ")}</p></details>`).join("")}
+  </details>`;
+}
+function moreLinks(x) {
+  const n = encodeURIComponent(x.n), c = encodeURIComponent(x.c || x.n), t = Object.keys(x.t || {}).join(" ");
+  const L = [[`https://en.wikipedia.org/wiki/Special:Search?search=${n}`, "Wikipedia"],
+    [`https://www.globalbioticinteractions.org/?sourceTaxon=${n}`, "Every recorded interaction (GloBI)"],
+    [`https://scholar.google.com/scholar?q=%22${n}%22+ethnobotany+OR+traditional+use`, "Studies of its uses (Google Scholar)"],
+    [`https://pfaf.org/user/Plant.aspx?LatinName=${n}`, "Plants for a Future (if it is a plant)"]];
+  if (/food|edible|culinary/.test(t)) L.push([`https://www.google.com/search?q=${c}+foraging+recipe`, "Recipes"]);
+  if (/psycho|ritual|ceremon|smok|halluc|intox|stimul|sedat|narcot/.test(t) || x.mo && /Psychological|Hallucinogen|Narcotic|Stimulant|Ceremonial/.test(JSON.stringify(x.mo.u)))
+    L.push([`https://psychonautwiki.org/w/index.php?search=${n}`, "PsychonautWiki"], [`https://www.erowid.org/search.php?q=${n}`, "Erowid (trip and effect reports)"]);
+  return L.map(([u, l]) => `<li><a href="${u}" target="_blank" rel="noopener">${esc(l)}</a></li>`).join("");
 }
 
 /* ---------- lists ---------- */
@@ -424,6 +452,10 @@ function route() {
   document.querySelectorAll("nav a").forEach((a) => a.classList.toggle("on", a.getAttribute("href") === "#" + view));
   if (view === "e") { entryPage(arg); $("#v-entry").classList.add("on"); window.scrollTo(0, 0); return; }
   if (view === "g") { S.group = Number(arg); location.hash = "#browse"; return; }
+  if (view === "t") { // tag link: pick the tag (or its nearest listed parent) in the browse filter
+    let tg = decodeURIComponent(h.slice(2)); const opts = [...$("#f-tag").options].map((o) => o.value);
+    while (tg && !opts.includes(tg)) tg = tg.split("/").slice(0, -1).join("/");
+    S.group = null; $("#q").value = ""; $("#f-kind").value = ""; $("#f-tag").value = tg || ""; location.hash = "#browse"; return; }
   const el = $("#v-" + view) || $("#v-browse");
   el.classList.add("on");
   if (view === "browse" || !$("#v-" + view)) applyFilters();
@@ -796,7 +828,7 @@ function ixBlock(ix) {
   const order = Object.keys(IX);
   const rows = Object.entries(ix).sort((a, b) => (order.indexOf(a[0]) + 99) % 999 - (order.indexOf(b[0]) + 99) % 999);
   return `<table class="ix">${rows.map(([t, ps]) => `<tr><th>${esc(IX[t] || t.replace(/([A-Z])/g, " $1").toLowerCase())}</th><td>${ps.map(([p, c, id]) =>
-    p === "…" ? `and ${c} more` : id ? `<a href="#e/${id}" title="${esc(p)}">${esc(S.byId.get(String(id))?.c || p)}</a>` : `<i>${esc(p)}</i>`).join(", ")}</td></tr>`).join("")}</table>
+    p === "…" ? `<a href="https://www.globalbioticinteractions.org/?sourceTaxon=${encodeURIComponent(S.ixName || "")}&interactionType=${t}" target="_blank" rel="noopener">and ${c} more (open the full list)</a>` : id ? `<a href="#e/${id}" title="${esc(p)}">${esc(S.byId.get(String(id))?.c || p)}</a>` : `<i>${esc(p)}</i>`).join(", ")}</td></tr>`).join("")}</table>
     <p class="small">Source: Global Biotic Interactions (GloBI), which gathers published and observed interaction records. Linked names are in this region's list.</p>`;
 }
 function chemBlock(c) {
@@ -822,7 +854,7 @@ document.addEventListener("click", (ev) => {
     const host = document.querySelector("#e-season")?.parentElement ? document.querySelector("#e-season") : document.querySelector("#v-entry h2");
     host.insertAdjacentHTML("afterend", `<div id="e-chem"><p class="small">Loading chemistry and nutrients…</p></div>`);
     chem().then((C) => {
-      const d = C.by_id[String(id)] || {};
+      const d = C.by_id[String(id)] || {}; S.ixName = x.n;
       $("#e-chem").innerHTML = (d.ix ? `<h3>Interactions with other species</h3>${ixBlock(d.ix)}` : "") +
         (d.nu ? `<h3>Nutrients</h3>${nutrTable(d.nu, x.n)}` : "") + (d.ch ? `<h3>Chemistry</h3>${chemBlock(d.ch)}` : "") +
         (d.pp ? `<h3>Open-access papers</h3><ul>${d.pp.map(([t, y, doi, link]) => `<li><a href="${esc(link)}" target="_blank" rel="noopener">${esc(t)}</a>${y ? ` (${y})` : ""}</li>`).join("")}</ul>

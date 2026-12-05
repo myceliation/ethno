@@ -1,0 +1,1860 @@
+{
+ "_about": "Animals that New Jersey law lets people hunt, trap, fish or take as bait (2026 digests). Built from the regulation pages by pipeline step regs; each claim quotes the regulation. Legal take is recorded as a note; a food or fur tag is added only where the regulation itself names consumption, a game or food fish, shellfish, or a furbearer season.",
+ "sources": [
+  {
+   "id": "fao-casip-bullfrog",
+   "title": "Cultured Aquatic Species Information Programme: Aquarana (Rana) catesbeiana",
+   "author": "FAO Fisheries and Aquaculture Division",
+   "year": 2005,
+   "url": "https://www.fao.org/fishery/en/culturedspecies/rana_catesbeiana/en",
+   "tier": 2
+  },
+  {
+   "id": "njdfw-baitfish",
+   "title": "New Jersey Fish & Wildlife regulations digest 2026: Freshwater: Baitfish, Turtle and Frog Regulations",
+   "author": "New Jersey Division of Fish & Wildlife (via eRegulations)",
+   "year": 2026,
+   "url": "https://www.eregulations.com/newjersey/fishing/freshwater/baitfish",
+   "tier": 2
+  },
+  {
+   "id": "njdfw-bear-hunting-regulations",
+   "title": "New Jersey Fish & Wildlife regulations digest 2026: Bear Hunting Regulations",
+   "author": "New Jersey Division of Fish & Wildlife (via eRegulations)",
+   "year": 2026,
+   "url": "https://www.eregulations.com/newjersey/hunting/bear-hunting-regulations",
+   "tier": 2
+  },
+  {
+   "id": "njdfw-deer-hunting-regulations",
+   "title": "New Jersey Fish & Wildlife regulations digest 2026: Deer Hunting Regulations",
+   "author": "New Jersey Division of Fish & Wildlife (via eRegulations)",
+   "year": 2026,
+   "url": "https://www.eregulations.com/newjersey/hunting/deer-hunting-regulations",
+   "tier": 2
+  },
+  {
+   "id": "njdfw-finfish-regulations",
+   "title": "New Jersey Fish & Wildlife regulations digest 2026: Marine: Finfish Regulations",
+   "author": "New Jersey Division of Fish & Wildlife (via eRegulations)",
+   "year": 2026,
+   "url": "https://www.eregulations.com/newjersey/fishing/saltwater/finfish-regulations",
+   "tier": 2
+  },
+  {
+   "id": "njdfw-migratory-bird-regulations",
+   "title": "New Jersey Fish & Wildlife regulations digest 2026: Migratory Bird Regulations",
+   "author": "New Jersey Division of Fish & Wildlife (via eRegulations)",
+   "year": 2026,
+   "url": "https://www.eregulations.com/newjersey/hunting/migratory-bird-regulations",
+   "tier": 2
+  },
+  {
+   "id": "njdfw-mollusks-crustaceans",
+   "title": "New Jersey Fish & Wildlife regulations digest 2026: Marine: Mollusks and Crustaceans",
+   "author": "New Jersey Division of Fish & Wildlife (via eRegulations)",
+   "year": 2026,
+   "url": "https://www.eregulations.com/newjersey/fishing/saltwater/mollusks-crustaceans",
+   "tier": 2
+  },
+  {
+   "id": "njdfw-sharks",
+   "title": "New Jersey Fish & Wildlife regulations digest 2026: Marine: Sharks",
+   "author": "New Jersey Division of Fish & Wildlife (via eRegulations)",
+   "year": 2026,
+   "url": "https://www.eregulations.com/newjersey/fishing/saltwater/sharks",
+   "tier": 2
+  },
+  {
+   "id": "njdfw-size-season-creel-limits",
+   "title": "New Jersey Fish & Wildlife regulations digest 2026: Freshwater: Size, Season and Creel Limits",
+   "author": "New Jersey Division of Fish & Wildlife (via eRegulations)",
+   "year": 2026,
+   "url": "https://www.eregulations.com/newjersey/fishing/freshwater/size-season-creel-limits",
+   "tier": 2
+  },
+  {
+   "id": "njdfw-small-game-hunting",
+   "title": "New Jersey Fish & Wildlife regulations digest 2026: Small Game Hunting",
+   "author": "New Jersey Division of Fish & Wildlife (via eRegulations)",
+   "year": 2026,
+   "url": "https://www.eregulations.com/newjersey/hunting/small-game-hunting",
+   "tier": 2
+  },
+  {
+   "id": "njdfw-state-size-possession-limits",
+   "title": "New Jersey Fish & Wildlife regulations digest 2026: Marine: State Size and Possession Limits",
+   "author": "New Jersey Division of Fish & Wildlife (via eRegulations)",
+   "year": 2026,
+   "url": "https://www.eregulations.com/newjersey/fishing/saltwater/state-size-possession-limits",
+   "tier": 2
+  },
+  {
+   "id": "njdfw-trapping-regulations",
+   "title": "New Jersey Fish & Wildlife regulations digest 2026: Trapping Regulations",
+   "author": "New Jersey Division of Fish & Wildlife (via eRegulations)",
+   "year": 2026,
+   "url": "https://www.eregulations.com/newjersey/hunting/trapping-regulations",
+   "tier": 2
+  },
+  {
+   "id": "njdfw-turkey-hunting",
+   "title": "New Jersey Fish & Wildlife regulations digest 2026: Turkey Hunting",
+   "author": "New Jersey Division of Fish & Wildlife (via eRegulations)",
+   "year": 2026,
+   "url": "https://www.eregulations.com/newjersey/hunting/turkey-hunting",
+   "tier": 2
+  },
+  {
+   "id": "njdfw-upland-game-birds",
+   "title": "New Jersey Fish & Wildlife regulations digest 2026: Upland Game Birds",
+   "author": "New Jersey Division of Fish & Wildlife (via eRegulations)",
+   "year": 2026,
+   "url": "https://www.eregulations.com/newjersey/hunting/upland-game-birds",
+   "tier": 2
+  }
+ ],
+ "taxa": [
+  {
+   "name": "Aix sponsa",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-migratory-bird-regulations",
+   "notes": [
+    "Legal to take in New Jersey (hunted) under state rules; season and limits apply. Regulation text: “Wood duck - 3”"
+   ],
+   "regs": [
+    "njdfw-migratory-bird-regulations"
+   ]
+  },
+  {
+   "name": "Alectoris chukar",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-upland-game-birds",
+   "notes": [
+    "Legal to take in New Jersey (hunted) under state rules; season and limits apply. Regulation text: “7 partridge, 2 pheasant”"
+   ],
+   "regs": [
+    "njdfw-upland-game-birds"
+   ]
+  },
+  {
+   "name": "Alopias vulpinus",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-sharks",
+   "notes": [
+    "Legal to take in New Jersey (fished) under state rules; season and limits apply. Regulation text: “Pelagic Shark —blue, porbeagle, and common thresher”"
+   ],
+   "regs": [
+    "njdfw-sharks"
+   ]
+  },
+  {
+   "name": "Alosa sapidissima",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-size-season-creel-limits",
+   "notes": [
+    "Legal to take in New Jersey (fished) under state rules; season and limits apply. Regulation text: “Delaware River Mainstem — 2”"
+   ],
+   "regs": [
+    "njdfw-size-season-creel-limits"
+   ]
+  },
+  {
+   "name": "Ambloplites rupestris",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-size-season-creel-limits",
+   "notes": [
+    "Legal to take in New Jersey (fished) under state rules; season and limits apply. Regulation text: “Open year-round Statewide No minimum size”"
+   ],
+   "regs": [
+    "njdfw-size-season-creel-limits"
+   ]
+  },
+  {
+   "name": "Ameiurus catus",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-size-season-creel-limits",
+   "notes": [
+    "Legal to take in New Jersey (fished) under state rules; season and limits apply. Regulation text: “Open year-round Statewide No minimum size”"
+   ],
+   "regs": [
+    "njdfw-size-season-creel-limits"
+   ]
+  },
+  {
+   "name": "Ameiurus natalis",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-size-season-creel-limits",
+   "notes": [
+    "Legal to take in New Jersey (fished) under state rules; season and limits apply. Regulation text: “Open year-round Statewide No minimum size”"
+   ],
+   "regs": [
+    "njdfw-size-season-creel-limits"
+   ]
+  },
+  {
+   "name": "Ameiurus nebulosus",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-size-season-creel-limits",
+   "notes": [
+    "Legal to take in New Jersey (fished) under state rules; season and limits apply. Regulation text: “Open year-round Statewide No minimum size”"
+   ],
+   "regs": [
+    "njdfw-size-season-creel-limits"
+   ]
+  },
+  {
+   "name": "Amia ocellicauda",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-size-season-creel-limits",
+   "notes": [
+    "Legal to take in New Jersey (fished) under state rules; season and limits apply. Regulation text: “Open year-round Statewide No minimum size”"
+   ],
+   "regs": [
+    "njdfw-size-season-creel-limits"
+   ]
+  },
+  {
+   "name": "Anas acuta",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-migratory-bird-regulations",
+   "notes": [
+    "Legal to take in New Jersey (hunted) under state rules; season and limits apply. Regulation text: “Pintail - 3”"
+   ],
+   "regs": [
+    "njdfw-migratory-bird-regulations"
+   ]
+  },
+  {
+   "name": "Anas crecca",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-migratory-bird-regulations",
+   "notes": [
+    "Legal to take in New Jersey (hunted) under state rules; season and limits apply. Regulation text: “Green-winged teal - 6”"
+   ],
+   "regs": [
+    "njdfw-migratory-bird-regulations"
+   ]
+  },
+  {
+   "name": "Anas platyrhynchos",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-migratory-bird-regulations",
+   "notes": [
+    "Legal to take in New Jersey (hunted) under state rules; season and limits apply. Regulation text: “Mallard - 4 (including no more than 2 hens)”"
+   ],
+   "regs": [
+    "njdfw-migratory-bird-regulations"
+   ]
+  },
+  {
+   "name": "Anas rubripes",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-migratory-bird-regulations",
+   "notes": [
+    "Legal to take in New Jersey (hunted) under state rules; season and limits apply. Regulation text: “Black duck - 2”"
+   ],
+   "regs": [
+    "njdfw-migratory-bird-regulations"
+   ]
+  },
+  {
+   "name": "Anguilla rostrata",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-size-season-creel-limits",
+   "notes": [
+    "Legal to take in New Jersey (fished) under state rules; season and limits apply. Regulation text: “Exception American Eel: 9 inch minimum size”"
+   ],
+   "regs": [
+    "njdfw-size-season-creel-limits"
+   ]
+  },
+  {
+   "name": "Anser albifrons",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-migratory-bird-regulations",
+   "notes": [
+    "Legal to take in New Jersey (hunted) under state rules; season and limits apply. Regulation text: “Singly or in aggregate to include Cackling and White-fronted Goose”"
+   ],
+   "regs": [
+    "njdfw-migratory-bird-regulations"
+   ]
+  },
+  {
+   "name": "Anser caerulescens",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-migratory-bird-regulations",
+   "notes": [
+    "Legal to take in New Jersey (hunted) under state rules; season and limits apply. Regulation text: “Light Geese - Regular Season Nov. 7–Mar. 8 25, singly or in aggregate”"
+   ],
+   "regs": [
+    "njdfw-migratory-bird-regulations"
+   ]
+  },
+  {
+   "name": "Anser rossii",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-migratory-bird-regulations",
+   "notes": [
+    "Legal to take in New Jersey (hunted) under state rules; season and limits apply. Regulation text: “Light Geese - Regular Season Nov. 7–Mar. 8 25, singly or in aggregate”"
+   ],
+   "regs": [
+    "njdfw-migratory-bird-regulations"
+   ]
+  },
+  {
+   "name": "Aplodinotus grunniens",
+   "uses": [],
+   "source": "njdfw-size-season-creel-limits",
+   "notes": [
+    "Legal to take in New Jersey (fished) under state rules; season and limits apply. Regulation text: “Anglers MUST destroy these species if encountered while fishing”"
+   ],
+   "regs": [
+    "njdfw-size-season-creel-limits"
+   ]
+  },
+  {
+   "name": "Argopecten irradians",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-mollusks-crustaceans",
+   "notes": [
+    "Legal to take in New Jersey (harvested) under state rules; season and limits apply. Regulation text: “hard and soft clams, oysters, surf clams, bay scallops and mussels”"
+   ],
+   "regs": [
+    "njdfw-mollusks-crustaceans"
+   ]
+  },
+  {
+   "name": "Aythya affinis",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-migratory-bird-regulations",
+   "notes": [
+    "Legal to take in New Jersey (hunted) under state rules; season and limits apply. Regulation text: “Scaup Oct. 10–Oct. 17 Nov. 14–Dec. 22 1”"
+   ],
+   "regs": [
+    "njdfw-migratory-bird-regulations"
+   ]
+  },
+  {
+   "name": "Aythya americana",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-migratory-bird-regulations",
+   "notes": [
+    "Legal to take in New Jersey (hunted) under state rules; season and limits apply. Regulation text: “Redhead - 2”"
+   ],
+   "regs": [
+    "njdfw-migratory-bird-regulations"
+   ]
+  },
+  {
+   "name": "Aythya collaris",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-migratory-bird-regulations",
+   "notes": [
+    "Legal to take in New Jersey (hunted) under state rules; season and limits apply. Regulation text: “Ring-necked duck - 6”"
+   ],
+   "regs": [
+    "njdfw-migratory-bird-regulations"
+   ]
+  },
+  {
+   "name": "Aythya marila",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-migratory-bird-regulations",
+   "notes": [
+    "Legal to take in New Jersey (hunted) under state rules; season and limits apply. Regulation text: “Scaup Oct. 10–Oct. 17 Nov. 14–Dec. 22 1”"
+   ],
+   "regs": [
+    "njdfw-migratory-bird-regulations"
+   ]
+  },
+  {
+   "name": "Aythya valisineria",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-migratory-bird-regulations",
+   "notes": [
+    "Legal to take in New Jersey (hunted) under state rules; season and limits apply. Regulation text: “Canvasback - 2”"
+   ],
+   "regs": [
+    "njdfw-migratory-bird-regulations"
+   ]
+  },
+  {
+   "name": "Branta bernicla",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-migratory-bird-regulations",
+   "notes": [
+    "Legal to take in New Jersey (hunted) under state rules; season and limits apply. Regulation text: “Brant Nov. 21–Nov. 28 Dec. 12–Jan. 7 1”"
+   ],
+   "regs": [
+    "njdfw-migratory-bird-regulations"
+   ]
+  },
+  {
+   "name": "Branta canadensis",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-migratory-bird-regulations",
+   "notes": [
+    "Legal to take in New Jersey (hunted) under state rules; season and limits apply. Regulation text: “Canada Geese (September Season) Sept. 1–Sept. 30 15”"
+   ],
+   "regs": [
+    "njdfw-migratory-bird-regulations"
+   ]
+  },
+  {
+   "name": "Branta hutchinsii",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-migratory-bird-regulations",
+   "notes": [
+    "Legal to take in New Jersey (hunted) under state rules; season and limits apply. Regulation text: “Singly or in aggregate to include Cackling and White-fronted Goose”"
+   ],
+   "regs": [
+    "njdfw-migratory-bird-regulations"
+   ]
+  },
+  {
+   "name": "Bucephala albeola",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-migratory-bird-regulations",
+   "notes": [
+    "Legal to take in New Jersey (hunted) under state rules; season and limits apply. Regulation text: “Bufflehead - 6”"
+   ],
+   "regs": [
+    "njdfw-migratory-bird-regulations"
+   ]
+  },
+  {
+   "name": "Bucephala clangula",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-migratory-bird-regulations",
+   "notes": [
+    "Legal to take in New Jersey (hunted) under state rules; season and limits apply. Regulation text: “Goldeneye - 6”"
+   ],
+   "regs": [
+    "njdfw-migratory-bird-regulations"
+   ]
+  },
+  {
+   "name": "Callinectes sapidus",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-mollusks-crustaceans",
+   "notes": [
+    "Legal to take in New Jersey (harvested) under state rules; season and limits apply. Regulation text: “no more than one bushel of crabs per day per person”"
+   ],
+   "regs": [
+    "njdfw-mollusks-crustaceans"
+   ]
+  },
+  {
+   "name": "Canis latrans",
+   "uses": [],
+   "source": "njdfw-small-game-hunting",
+   "notes": [
+    "Legal to take in New Jersey (hunted) under state rules; season and limits apply. Regulation text: “No daily or seasonal bag limit”"
+   ],
+   "regs": [
+    "njdfw-small-game-hunting"
+   ]
+  },
+  {
+   "name": "Carcharhinus brevipinna",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-sharks",
+   "notes": [
+    "Legal to take in New Jersey (fished) under state rules; season and limits apply. Regulation text: “All other retainable sharks: 54\"”"
+   ],
+   "regs": [
+    "njdfw-sharks"
+   ]
+  },
+  {
+   "name": "Carcharhinus leucas",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-sharks",
+   "notes": [
+    "Legal to take in New Jersey (fished) under state rules; season and limits apply. Regulation text: “All other retainable sharks: 54\"”"
+   ],
+   "regs": [
+    "njdfw-sharks"
+   ]
+  },
+  {
+   "name": "Carcharhinus limbatus",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-sharks",
+   "notes": [
+    "Legal to take in New Jersey (fished) under state rules; season and limits apply. Regulation text: “All other retainable sharks: 54\"”"
+   ],
+   "regs": [
+    "njdfw-sharks"
+   ]
+  },
+  {
+   "name": "Castor canadensis",
+   "uses": [
+    "material/hide-bone-sinew/fur"
+   ],
+   "source": "njdfw-trapping-regulations",
+   "notes": [
+    "Legal to take in New Jersey (trapped for fur) under state rules; season and limits apply. Regulation text: “Dec. 15, 2026–Mar. 15, 2027 in zones 1–30 10 per Permit”"
+   ],
+   "regs": [
+    "njdfw-trapping-regulations"
+   ]
+  },
+  {
+   "name": "Catostomus commersonii",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-size-season-creel-limits",
+   "notes": [
+    "Legal to take in New Jersey (fished) under state rules; season and limits apply. Regulation text: “Open year-round Statewide No minimum size”"
+   ],
+   "regs": [
+    "njdfw-size-season-creel-limits"
+   ]
+  },
+  {
+   "name": "Centropristis striata",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-state-size-possession-limits",
+   "notes": [
+    "Legal to take in New Jersey (fished) under state rules; season and limits apply. Regulation text: “May 15–June 21 12.5\" 10”"
+   ],
+   "regs": [
+    "njdfw-state-size-possession-limits"
+   ]
+  },
+  {
+   "name": "Channa argus",
+   "uses": [],
+   "source": "njdfw-size-season-creel-limits",
+   "notes": [
+    "Legal to take in New Jersey (fished) under state rules; season and limits apply. Regulation text: “Anglers MUST destroy these species if encountered while fishing”"
+   ],
+   "regs": [
+    "njdfw-size-season-creel-limits"
+   ]
+  },
+  {
+   "name": "Chelydra serpentina",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-baitfish",
+   "notes": [
+    "Legal to take in New Jersey with a fishing license; season and daily limits apply. Regulation text: anglers “may take snapping turtles, bull frogs, and green frogs by means of spears, traps, hook and line, dip nets”. Snapping turtles “may now be taken for consumption only” (new for 2026)."
+   ],
+   "regs": [
+    "njdfw-baitfish"
+   ]
+  },
+  {
+   "name": "Clangula hyemalis",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-migratory-bird-regulations",
+   "notes": [
+    "Legal to take in New Jersey (hunted) under state rules; season and limits apply. Regulation text: “not more than 3 scoters, 3 long-tailed ducks or 3 eiders”"
+   ],
+   "regs": [
+    "njdfw-migratory-bird-regulations"
+   ]
+  },
+  {
+   "name": "Clupea harengus",
+   "uses": [
+    "material/bait"
+   ],
+   "source": "njdfw-finfish-regulations",
+   "notes": [
+    "Legal to take in New Jersey (taken as bait) under state rules; season and limits apply. Regulation text: “Dip nets 24 inches diameter or less for taking Atlantic herring only for live bait”"
+   ],
+   "regs": [
+    "njdfw-finfish-regulations"
+   ]
+  },
+  {
+   "name": "Colinus virginianus",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-upland-game-birds",
+   "notes": [
+    "Legal to take in New Jersey (hunted) under state rules; season and limits apply. Regulation text: “Stocked quail may be taken at Peaslee and Greenwood WMAs”"
+   ],
+   "regs": [
+    "njdfw-upland-game-birds"
+   ]
+  },
+  {
+   "name": "Corvus brachyrhynchos",
+   "uses": [],
+   "source": "njdfw-upland-game-birds",
+   "notes": [
+    "Legal to take in New Jersey (hunted) under state rules; season and limits apply. Regulation text: “Crow Aug. 10, 2026–Nov. 28, 2026”"
+   ],
+   "regs": [
+    "njdfw-upland-game-birds"
+   ]
+  },
+  {
+   "name": "Crassostrea virginica",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-mollusks-crustaceans",
+   "notes": [
+    "Legal to take in New Jersey (harvested) under state rules; season and limits apply. Regulation text: “hard and soft clams, oysters, surf clams, bay scallops and mussels”"
+   ],
+   "regs": [
+    "njdfw-mollusks-crustaceans"
+   ]
+  },
+  {
+   "name": "Ctenopharyngodon idella",
+   "uses": [],
+   "source": "njdfw-size-season-creel-limits",
+   "notes": [
+    "Legal to take in New Jersey (fished) under state rules; season and limits apply. Regulation text: “Anglers MUST destroy these species if encountered while fishing”"
+   ],
+   "regs": [
+    "njdfw-size-season-creel-limits"
+   ]
+  },
+  {
+   "name": "Cynoscion regalis",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-state-size-possession-limits",
+   "notes": [
+    "Legal to take in New Jersey (fished) under state rules; season and limits apply. Regulation text: “Weakfish No Closed Season 13\" 1”"
+   ],
+   "regs": [
+    "njdfw-state-size-possession-limits"
+   ]
+  },
+  {
+   "name": "Cyprinus carpio",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-size-season-creel-limits",
+   "notes": [
+    "Legal to take in New Jersey (fished) under state rules; season and limits apply. Regulation text: “Open year-round Statewide No minimum size”"
+   ],
+   "regs": [
+    "njdfw-size-season-creel-limits"
+   ]
+  },
+  {
+   "name": "Didelphis virginiana",
+   "uses": [],
+   "source": "njdfw-small-game-hunting",
+   "notes": [
+    "Legal to take in New Jersey (hunted) under state rules; season and limits apply. Regulation text: “Opossum and Raccoon (Night Hunting) Oct. 1, 2026–Mar. 1, 2027”"
+   ],
+   "regs": [
+    "njdfw-small-game-hunting"
+   ]
+  },
+  {
+   "name": "Dorosoma cepedianum",
+   "uses": [
+    "material/bait"
+   ],
+   "source": "njdfw-baitfish",
+   "notes": [
+    "Legal to take in New Jersey (taken as bait) under state rules; season and limits apply. Regulation text: “Only the following species may be taken for use as bait”"
+   ],
+   "regs": [
+    "njdfw-baitfish"
+   ]
+  },
+  {
+   "name": "Esox americanus",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-size-season-creel-limits",
+   "notes": [
+    "Legal to take in New Jersey (fished) under state rules; season and limits apply. Regulation text: “Chain Pickerel and Redfin Pickerel”"
+   ],
+   "regs": [
+    "njdfw-size-season-creel-limits"
+   ]
+  },
+  {
+   "name": "Esox lucius",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-size-season-creel-limits",
+   "notes": [
+    "Legal to take in New Jersey (fished) under state rules; season and limits apply. Regulation text: “Northern Pike: 24 inches 2”"
+   ],
+   "regs": [
+    "njdfw-size-season-creel-limits"
+   ]
+  },
+  {
+   "name": "Esox masquinongy",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-size-season-creel-limits",
+   "notes": [
+    "Legal to take in New Jersey (fished) under state rules; season and limits apply. Regulation text: “Tiger Musky & Muskellunge: 40 inches 1 combined”"
+   ],
+   "regs": [
+    "njdfw-size-season-creel-limits"
+   ]
+  },
+  {
+   "name": "Esox niger",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-size-season-creel-limits",
+   "notes": [
+    "Legal to take in New Jersey (fished) under state rules; season and limits apply. Regulation text: “Chain Pickerel Open year-round Statewide 15 inches 5 combined”"
+   ],
+   "regs": [
+    "njdfw-size-season-creel-limits"
+   ]
+  },
+  {
+   "name": "Fulica americana",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-migratory-bird-regulations",
+   "notes": [
+    "Legal to take in New Jersey (hunted) under state rules; season and limits apply. Regulation text: “Coot: 15”"
+   ],
+   "regs": [
+    "njdfw-migratory-bird-regulations"
+   ]
+  },
+  {
+   "name": "Fundulus diaphanus",
+   "uses": [
+    "material/bait"
+   ],
+   "source": "njdfw-baitfish",
+   "notes": [
+    "Legal to take in New Jersey (taken as bait) under state rules; season and limits apply. Regulation text: “Only the following species may be taken for use as bait”"
+   ],
+   "regs": [
+    "njdfw-baitfish"
+   ]
+  },
+  {
+   "name": "Fundulus heteroclitus",
+   "uses": [
+    "material/bait"
+   ],
+   "source": "njdfw-baitfish",
+   "notes": [
+    "Legal to take in New Jersey (taken as bait) under state rules; season and limits apply. Regulation text: “Only the following species may be taken for use as bait”"
+   ],
+   "regs": [
+    "njdfw-baitfish"
+   ]
+  },
+  {
+   "name": "Gadus morhua",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-state-size-possession-limits",
+   "notes": [
+    "Legal to take in New Jersey (fished) under state rules; season and limits apply. Regulation text: “Jan 1–May 31 and Sept 1–Dec 31 23\" 5”"
+   ],
+   "regs": [
+    "njdfw-state-size-possession-limits"
+   ]
+  },
+  {
+   "name": "Galeocerdo cuvier",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-sharks",
+   "notes": [
+    "Legal to take in New Jersey (fished) under state rules; season and limits apply. Regulation text: “All other retainable sharks: 54\"”"
+   ],
+   "regs": [
+    "njdfw-sharks"
+   ]
+  },
+  {
+   "name": "Gallinago delicata",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-migratory-bird-regulations",
+   "notes": [
+    "Legal to take in New Jersey (hunted) under state rules; season and limits apply. Regulation text: “Snipe Sept. 5–Jan. 7 8”"
+   ],
+   "regs": [
+    "njdfw-migratory-bird-regulations"
+   ]
+  },
+  {
+   "name": "Gallinula galeata",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-migratory-bird-regulations",
+   "notes": [
+    "Legal to take in New Jersey (hunted) under state rules; season and limits apply. Regulation text: “Gallinule:1”"
+   ],
+   "regs": [
+    "njdfw-migratory-bird-regulations"
+   ]
+  },
+  {
+   "name": "Homarus americanus",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-mollusks-crustaceans",
+   "notes": [
+    "Legal to take in New Jersey (harvested) under state rules; season and limits apply. Regulation text: “Lobster, American See below for closed seasons 3 3/8\" 6”"
+   ],
+   "regs": [
+    "njdfw-mollusks-crustaceans"
+   ]
+  },
+  {
+   "name": "Ictalurus furcatus",
+   "uses": [],
+   "source": "njdfw-size-season-creel-limits",
+   "notes": [
+    "Legal to take in New Jersey (fished) under state rules; season and limits apply. Regulation text: “Anglers MUST destroy these species if encountered while fishing”"
+   ],
+   "regs": [
+    "njdfw-size-season-creel-limits"
+   ]
+  },
+  {
+   "name": "Ictalurus punctatus",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-size-season-creel-limits",
+   "notes": [
+    "Legal to take in New Jersey (fished) under state rules; season and limits apply. Regulation text: “Channel Catfish Open year-round Statewide 12 inches 5”"
+   ],
+   "regs": [
+    "njdfw-size-season-creel-limits"
+   ]
+  },
+  {
+   "name": "Lepomis auritus",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-size-season-creel-limits",
+   "notes": [
+    "Legal to take in New Jersey (fished) under state rules; season and limits apply. Regulation text: “Open year-round Statewide No minimum size”"
+   ],
+   "regs": [
+    "njdfw-size-season-creel-limits"
+   ]
+  },
+  {
+   "name": "Lepomis cyanellus",
+   "uses": [],
+   "source": "njdfw-size-season-creel-limits",
+   "notes": [
+    "Legal to take in New Jersey (fished) under state rules; season and limits apply. Regulation text: “Anglers MUST destroy these species if encountered while fishing”"
+   ],
+   "regs": [
+    "njdfw-size-season-creel-limits"
+   ]
+  },
+  {
+   "name": "Lepomis gibbosus",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-size-season-creel-limits",
+   "notes": [
+    "Legal to take in New Jersey (fished) under state rules; season and limits apply. Regulation text: “Open year-round Statewide No minimum size”"
+   ],
+   "regs": [
+    "njdfw-size-season-creel-limits"
+   ]
+  },
+  {
+   "name": "Lepomis gulosus",
+   "uses": [],
+   "source": "njdfw-size-season-creel-limits",
+   "notes": [
+    "Legal to take in New Jersey (fished) under state rules; season and limits apply. Regulation text: “Anglers MUST destroy these species if encountered while fishing”"
+   ],
+   "regs": [
+    "njdfw-size-season-creel-limits"
+   ]
+  },
+  {
+   "name": "Lepomis macrochirus",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-size-season-creel-limits",
+   "notes": [
+    "Legal to take in New Jersey (fished) under state rules; season and limits apply. Regulation text: “Open year-round Statewide No minimum size”"
+   ],
+   "regs": [
+    "njdfw-size-season-creel-limits"
+   ]
+  },
+  {
+   "name": "Lithobates catesbeianus",
+   "uses": [],
+   "source": "njdfw-baitfish",
+   "notes": [
+    "Legal to take in New Jersey with a fishing license; season and daily limits apply. Regulation text: anglers “may take snapping turtles, bull frogs, and green frogs by means of spears, traps, hook and line, dip nets”. They may not be sold without a commercial permit."
+   ],
+   "regs": [
+    "njdfw-baitfish"
+   ],
+   "cites": [
+    {
+     "tag": "use/food/protein",
+     "source": "fao-casip-bullfrog",
+     "page": "Processing and preservation (frog legs)"
+    }
+   ]
+  },
+  {
+   "name": "Lithobates clamitans",
+   "uses": [],
+   "source": "njdfw-baitfish",
+   "notes": [
+    "Legal to take in New Jersey with a fishing license; season and daily limits apply. Regulation text: anglers “may take snapping turtles, bull frogs, and green frogs by means of spears, traps, hook and line, dip nets”. They may not be sold without a commercial permit."
+   ],
+   "regs": [
+    "njdfw-baitfish"
+   ]
+  },
+  {
+   "name": "Lontra canadensis",
+   "uses": [
+    "material/hide-bone-sinew/fur"
+   ],
+   "source": "njdfw-trapping-regulations",
+   "notes": [
+    "Legal to take in New Jersey (trapped for fur) under state rules; season and limits apply. Regulation text: “Dec. 26, 2026–Feb. 9, 2027 in zones 1–30 1 per Season”"
+   ],
+   "regs": [
+    "njdfw-trapping-regulations"
+   ]
+  },
+  {
+   "name": "Lophodytes cucullatus",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-migratory-bird-regulations",
+   "notes": [
+    "Legal to take in New Jersey (hunted) under state rules; season and limits apply. Regulation text: “Mergansers including common, red breasted and hooded, in aggregate”"
+   ],
+   "regs": [
+    "njdfw-migratory-bird-regulations"
+   ]
+  },
+  {
+   "name": "Mareca americana",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-migratory-bird-regulations",
+   "notes": [
+    "Legal to take in New Jersey (hunted) under state rules; season and limits apply. Regulation text: “Wigeon - 6”"
+   ],
+   "regs": [
+    "njdfw-migratory-bird-regulations"
+   ]
+  },
+  {
+   "name": "Mareca strepera",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-migratory-bird-regulations",
+   "notes": [
+    "Legal to take in New Jersey (hunted) under state rules; season and limits apply. Regulation text: “Gadwall - 6”"
+   ],
+   "regs": [
+    "njdfw-migratory-bird-regulations"
+   ]
+  },
+  {
+   "name": "Marmota monax",
+   "uses": [],
+   "source": "njdfw-small-game-hunting",
+   "notes": [
+    "Legal to take in New Jersey (hunted) under state rules; season and limits apply. Regulation text: “Woodchuck Mar. 2, 2026–Feb. 20, 2027”"
+   ],
+   "regs": [
+    "njdfw-small-game-hunting"
+   ]
+  },
+  {
+   "name": "Melanitta americana",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-migratory-bird-regulations",
+   "notes": [
+    "Legal to take in New Jersey (hunted) under state rules; season and limits apply. Regulation text: “not more than 3 scoters, 3 long-tailed ducks or 3 eiders”"
+   ],
+   "regs": [
+    "njdfw-migratory-bird-regulations"
+   ]
+  },
+  {
+   "name": "Melanitta deglandi",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-migratory-bird-regulations",
+   "notes": [
+    "Legal to take in New Jersey (hunted) under state rules; season and limits apply. Regulation text: “not more than 3 scoters, 3 long-tailed ducks or 3 eiders”"
+   ],
+   "regs": [
+    "njdfw-migratory-bird-regulations"
+   ]
+  },
+  {
+   "name": "Melanitta perspicillata",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-migratory-bird-regulations",
+   "notes": [
+    "Legal to take in New Jersey (hunted) under state rules; season and limits apply. Regulation text: “not more than 3 scoters, 3 long-tailed ducks or 3 eiders”"
+   ],
+   "regs": [
+    "njdfw-migratory-bird-regulations"
+   ]
+  },
+  {
+   "name": "Melanogrammus aeglefinus",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-state-size-possession-limits",
+   "notes": [
+    "Legal to take in New Jersey (fished) under state rules; season and limits apply. Regulation text: “Haddock No Closed Season 18\" No Limit”"
+   ],
+   "regs": [
+    "njdfw-state-size-possession-limits"
+   ]
+  },
+  {
+   "name": "Meleagris gallopavo",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-turkey-hunting",
+   "notes": [
+    "Legal to take in New Jersey (hunted) under state rules; season and limits apply. Regulation text: “1 male turkey per permit (No bearded hens)”"
+   ],
+   "regs": [
+    "njdfw-turkey-hunting"
+   ]
+  },
+  {
+   "name": "Mephitis mephitis",
+   "uses": [
+    "material/hide-bone-sinew/fur"
+   ],
+   "source": "njdfw-trapping-regulations",
+   "notes": [
+    "Legal to take in New Jersey (trapped for fur) under state rules; season and limits apply. Regulation text: “Opossum * , Raccoon * , Striped skunk * Nov. 15, 2026–Mar. 15, 2027”"
+   ],
+   "regs": [
+    "njdfw-trapping-regulations"
+   ]
+  },
+  {
+   "name": "Mercenaria mercenaria",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-mollusks-crustaceans",
+   "notes": [
+    "Legal to take in New Jersey (harvested) under state rules; season and limits apply. Regulation text: “The minimum size of hard clams that may be harvested is 1½ inches”"
+   ],
+   "regs": [
+    "njdfw-mollusks-crustaceans"
+   ]
+  },
+  {
+   "name": "Mergus merganser",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-migratory-bird-regulations",
+   "notes": [
+    "Legal to take in New Jersey (hunted) under state rules; season and limits apply. Regulation text: “Mergansers including common, red breasted and hooded, in aggregate”"
+   ],
+   "regs": [
+    "njdfw-migratory-bird-regulations"
+   ]
+  },
+  {
+   "name": "Mergus serrator",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-migratory-bird-regulations",
+   "notes": [
+    "Legal to take in New Jersey (hunted) under state rules; season and limits apply. Regulation text: “Mergansers including common, red breasted and hooded, in aggregate”"
+   ],
+   "regs": [
+    "njdfw-migratory-bird-regulations"
+   ]
+  },
+  {
+   "name": "Micropterus dolomieu",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-size-season-creel-limits",
+   "notes": [
+    "Legal to take in New Jersey (fished) under state rules; season and limits apply. Regulation text: “12 inches 5 combined”"
+   ],
+   "regs": [
+    "njdfw-size-season-creel-limits"
+   ]
+  },
+  {
+   "name": "Micropterus nigricans",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-size-season-creel-limits",
+   "notes": [
+    "Legal to take in New Jersey (fished) under state rules; season and limits apply. Regulation text: “12 inches 5 combined”"
+   ],
+   "regs": [
+    "njdfw-size-season-creel-limits"
+   ]
+  },
+  {
+   "name": "Misgurnus anguillicaudatus",
+   "uses": [],
+   "source": "njdfw-size-season-creel-limits",
+   "notes": [
+    "Legal to take in New Jersey (fished) under state rules; season and limits apply. Regulation text: “Anglers MUST destroy these species if encountered while fishing”"
+   ],
+   "regs": [
+    "njdfw-size-season-creel-limits"
+   ]
+  },
+  {
+   "name": "Monopterus albus",
+   "uses": [],
+   "source": "njdfw-size-season-creel-limits",
+   "notes": [
+    "Legal to take in New Jersey (fished) under state rules; season and limits apply. Regulation text: “Anglers MUST destroy these species if encountered while fishing”"
+   ],
+   "regs": [
+    "njdfw-size-season-creel-limits"
+   ]
+  },
+  {
+   "name": "Morone americana",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-size-season-creel-limits",
+   "notes": [
+    "Legal to take in New Jersey (fished) under state rules; season and limits apply. Regulation text: “Open year-round Statewide No minimum size”"
+   ],
+   "regs": [
+    "njdfw-size-season-creel-limits"
+   ]
+  },
+  {
+   "name": "Morone saxatilis",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-size-season-creel-limits",
+   "notes": [
+    "Legal to take in New Jersey (fished) under state rules; season and limits apply. Regulation text: “Striped Bass March 1–Dec. 31”"
+   ],
+   "regs": [
+    "njdfw-size-season-creel-limits"
+   ]
+  },
+  {
+   "name": "Mustelus canis",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-sharks",
+   "notes": [
+    "Legal to take in New Jersey (fished) under state rules; season and limits apply. Regulation text: “Smoothhound: No limit”"
+   ],
+   "regs": [
+    "njdfw-sharks"
+   ]
+  },
+  {
+   "name": "Mya arenaria",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-mollusks-crustaceans",
+   "notes": [
+    "Legal to take in New Jersey (harvested) under state rules; season and limits apply. Regulation text: “hard and soft clams, oysters, surf clams, bay scallops and mussels”"
+   ],
+   "regs": [
+    "njdfw-mollusks-crustaceans"
+   ]
+  },
+  {
+   "name": "Mytilus edulis",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-mollusks-crustaceans",
+   "notes": [
+    "Legal to take in New Jersey (harvested) under state rules; season and limits apply. Regulation text: “hard and soft clams, oysters, surf clams, bay scallops and mussels”"
+   ],
+   "regs": [
+    "njdfw-mollusks-crustaceans"
+   ]
+  },
+  {
+   "name": "Neogale frenata",
+   "uses": [
+    "material/hide-bone-sinew/fur"
+   ],
+   "source": "njdfw-trapping-regulations",
+   "notes": [
+    "Legal to take in New Jersey (trapped for fur) under state rules; season and limits apply. Regulation text: “Weasels Long-tailed, short-tailed Nov. 15, 2026–Mar. 15, 2027”"
+   ],
+   "regs": [
+    "njdfw-trapping-regulations"
+   ]
+  },
+  {
+   "name": "Neogale vison",
+   "uses": [
+    "material/hide-bone-sinew/fur"
+   ],
+   "source": "njdfw-trapping-regulations",
+   "notes": [
+    "Legal to take in New Jersey (trapped for fur) under state rules; season and limits apply. Regulation text: “Mink, Muskrat, Nutria Nov. 15, 2026 - Mar. 15, 2027”"
+   ],
+   "regs": [
+    "njdfw-trapping-regulations"
+   ]
+  },
+  {
+   "name": "Notemigonus crysoleucas",
+   "uses": [
+    "material/bait"
+   ],
+   "source": "njdfw-baitfish",
+   "notes": [
+    "Legal to take in New Jersey (taken as bait) under state rules; season and limits apply. Regulation text: “Only the following species may be taken for use as bait”"
+   ],
+   "regs": [
+    "njdfw-baitfish"
+   ]
+  },
+  {
+   "name": "Noturus gyrinus",
+   "uses": [
+    "material/bait"
+   ],
+   "source": "njdfw-baitfish",
+   "notes": [
+    "Legal to take in New Jersey (taken as bait) under state rules; season and limits apply. Regulation text: “Only the following species may be taken for use as bait”"
+   ],
+   "regs": [
+    "njdfw-baitfish"
+   ]
+  },
+  {
+   "name": "Noturus insignis",
+   "uses": [
+    "material/bait"
+   ],
+   "source": "njdfw-baitfish",
+   "notes": [
+    "Legal to take in New Jersey (taken as bait) under state rules; season and limits apply. Regulation text: “Only the following species may be taken for use as bait”"
+   ],
+   "regs": [
+    "njdfw-baitfish"
+   ]
+  },
+  {
+   "name": "Odocoileus virginianus",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-deer-hunting-regulations",
+   "notes": [
+    "Legal to take in New Jersey (hunted) under state rules; season and limits apply. Regulation text: “hunters are limited to taking one antlered buck per season”"
+   ],
+   "regs": [
+    "njdfw-deer-hunting-regulations"
+   ]
+  },
+  {
+   "name": "Ondatra zibethicus",
+   "uses": [
+    "material/hide-bone-sinew/fur"
+   ],
+   "source": "njdfw-trapping-regulations",
+   "notes": [
+    "Legal to take in New Jersey (trapped for fur) under state rules; season and limits apply. Regulation text: “Mink, Muskrat, Nutria Nov. 15, 2026 - Mar. 15, 2027”"
+   ],
+   "regs": [
+    "njdfw-trapping-regulations"
+   ]
+  },
+  {
+   "name": "Oxyura jamaicensis",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-migratory-bird-regulations",
+   "notes": [
+    "Legal to take in New Jersey (hunted) under state rules; season and limits apply. Regulation text: “Ruddy duck - 6”"
+   ],
+   "regs": [
+    "njdfw-migratory-bird-regulations"
+   ]
+  },
+  {
+   "name": "Paralichthys dentatus",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-state-size-possession-limits",
+   "notes": [
+    "Legal to take in New Jersey (fished) under state rules; season and limits apply. Regulation text: “All waters except those mentioned below May 4–Sept 25 18\" 3”"
+   ],
+   "regs": [
+    "njdfw-state-size-possession-limits"
+   ]
+  },
+  {
+   "name": "Perca flavescens",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-size-season-creel-limits",
+   "notes": [
+    "Legal to take in New Jersey (fished) under state rules; season and limits apply. Regulation text: “Open year-round Statewide No minimum size”"
+   ],
+   "regs": [
+    "njdfw-size-season-creel-limits"
+   ]
+  },
+  {
+   "name": "Phasianus colchicus",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-upland-game-birds",
+   "notes": [
+    "Legal to take in New Jersey (hunted) under state rules; season and limits apply. Regulation text: “7 partridge, 2 pheasant”"
+   ],
+   "regs": [
+    "njdfw-upland-game-birds"
+   ]
+  },
+  {
+   "name": "Pimephales promelas",
+   "uses": [
+    "material/bait"
+   ],
+   "source": "njdfw-baitfish",
+   "notes": [
+    "Legal to take in New Jersey (taken as bait) under state rules; season and limits apply. Regulation text: “Only the following species may be taken for use as bait”"
+   ],
+   "regs": [
+    "njdfw-baitfish"
+   ]
+  },
+  {
+   "name": "Pogonias cromis",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-state-size-possession-limits",
+   "notes": [
+    "Legal to take in New Jersey (fished) under state rules; season and limits apply. Regulation text: “Black Drum No Closed Season 16\" 3”"
+   ],
+   "regs": [
+    "njdfw-state-size-possession-limits"
+   ]
+  },
+  {
+   "name": "Pollachius virens",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-state-size-possession-limits",
+   "notes": [
+    "Legal to take in New Jersey (fished) under state rules; season and limits apply. Regulation text: “Pollock No Closed Season 19\" No Limit”"
+   ],
+   "regs": [
+    "njdfw-state-size-possession-limits"
+   ]
+  },
+  {
+   "name": "Pomatomus saltatrix",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-state-size-possession-limits",
+   "notes": [
+    "Legal to take in New Jersey (fished) under state rules; season and limits apply. Regulation text: “7 fish per person while fishing from a party/charter vessel”"
+   ],
+   "regs": [
+    "njdfw-state-size-possession-limits"
+   ]
+  },
+  {
+   "name": "Pomoxis annularis",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-size-season-creel-limits",
+   "notes": [
+    "Legal to take in New Jersey (fished) under state rules; season and limits apply. Regulation text: “Crappie Open year-round Statewide 8 inches 10 combined”"
+   ],
+   "regs": [
+    "njdfw-size-season-creel-limits"
+   ]
+  },
+  {
+   "name": "Pomoxis nigromaculatus",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-size-season-creel-limits",
+   "notes": [
+    "Legal to take in New Jersey (fished) under state rules; season and limits apply. Regulation text: “Crappie Open year-round Statewide 8 inches 10 combined”"
+   ],
+   "regs": [
+    "njdfw-size-season-creel-limits"
+   ]
+  },
+  {
+   "name": "Porzana carolina",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-migratory-bird-regulations",
+   "notes": [
+    "Legal to take in New Jersey (hunted) under state rules; season and limits apply. Regulation text: “Sora & Virginia rail: 25 total or aggregate”"
+   ],
+   "regs": [
+    "njdfw-migratory-bird-regulations"
+   ]
+  },
+  {
+   "name": "Procyon lotor",
+   "uses": [],
+   "source": "njdfw-small-game-hunting",
+   "notes": [
+    "Legal to take in New Jersey (hunted) under state rules; season and limits apply. Regulation text: “Opossum and Raccoon (Night Hunting) Oct. 1, 2026–Mar. 1, 2027”"
+   ],
+   "regs": [
+    "njdfw-small-game-hunting"
+   ]
+  },
+  {
+   "name": "Pseudopleuronectes americanus",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-state-size-possession-limits",
+   "notes": [
+    "Legal to take in New Jersey (fished) under state rules; season and limits apply. Regulation text: “Winter Flounder March 1–Dec 31 12\" 2”"
+   ],
+   "regs": [
+    "njdfw-state-size-possession-limits"
+   ]
+  },
+  {
+   "name": "Pylodictis olivaris",
+   "uses": [],
+   "source": "njdfw-size-season-creel-limits",
+   "notes": [
+    "Legal to take in New Jersey (fished) under state rules; season and limits apply. Regulation text: “Anglers MUST destroy these species if encountered while fishing”"
+   ],
+   "regs": [
+    "njdfw-size-season-creel-limits"
+   ]
+  },
+  {
+   "name": "Rachycentron canadum",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-state-size-possession-limits",
+   "notes": [
+    "Legal to take in New Jersey (fished) under state rules; season and limits apply. Regulation text: “43\" 1 fish per person, 2 fish per vessel”"
+   ],
+   "regs": [
+    "njdfw-state-size-possession-limits"
+   ]
+  },
+  {
+   "name": "Rallus crepitans",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-migratory-bird-regulations",
+   "notes": [
+    "Legal to take in New Jersey (hunted) under state rules; season and limits apply. Regulation text: “Clapper rail: 10”"
+   ],
+   "regs": [
+    "njdfw-migratory-bird-regulations"
+   ]
+  },
+  {
+   "name": "Rallus limicola",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-migratory-bird-regulations",
+   "notes": [
+    "Legal to take in New Jersey (hunted) under state rules; season and limits apply. Regulation text: “Sora & Virginia rail: 25 total or aggregate”"
+   ],
+   "regs": [
+    "njdfw-migratory-bird-regulations"
+   ]
+  },
+  {
+   "name": "Rhizoprionodon terraenovae",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-sharks",
+   "notes": [
+    "Legal to take in New Jersey (fished) under state rules; season and limits apply. Regulation text: “Atlantic sharpnose, bonnethead, and smoothhound: None”"
+   ],
+   "regs": [
+    "njdfw-sharks"
+   ]
+  },
+  {
+   "name": "Sander vitreus",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-size-season-creel-limits",
+   "notes": [
+    "Legal to take in New Jersey (fished) under state rules; season and limits apply. Regulation text: “May 1–Dec. 31 Statewide 18 inches 3”"
+   ],
+   "regs": [
+    "njdfw-size-season-creel-limits"
+   ]
+  },
+  {
+   "name": "Sciaenops ocellatus",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-state-size-possession-limits",
+   "notes": [
+    "Legal to take in New Jersey (fished) under state rules; season and limits apply. Regulation text: “Red Drum No Closed Season 18\" to less than 27\" 1”"
+   ],
+   "regs": [
+    "njdfw-state-size-possession-limits"
+   ]
+  },
+  {
+   "name": "Sciurus carolinensis",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-small-game-hunting",
+   "notes": [
+    "Legal to take in New Jersey (hunted) under state rules; season and limits apply. Regulation text: “Daily bag limit of 5 squirrel”"
+   ],
+   "regs": [
+    "njdfw-small-game-hunting"
+   ]
+  },
+  {
+   "name": "Scolopax minor",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-migratory-bird-regulations",
+   "notes": [
+    "Legal to take in New Jersey (hunted) under state rules; season and limits apply. Regulation text: “Woodcock - North Zone Oct. 24–Oct. 31 Nov. 3–Dec. 5 Sunrise to sunset 3”"
+   ],
+   "regs": [
+    "njdfw-migratory-bird-regulations"
+   ]
+  },
+  {
+   "name": "Scomberomorus maculatus",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-state-size-possession-limits",
+   "notes": [
+    "Legal to take in New Jersey (fished) under state rules; season and limits apply. Regulation text: “Spanish Mackerel No Closed Season 14\" 10”"
+   ],
+   "regs": [
+    "njdfw-state-size-possession-limits"
+   ]
+  },
+  {
+   "name": "Semotilus atromaculatus",
+   "uses": [
+    "material/bait"
+   ],
+   "source": "njdfw-baitfish",
+   "notes": [
+    "Legal to take in New Jersey (taken as bait) under state rules; season and limits apply. Regulation text: “Only the following species may be taken for use as bait”"
+   ],
+   "regs": [
+    "njdfw-baitfish"
+   ]
+  },
+  {
+   "name": "Semotilus corporalis",
+   "uses": [
+    "material/bait"
+   ],
+   "source": "njdfw-baitfish",
+   "notes": [
+    "Legal to take in New Jersey (taken as bait) under state rules; season and limits apply. Regulation text: “Only the following species may be taken for use as bait”"
+   ],
+   "regs": [
+    "njdfw-baitfish"
+   ]
+  },
+  {
+   "name": "Somateria mollissima",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-migratory-bird-regulations",
+   "notes": [
+    "Legal to take in New Jersey (hunted) under state rules; season and limits apply. Regulation text: “3 eiders [no more than 1 hen eider]”"
+   ],
+   "regs": [
+    "njdfw-migratory-bird-regulations"
+   ]
+  },
+  {
+   "name": "Spatula clypeata",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-migratory-bird-regulations",
+   "notes": [
+    "Legal to take in New Jersey (hunted) under state rules; season and limits apply. Regulation text: “Shoveler - 6”"
+   ],
+   "regs": [
+    "njdfw-migratory-bird-regulations"
+   ]
+  },
+  {
+   "name": "Spatula discors",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-migratory-bird-regulations",
+   "notes": [
+    "Legal to take in New Jersey (hunted) under state rules; season and limits apply. Regulation text: “Blue-winged teal - 6”"
+   ],
+   "regs": [
+    "njdfw-migratory-bird-regulations"
+   ]
+  },
+  {
+   "name": "Sphyrna zygaena",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-sharks",
+   "notes": [
+    "Legal to take in New Jersey (fished) under state rules; season and limits apply. Regulation text: “Hammerheads 78\"”"
+   ],
+   "regs": [
+    "njdfw-sharks"
+   ]
+  },
+  {
+   "name": "Spisula solidissima",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-mollusks-crustaceans",
+   "notes": [
+    "Legal to take in New Jersey (harvested) under state rules; season and limits apply. Regulation text: “hard and soft clams, oysters, surf clams, bay scallops and mussels”"
+   ],
+   "regs": [
+    "njdfw-mollusks-crustaceans"
+   ]
+  },
+  {
+   "name": "Stenotomus chrysops",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-state-size-possession-limits",
+   "notes": [
+    "Legal to take in New Jersey (fished) under state rules; season and limits apply. Regulation text: “Scup (Porgy) Jan 1–June 30 Sept 1–Dec 31 10\" 30”"
+   ],
+   "regs": [
+    "njdfw-state-size-possession-limits"
+   ]
+  },
+  {
+   "name": "Sylvilagus floridanus",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-small-game-hunting",
+   "notes": [
+    "Legal to take in New Jersey (hunted) under state rules; season and limits apply. Regulation text: “Daily bag limit of 5 squirrel, 1 hare or jackrabbit, and 4 cottontail”"
+   ],
+   "regs": [
+    "njdfw-small-game-hunting"
+   ]
+  },
+  {
+   "name": "Tautoga onitis",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-state-size-possession-limits",
+   "notes": [
+    "Legal to take in New Jersey (fished) under state rules; season and limits apply. Regulation text: “Tautog (Blackfish) Jan 1–Feb 28 15\" 4”"
+   ],
+   "regs": [
+    "njdfw-state-size-possession-limits"
+   ]
+  },
+  {
+   "name": "Urocyon cinereoargenteus",
+   "uses": [],
+   "source": "njdfw-small-game-hunting",
+   "notes": [
+    "Legal to take in New Jersey (hunted) under state rules; season and limits apply. Regulation text: “No daily or seasonal bag limit”"
+   ],
+   "regs": [
+    "njdfw-small-game-hunting"
+   ]
+  },
+  {
+   "name": "Ursus americanus",
+   "uses": [
+    "food/protein"
+   ],
+   "source": "njdfw-bear-hunting-regulations",
+   "notes": [
+    "Legal to take in New Jersey (hunted) under state rules; season and limits apply. Regulation text: “Bag Limit: One bear, >75 lbs live weight”"
+   ],
+   "regs": [
+    "njdfw-bear-hunting-regulations"
+   ]
+  },
+  {
+   "name": "Vulpes vulpes",
+   "uses": [
+    "material/hide-bone-sinew/fur"
+   ],
+   "source": "njdfw-trapping-regulations",
+   "notes": [
+    "Legal to take in New Jersey (trapped for fur) under state rules; season and limits apply. Regulation text: “Coyote * , Gray fox * , Red fox * Nov. 15, 2026–Mar. 15, 2027”"
+   ],
+   "regs": [
+    "njdfw-trapping-regulations"
+   ]
+  }
+ ]
+}

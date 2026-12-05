@@ -114,3 +114,11 @@ table.nutr td,table.nutr th{font-size:.9em}
 .glow-dots { filter: drop-shadow(0 0 3px currentColor) drop-shadow(0 0 8px rgba(255, 170, 70, .6)); }
 
 table.ix th{text-align:left;font-weight:normal;white-space:nowrap;padding-right:1em;vertical-align:top}
+
+/* tag links and key (Dec 2026) */
+a.tag { text-decoration: none; cursor: pointer; }
+a.tag:hover, a.tag:focus { background: #ffffe0; text-decoration: underline; }
+details.key { margin: .6em 0 1em; border: 1px solid var(--rule); padding: .3em .6em; }
+details.key summary { cursor: pointer; font-size: .9em; }
+details.key details { margin: .2em 0 .2em 1em; }
+details.key p { line-height: 1.9; }
