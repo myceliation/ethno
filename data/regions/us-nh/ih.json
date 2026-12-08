@@ -1,0 +1,93 @@
+[
+ {
+  "id": "ih:SPH",
+  "type": "collection-herbarium",
+  "name": "Fox Research Forest, New Hampshire Department of Resources and Economic Development",
+  "code": "SPH",
+  "lat": 43.163345,
+  "lng": -71.859856,
+  "city": "Hillsboro",
+  "specimens": 2500,
+  "status": "Active",
+  "url": "https://sweetgum.nybg.org/science/ih/herbarium-details/?irn=124574",
+  "source": "index-herbariorum"
+ },
+ {
+  "id": "ih:KESC",
+  "type": "collection-herbarium",
+  "name": "Keene State College",
+  "code": "KESC",
+  "lat": 42.927593,
+  "lng": -72.277435,
+  "city": "Keene",
+  "specimens": 15000,
+  "status": "Permanently closed",
+  "url": "https://sweetgum.nybg.org/science/ih/herbarium-details/?irn=125047",
+  "source": "index-herbariorum"
+ },
+ {
+  "id": "ih:NHNE",
+  "type": "collection-herbarium",
+  "name": "New England College",
+  "code": "NHNE",
+  "lat": 43.175953,
+  "lng": -71.814491,
+  "city": "Henniker",
+  "specimens": 6210,
+  "status": "Inactive",
+  "url": "https://sweetgum.nybg.org/science/ih/herbarium-details/?irn=125519",
+  "source": "index-herbariorum"
+ },
+ {
+  "id": "ih:NHA",
+  "type": "collection-herbarium",
+  "name": "University of New Hampshire",
+  "code": "NHA",
+  "lat": 43.152069,
+  "lng": -70.930656,
+  "city": "Durham",
+  "specimens": 200000,
+  "status": "Active",
+  "url": "https://sweetgum.nybg.org/science/ih/herbarium-details/?irn=126756",
+  "source": "index-herbariorum"
+ },
+ {
+  "id": "ih:PSH",
+  "type": "collection-herbarium",
+  "name": "Plymouth State University",
+  "code": "PSH",
+  "lat": 43.75949,
+  "lng": -71.688266,
+  "city": "Plymouth",
+  "specimens": 20000,
+  "status": "Active",
+  "url": "https://sweetgum.nybg.org/science/ih/herbarium-details/?irn=249442",
+  "source": "index-herbariorum"
+ },
+ {
+  "id": "ih:STAC",
+  "type": "collection-herbarium",
+  "name": "Saint Anselm College",
+  "code": "STAC",
+  "lat": 42.984722,
+  "lng": -71.506111,
+  "city": "Manchester",
+  "specimens": 3000,
+  "status": "Active",
+  "url": "https://sweetgum.nybg.org/science/ih/herbarium-details/?irn=261689",
+  "source": "index-herbariorum"
+ },
+ {
+  "id": "ih:HNH",
+  "type": "collection-herbarium",
+  "name": "Dartmouth College",
+  "code": "HNH",
+  "lat": 43.748821,
+  "lng": -72.171761,
+  "city": "Hanover",
+  "specimens": 5322,
+  "status": "Active",
+  "url": "https://sweetgum.nybg.org/science/ih/herbarium-details/?irn=124374",
+  "source": "index-herbariorum"
+ }
+]

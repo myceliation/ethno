@@ -1,0 +1,84 @@
+{
+ "retrieved": "2026-12-07",
+ "step": 0.25,
+ "items": [
+  {
+   "kind": "language",
+   "name": "Pennacook",
+   "url": "https://native-land.ca/maps/languages/pennacook",
+   "share": 0.8
+  },
+  {
+   "kind": "language",
+   "name": "Abenaki",
+   "url": "https://native-land.ca/maps/languages/abenaki",
+   "share": 0.19
+  },
+  {
+   "kind": "language",
+   "name": "Pocumtuk",
+   "url": "https://native-land.ca/maps/languages/pocumtuk",
+   "share": 0.09
+  },
+  {
+   "kind": "language",
+   "name": "Laurentian",
+   "url": "https://native-land.ca/maps/languages/laurentian",
+   "share": 0.09
+  },
+  {
+   "kind": "language",
+   "name": "Kanienʼkehá꞉ka (Mohawk)",
+   "url": "https://native-land.ca/maps/languages/mohawk-2",
+   "share": 0.03
+  },
+  {
+   "kind": "territory",
+   "name": "Wabanaki (Dawnland Confederacy)",
+   "url": "https://native-land.ca/maps/territories/wabanaki-confederacy",
+   "share": 1.0
+  },
+  {
+   "kind": "territory",
+   "name": "N’dakina (Abenaki / Abénaquis)",
+   "url": "https://native-land.ca/maps/territories/abenaki-abenaquis",
+   "share": 0.99
+  },
+  {
+   "kind": "territory",
+   "name": "Pennacook",
+   "url": "https://native-land.ca/maps/territories/pennacook-2",
+   "share": 0.29
+  },
+  {
+   "kind": "territory",
+   "name": "Pequawket",
+   "url": "https://native-land.ca/maps/territories/pequawket",
+   "share": 0.09
+  },
+  {
+   "kind": "territory",
+   "name": "Pawtucket",
+   "url": "https://native-land.ca/maps/territories/pawtucket",
+   "share": 0.04
+  },
+  {
+   "kind": "territory",
+   "name": "Pentucket",
+   "url": "https://native-land.ca/maps/territories/pentucket",
+   "share": 0.01
+  },
+  {
+   "kind": "territory",
+   "name": "Agawam",
+   "url": "https://native-land.ca/maps/territories/agawam",
+   "share": 0.01
+  },
+  {
+   "kind": "treaty",
+   "name": "Arosaguntacook",
+   "url": "https://native-land.ca/maps/treaties/arosaguntacook",
+   "share": 0.11
+  }
+ ]
+}

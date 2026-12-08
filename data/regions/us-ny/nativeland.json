@@ -1,0 +1,552 @@
+{
+ "retrieved": "2026-12-07",
+ "step": 0.25,
+ "items": [
+  {
+   "kind": "language",
+   "name": "Kanienʼkehá꞉ka (Mohawk)",
+   "url": "https://native-land.ca/maps/languages/mohawk-2",
+   "share": 0.31
+  },
+  {
+   "kind": "language",
+   "name": "Susquehanna",
+   "url": "https://native-land.ca/maps/languages/susquehanna",
+   "share": 0.16
+  },
+  {
+   "kind": "language",
+   "name": "Mahican",
+   "url": "https://native-land.ca/maps/languages/mahican",
+   "share": 0.13
+  },
+  {
+   "kind": "language",
+   "name": "Anishinaabemowin",
+   "url": "https://native-land.ca/maps/languages/anishinaabe",
+   "share": 0.12
+  },
+  {
+   "kind": "language",
+   "name": "Munsee Delaware",
+   "url": "https://native-land.ca/maps/languages/huluniixsuwaakan-munsee",
+   "share": 0.09
+  },
+  {
+   "kind": "language",
+   "name": "Mississauga/Eastern Anishinaabemowin (Ojibwe)",
+   "url": "https://native-land.ca/maps/languages/mississauga-eastern-anishinaabe-ojibwa",
+   "share": 0.07
+  },
+  {
+   "kind": "language",
+   "name": "Onöndowa’ga:’ Gawë:nö׳ (Seneca)",
+   "url": "https://native-land.ca/maps/languages/seneca",
+   "share": 0.06
+  },
+  {
+   "kind": "language",
+   "name": "Erie",
+   "url": "https://native-land.ca/maps/languages/erie-2",
+   "share": 0.05
+  },
+  {
+   "kind": "language",
+   "name": "Oneida",
+   "url": "https://native-land.ca/maps/languages/oneida-2",
+   "share": 0.05
+  },
+  {
+   "kind": "language",
+   "name": "Onondaga",
+   "url": "https://native-land.ca/maps/languages/onondaga-2",
+   "share": 0.05
+  },
+  {
+   "kind": "language",
+   "name": "Pennacook",
+   "url": "https://native-land.ca/maps/languages/pennacook",
+   "share": 0.05
+  },
+  {
+   "kind": "language",
+   "name": "Wappinger",
+   "url": "https://native-land.ca/maps/languages/wappinger",
+   "share": 0.04
+  },
+  {
+   "kind": "language",
+   "name": "Pocumtuk",
+   "url": "https://native-land.ca/maps/languages/pocumtuk",
+   "share": 0.04
+  },
+  {
+   "kind": "language",
+   "name": "Wenro",
+   "url": "https://native-land.ca/maps/languages/wenro",
+   "share": 0.04
+  },
+  {
+   "kind": "language",
+   "name": "Montauk",
+   "url": "https://native-land.ca/maps/languages/montauk-2",
+   "share": 0.02
+  },
+  {
+   "kind": "language",
+   "name": "Lenape",
+   "url": "https://native-land.ca/maps/languages/delaware",
+   "share": 0.02
+  },
+  {
+   "kind": "language",
+   "name": "Mohegan",
+   "url": "https://native-land.ca/maps/languages/mohegan",
+   "share": 0.02
+  },
+  {
+   "kind": "language",
+   "name": "Nipmuc/k",
+   "url": "https://native-land.ca/maps/languages/nipmuc",
+   "share": 0.02
+  },
+  {
+   "kind": "language",
+   "name": "Laurentian",
+   "url": "https://native-land.ca/maps/languages/laurentian",
+   "share": 0.02
+  },
+  {
+   "kind": "language",
+   "name": "Cayuga",
+   "url": "https://native-land.ca/maps/languages/cayuga-2",
+   "share": 0.01
+  },
+  {
+   "kind": "territory",
+   "name": "Ho-de-no-sau-nee-ga (Haudenosaunee)",
+   "url": "https://native-land.ca/maps/territories/haudenosauneega-confederacy",
+   "share": 0.54
+  },
+  {
+   "kind": "territory",
+   "name": "Mohican",
+   "url": "https://native-land.ca/maps/territories/mohican",
+   "share": 0.16
+  },
+  {
+   "kind": "territory",
+   "name": "Susquehannock",
+   "url": "https://native-land.ca/maps/territories/susquehannock",
+   "share": 0.16
+  },
+  {
+   "kind": "territory",
+   "name": "Mississauga",
+   "url": "https://native-land.ca/maps/territories/mississauga",
+   "share": 0.14
+  },
+  {
+   "kind": "territory",
+   "name": "Anishinabewaki ᐊᓂᔑᓈᐯᐗᑭ",
+   "url": "https://native-land.ca/maps/territories/anishinabek-%e1%90%8a%e1%93%82%e1%94%91%e1%93%88%e1%90%af%e1%92%83",
+   "share": 0.13
+  },
+  {
+   "kind": "territory",
+   "name": "Wendake-Nionwentsïo",
+   "url": "https://native-land.ca/maps/territories/huron-wendat",
+   "share": 0.13
+  },
+  {
+   "kind": "territory",
+   "name": "Kanienʼkehá꞉ka (Mohawk)",
+   "url": "https://native-land.ca/maps/territories/mohawk",
+   "share": 0.11
+  },
+  {
+   "kind": "territory",
+   "name": "Wabanaki (Dawnland Confederacy)",
+   "url": "https://native-land.ca/maps/territories/wabanaki-confederacy",
+   "share": 0.11
+  },
+  {
+   "kind": "territory",
+   "name": "N’dakina (Abenaki / Abénaquis)",
+   "url": "https://native-land.ca/maps/territories/abenaki-abenaquis",
+   "share": 0.1
+  },
+  {
+   "kind": "territory",
+   "name": "Munsee Lenape",
+   "url": "https://native-land.ca/maps/territories/munsee-lenape",
+   "share": 0.1
+  },
+  {
+   "kind": "territory",
+   "name": "Onöndowa’ga:’ (Seneca)",
+   "url": "https://native-land.ca/maps/territories/onondowaga-seneca",
+   "share": 0.06
+  },
+  {
+   "kind": "territory",
+   "name": "Schaghticoke",
+   "url": "https://native-land.ca/maps/territories/schaghticoke",
+   "share": 0.05
+  },
+  {
+   "kind": "territory",
+   "name": "Onʌyote’a•ka (Oneida)",
+   "url": "https://native-land.ca/maps/territories/oneida",
+   "share": 0.05
+  },
+  {
+   "kind": "territory",
+   "name": "Erie",
+   "url": "https://native-land.ca/maps/territories/erie",
+   "share": 0.05
+  },
+  {
+   "kind": "territory",
+   "name": "Onundagaonoga (Onondaga)",
+   "url": "https://native-land.ca/maps/territories/onondaga",
+   "share": 0.04
+  },
+  {
+   "kind": "territory",
+   "name": "Lenapehoking (Lenni-Lenape)",
+   "url": "https://native-land.ca/maps/territories/lenape",
+   "share": 0.03
+  },
+  {
+   "kind": "territory",
+   "name": "Mississaugas of the Credit First Nation",
+   "url": "https://native-land.ca/maps/territories/mississaugas-of-the-credit-first-nation",
+   "share": 0.03
+  },
+  {
+   "kind": "territory",
+   "name": "Wappinger",
+   "url": "https://native-land.ca/maps/territories/wappinger-2",
+   "share": 0.03
+  },
+  {
+   "kind": "territory",
+   "name": "Pennacook",
+   "url": "https://native-land.ca/maps/territories/pennacook-2",
+   "share": 0.02
+  },
+  {
+   "kind": "territory",
+   "name": "Wenrohronon",
+   "url": "https://native-land.ca/maps/territories/wenrohronon",
+   "share": 0.02
+  },
+  {
+   "kind": "territory",
+   "name": "Nipmuc",
+   "url": "https://native-land.ca/maps/territories/nipmuck",
+   "share": 0.02
+  },
+  {
+   "kind": "territory",
+   "name": "Omàmìwininìwag (Algonquin)",
+   "url": "https://native-land.ca/maps/territories/algonquin",
+   "share": 0.02
+  },
+  {
+   "kind": "territory",
+   "name": "Pocumtuc",
+   "url": "https://native-land.ca/maps/territories/pocumtuc",
+   "share": 0.01
+  },
+  {
+   "kind": "territory",
+   "name": "Attiwonderonk (Neutral)",
+   "url": "https://native-land.ca/maps/territories/attiwonderonk-neutral",
+   "share": 0.01
+  },
+  {
+   "kind": "territory",
+   "name": "𐓏𐒰𐓓𐒰𐓓𐒷  𐒼𐓂𐓊𐒻  𐓆𐒻𐒿𐒷  𐓀𐒰^𐓓𐒰^(Osage)",
+   "url": "https://native-land.ca/maps/territories/osage",
+   "share": 0.01
+  },
+  {
+   "kind": "territory",
+   "name": "Mohegan",
+   "url": "https://native-land.ca/maps/territories/mohegan-2",
+   "share": 0.01
+  },
+  {
+   "kind": "territory",
+   "name": "Agawam",
+   "url": "https://native-land.ca/maps/territories/agawam",
+   "share": 0.01
+  },
+  {
+   "kind": "territory",
+   "name": "Paugussett",
+   "url": "https://native-land.ca/maps/territories/paugussett",
+   "share": 0.01
+  },
+  {
+   "kind": "territory",
+   "name": "Odǫhwęja:deˀ (Cayuga)",
+   "url": "https://native-land.ca/maps/territories/cayuga",
+   "share": 0.01
+  },
+  {
+   "kind": "territory",
+   "name": "Quinnipiac",
+   "url": "https://native-land.ca/maps/territories/quinnipiac",
+   "share": 0.01
+  },
+  {
+   "kind": "territory",
+   "name": "Wangunks",
+   "url": "https://native-land.ca/maps/territories/wangunks",
+   "share": 0.01
+  },
+  {
+   "kind": "territory",
+   "name": "Tunxis",
+   "url": "https://native-land.ca/maps/territories/tunxis",
+   "share": 0.01
+  },
+  {
+   "kind": "territory",
+   "name": "Tuscarora",
+   "url": "https://native-land.ca/maps/territories/tuscarora-3",
+   "share": 0.01
+  },
+  {
+   "kind": "territory",
+   "name": "Matinecock",
+   "url": "https://native-land.ca/maps/territories/matinecock",
+   "share": 0.0
+  },
+  {
+   "kind": "territory",
+   "name": "Setalcott",
+   "url": "https://native-land.ca/maps/territories/setalcott",
+   "share": 0.0
+  },
+  {
+   "kind": "territory",
+   "name": "Pequonnock",
+   "url": "https://native-land.ca/maps/territories/poquonock",
+   "share": 0.0
+  },
+  {
+   "kind": "territory",
+   "name": "Hammonassets",
+   "url": "https://native-land.ca/maps/territories/hammonassets",
+   "share": 0.0
+  },
+  {
+   "kind": "territory",
+   "name": "Podunks",
+   "url": "https://native-land.ca/maps/territories/podunks",
+   "share": 0.0
+  },
+  {
+   "kind": "territory",
+   "name": "Petun",
+   "url": "https://native-land.ca/maps/territories/petun",
+   "share": 0.0
+  },
+  {
+   "kind": "territory",
+   "name": "Canarsie",
+   "url": "https://native-land.ca/maps/territories/canarsie",
+   "share": 0.0
+  },
+  {
+   "kind": "territory",
+   "name": "Lekawe (Rockaway)",
+   "url": "https://native-land.ca/maps/territories/rockaway",
+   "share": 0.0
+  },
+  {
+   "kind": "territory",
+   "name": "Nissaquogue",
+   "url": "https://native-land.ca/maps/territories/nissaquogue",
+   "share": 0.0
+  },
+  {
+   "kind": "territory",
+   "name": "Unkechaug",
+   "url": "https://native-land.ca/maps/territories/unkechaug",
+   "share": 0.0
+  },
+  {
+   "kind": "territory",
+   "name": "Shinnecock",
+   "url": "https://native-land.ca/maps/territories/shinnecock",
+   "share": 0.0
+  },
+  {
+   "kind": "territory",
+   "name": "Corchaug",
+   "url": "https://native-land.ca/maps/territories/corchaug",
+   "share": 0.0
+  },
+  {
+   "kind": "territory",
+   "name": "Mannansett",
+   "url": "https://native-land.ca/maps/territories/mannansett",
+   "share": 0.0
+  },
+  {
+   "kind": "territory",
+   "name": "Montaukett",
+   "url": "https://native-land.ca/maps/territories/montauk",
+   "share": 0.0
+  },
+  {
+   "kind": "territory",
+   "name": "Western Nehântick",
+   "url": "https://native-land.ca/maps/territories/western-nehantick",
+   "share": 0.0
+  },
+  {
+   "kind": "territory",
+   "name": "Pequot",
+   "url": "https://native-land.ca/maps/territories/pequot-mohegan",
+   "share": 0.0
+  },
+  {
+   "kind": "territory",
+   "name": "Massacoes",
+   "url": "https://native-land.ca/maps/territories/massacoes",
+   "share": 0.0
+  },
+  {
+   "kind": "territory",
+   "name": "Poquonook",
+   "url": "https://native-land.ca/maps/territories/poquonook",
+   "share": 0.0
+  },
+  {
+   "kind": "territory",
+   "name": "Nonotuck",
+   "url": "https://native-land.ca/maps/territories/nonotuck",
+   "share": 0.0
+  },
+  {
+   "kind": "treaty",
+   "name": "Cession 1",
+   "url": "https://native-land.ca/maps/treaties/cession-1",
+   "share": 0.08
+  },
+  {
+   "kind": "treaty",
+   "name": "Cession 29",
+   "url": "https://native-land.ca/maps/treaties/cession-29",
+   "share": 0.05
+  },
+  {
+   "kind": "treaty",
+   "name": "Williams (1923)",
+   "url": "https://native-land.ca/maps/treaties/williams-1923",
+   "share": 0.04
+  },
+  {
+   "kind": "treaty",
+   "name": "Crawford Purchase, 1783",
+   "url": "https://native-land.ca/maps/treaties/treaty-57",
+   "share": 0.04
+  },
+  {
+   "kind": "treaty",
+   "name": "Treaty 20, 1818",
+   "url": "https://native-land.ca/maps/treaties/treaty-20-1818",
+   "share": 0.03
+  },
+  {
+   "kind": "treaty",
+   "name": "Treaty 27, 1819",
+   "url": "https://native-land.ca/maps/treaties/treaty-27-1819",
+   "share": 0.01
+  },
+  {
+   "kind": "treaty",
+   "name": "Treaty 3, 1792",
+   "url": "https://native-land.ca/maps/treaties/treaty-3-1792",
+   "share": 0.0
+  },
+  {
+   "kind": "treaty",
+   "name": "Treaty 13, 1805",
+   "url": "https://native-land.ca/maps/treaties/treaty-13-1805",
+   "share": 0.0
+  },
+  {
+   "kind": "treaty",
+   "name": "Treaty 18, 1818",
+   "url": "https://native-land.ca/maps/treaties/treaty-18-1818",
+   "share": 0.0
+  },
+  {
+   "kind": "treaty",
+   "name": "Robinson-Huron (Treaty 61, 1850)",
+   "url": "https://native-land.ca/maps/treaties/robinson-huron-treaty-61-1850",
+   "share": 0.0
+  },
+  {
+   "kind": "treaty",
+   "name": "Cession 38",
+   "url": "https://native-land.ca/maps/treaties/cession-38",
+   "share": 0.0
+  },
+  {
+   "kind": "treaty",
+   "name": "The Simcoe Patent – Treaty 4, 1793",
+   "url": "https://native-land.ca/maps/treaties/the-simcoe-patent-treaty-4-1793",
+   "share": 0.0
+  },
+  {
+   "kind": "treaty",
+   "name": "Cession 39",
+   "url": "https://native-land.ca/maps/treaties/cession-39",
+   "share": 0.0
+  },
+  {
+   "kind": "treaty",
+   "name": "Niagara Purchase Treaty 381",
+   "url": "https://native-land.ca/maps/treaties/niagara-purchase-treaty-381",
+   "share": 0.0
+  },
+  {
+   "kind": "treaty",
+   "name": "Treaty 13A, 1805/Head of the Lake Purchase",
+   "url": "https://native-land.ca/maps/treaties/treaty-13a-1805",
+   "share": 0.0
+  },
+  {
+   "kind": "treaty",
+   "name": "Toronto Purchase",
+   "url": "https://native-land.ca/maps/treaties/toronto-purchase",
+   "share": 0.0
+  },
+  {
+   "kind": "treaty",
+   "name": "Treaty 3 1/2, 1793",
+   "url": "https://native-land.ca/maps/treaties/treaty-3-1-2-1793",
+   "share": 0.0
+  },
+  {
+   "kind": "treaty",
+   "name": "Treaty 16, 1815",
+   "url": "https://native-land.ca/maps/treaties/treaty-16-1815",
+   "share": 0.0
+  },
+  {
+   "kind": "treaty",
+   "name": "John Collins’ Purchase 1785",
+   "url": "https://native-land.ca/maps/treaties/john-collins-purchase-1785",
+   "share": 0.0
+  }
+ ]
+}

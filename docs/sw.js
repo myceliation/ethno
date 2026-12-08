@@ -1,6 +1,6 @@
 // Offline cache for the app shell and data. Observation data and map tiles still need a connection.
-const V = "ethno-v12";
-const SHELL = ["./", "index.html", "style.css", "app.js", "manifest.json", "themes.js", "explore.js", "relief.js", "icons/icon-192.png", "icons/icon-512.png", "icons/icon.svg", "vendor/leaflet/leaflet.js", "vendor/leaflet/leaflet.css",
+const V = "ethno-v13";
+const SHELL = ["./", "index.html", "style.css", "app.js", "media.js", "manifest.json", "themes.js", "explore.js", "relief.js", "icons/icon-192.png", "icons/icon-512.png", "icons/icon.svg", "vendor/leaflet/leaflet.js", "vendor/leaflet/leaflet.css",
   "data/regions.json", "wiki/index.json",
   "wiki/home.md", "wiki/design.md", "wiki/lenape-plant-uses.md", "wiki/bow-woods.md", "wiki/cordage-and-fiber.md", "wiki/famine-foods.md",
   "wiki/franklin-sterling-hill.md", "wiki/fossil-hunting.md", "wiki/mines-and-quarries.md", "wiki/herbaria-and-collections.md",

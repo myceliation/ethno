@@ -79,7 +79,9 @@ function tagHtml(path, v) {
   const how = v[1];
   const hz = path.startsWith("hazard/");
   const title = { d: "Curated", w: "Wikidata", i: "Inherited from group" }[how] + ` · tier ${SRC_TIER(v[0])}` + (v[2] ? ` · ${(S.meta.sources[v[0]] || {}).title || v[0]}, ${v[2]}` : "");
-  return `<a href="#t/${encodeURIComponent(path)}" class="tag ${hz ? "hz" : ""} ${how === "i" ? "i" : ""}" title="${esc(title)}. Tap to list everything with this tag.">${esc(label(path))}</a>`;
+  const weak = path.startsWith("use/psychoactive") && v[0] === "wplists";
+  const wtitle = weak ? ". Listed on a Wikipedia list only; may refer to trace amounts. Not confirmed by a second source" : "";
+  return `<a href="#t/${encodeURIComponent(path)}" class="tag ${hz ? "hz" : ""} ${how === "i" ? "i" : ""} ${weak ? "weak" : ""}" title="${esc(title + wtitle)}. Tap to list everything with this tag.">${esc(label(path))}</a>`;
 }
 function entryLine(x) {
   const tags = Object.entries(x.t || {}).filter(([p]) => p.startsWith("use/") || p.startsWith("hazard/")).slice(0, 5).map(([p, v]) => tagHtml(p, v)).join("");
@@ -199,7 +201,7 @@ function entryPage(id) {
     ${x.st ? `<p>Status: range <b>${esc(x.st[0] || "?")}</b>, behavior <b>${esc(x.st[1] || "?")}</b>.</p>` : ""}
     ${rows ? `<table>${rows}</table>` : "<p class='small'>No tags yet.</p>"}
     ${tagKey()}
-    ${(x.notes || []).map((n) => `<blockquote>${esc(n[0])} <span class="small">(${{ d: "curated", i: "inherited", w: "Wikidata" }[n[2]]})</span></blockquote>`).join("")}
+    ${(x.notes || []).map((n) => { const so = S.meta.sources[n[1]]; const st = so ? (so.url ? `<a href="${esc(so.url)}" target="_blank" rel="noopener">${esc(so.title)}</a>` : esc(so.title)) + `, tier ${so.tier}` : esc(String(n[1] || "unknown source")); return `<blockquote>${esc(n[0])} <span class="small">(${n[2] === "i" ? "inherited from group; " : n[2] === "w" ? "Wikidata; " : ""}${st})</span></blockquote>`; }).join("")}
     ${x.cmp ? `<p>Notable compounds recorded (Wikidata): ${x.cmp.map(esc).join(", ")}${x.nc > x.cmp.length ? `; ${x.nc} compounds recorded in all` : ""}.</p>` : x.nc ? `<p class="small">${x.nc} chemical compounds recorded on Wikidata.</p>` : ""}
     ${x.mo ? `<h3>Recorded Native American uses</h3>
       <p class="small">From Moerman, <i>Native American Ethnobotany</i> (1998)${x.mo.p.length ? ", p. " + x.mo.p.join(", ") : ""}${x.mo.as ? `, listed there as <i>${esc(x.mo.as)}</i>` : ""}. ${x.mo.n} records. Counts are records, not separate peoples.</p>
@@ -232,7 +234,8 @@ function tagKey() {
   return `<details class="key"><summary>Key: what the tags mean, how sure they are, and every tag</summary>
     <p><span class="tag">Curated</span> solid border: taken from a named book or study.
     <span class="tag i">Inherited</span> dashed: recorded for the genus or family, not this species.
-    <span class="tag hz">Hazard</span> red: can harm you. Tap any tag to list every entry that has it.</p>
+    <span class="tag hz">Hazard</span> red: can harm you.
+    <span class="tag weak">Weak</span> dotted: listed on a Wikipedia list only, with no second source. Tap any tag to list every entry that has it.</p>
     <p><b>Source tiers</b> (shown when you hover or long-press a tag): 1 is a primary scholarly source (field study, ethnography, monograph); 2 a reference work; 3 a database such as Wikidata; 4 a general site; 5 not yet rated. Lower is more trustworthy.${tiers.length ? ` This region uses tiers ${tiers.join(", ")}.` : ""}</p>
     <p><b>Every tag</b> (${all.length}):</p>
     ${Object.entries(byTop).map(([top, ts]) => `<details><summary>${esc(label(top))} (${ts.length})</summary><p>${ts.map((t) => `<a class="tag ${t.startsWith("hazard/") ? "hz" : ""}" href="#t/${encodeURIComponent(t)}">${esc(label(t))}</a>`).join(" ")}</p></details>`).join("")}

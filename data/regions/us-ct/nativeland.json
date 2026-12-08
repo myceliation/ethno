@@ -1,0 +1,150 @@
+{
+ "retrieved": "2026-12-07",
+ "step": 0.25,
+ "items": [
+  {
+   "kind": "language",
+   "name": "Wappinger",
+   "url": "https://native-land.ca/maps/languages/wappinger",
+   "share": 0.53
+  },
+  {
+   "kind": "language",
+   "name": "Mohegan",
+   "url": "https://native-land.ca/maps/languages/mohegan",
+   "share": 0.38
+  },
+  {
+   "kind": "language",
+   "name": "Montauk",
+   "url": "https://native-land.ca/maps/languages/montauk-2",
+   "share": 0.19
+  },
+  {
+   "kind": "language",
+   "name": "Munsee Delaware",
+   "url": "https://native-land.ca/maps/languages/huluniixsuwaakan-munsee",
+   "share": 0.12
+  },
+  {
+   "kind": "language",
+   "name": "Mahican",
+   "url": "https://native-land.ca/maps/languages/mahican",
+   "share": 0.09
+  },
+  {
+   "kind": "language",
+   "name": "Nipmuc/k",
+   "url": "https://native-land.ca/maps/languages/nipmuc",
+   "share": 0.06
+  },
+  {
+   "kind": "territory",
+   "name": "Wappinger",
+   "url": "https://native-land.ca/maps/territories/wappinger-2",
+   "share": 0.41
+  },
+  {
+   "kind": "territory",
+   "name": "Schaghticoke",
+   "url": "https://native-land.ca/maps/territories/schaghticoke",
+   "share": 0.28
+  },
+  {
+   "kind": "territory",
+   "name": "Mohican",
+   "url": "https://native-land.ca/maps/territories/mohican",
+   "share": 0.22
+  },
+  {
+   "kind": "territory",
+   "name": "Mohegan",
+   "url": "https://native-land.ca/maps/territories/mohegan-2",
+   "share": 0.19
+  },
+  {
+   "kind": "territory",
+   "name": "Paugussett",
+   "url": "https://native-land.ca/maps/territories/paugussett",
+   "share": 0.16
+  },
+  {
+   "kind": "territory",
+   "name": "Munsee Lenape",
+   "url": "https://native-land.ca/maps/territories/munsee-lenape",
+   "share": 0.12
+  },
+  {
+   "kind": "territory",
+   "name": "Quinnipiac",
+   "url": "https://native-land.ca/maps/territories/quinnipiac",
+   "share": 0.12
+  },
+  {
+   "kind": "territory",
+   "name": "Mannansett",
+   "url": "https://native-land.ca/maps/territories/mannansett",
+   "share": 0.06
+  },
+  {
+   "kind": "territory",
+   "name": "Pequonnock",
+   "url": "https://native-land.ca/maps/territories/poquonock",
+   "share": 0.06
+  },
+  {
+   "kind": "territory",
+   "name": "Hammonassets",
+   "url": "https://native-land.ca/maps/territories/hammonassets",
+   "share": 0.06
+  },
+  {
+   "kind": "territory",
+   "name": "Wangunks",
+   "url": "https://native-land.ca/maps/territories/wangunks",
+   "share": 0.06
+  },
+  {
+   "kind": "territory",
+   "name": "Nipmuc",
+   "url": "https://native-land.ca/maps/territories/nipmuck",
+   "share": 0.06
+  },
+  {
+   "kind": "territory",
+   "name": "Montaukett",
+   "url": "https://native-land.ca/maps/territories/montauk",
+   "share": 0.03
+  },
+  {
+   "kind": "territory",
+   "name": "Western Nehântick",
+   "url": "https://native-land.ca/maps/territories/western-nehantick",
+   "share": 0.03
+  },
+  {
+   "kind": "territory",
+   "name": "Pequot",
+   "url": "https://native-land.ca/maps/territories/pequot-mohegan",
+   "share": 0.03
+  },
+  {
+   "kind": "territory",
+   "name": "Tunxis",
+   "url": "https://native-land.ca/maps/territories/tunxis",
+   "share": 0.03
+  },
+  {
+   "kind": "territory",
+   "name": "Massacoes",
+   "url": "https://native-land.ca/maps/territories/massacoes",
+   "share": 0.03
+  },
+  {
+   "kind": "territory",
+   "name": "Podunks",
+   "url": "https://native-land.ca/maps/territories/podunks",
+   "share": 0.03
+  }
+ ]
+}

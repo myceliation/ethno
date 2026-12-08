@@ -1,0 +1,138 @@
+{
+ "retrieved": "2026-12-07",
+ "step": 0.25,
+ "items": [
+  {
+   "kind": "language",
+   "name": "Abenaki",
+   "url": "https://native-land.ca/maps/languages/abenaki",
+   "share": 0.68
+  },
+  {
+   "kind": "language",
+   "name": "Maliseet-Passamaquoddy",
+   "url": "https://native-land.ca/maps/languages/maliseet-potawatomi",
+   "share": 0.42
+  },
+  {
+   "kind": "language",
+   "name": "Passamaquoddy",
+   "url": "https://native-land.ca/maps/languages/passamaquoddy-2",
+   "share": 0.13
+  },
+  {
+   "kind": "language",
+   "name": "Mi’kmaq",
+   "url": "https://native-land.ca/maps/languages/mikmaw",
+   "share": 0.08
+  },
+  {
+   "kind": "language",
+   "name": "Pennacook",
+   "url": "https://native-land.ca/maps/languages/pennacook",
+   "share": 0.05
+  },
+  {
+   "kind": "language",
+   "name": "Innu-aimun (Central Montagnais)",
+   "url": "https://native-land.ca/maps/languages/innu-montagnais-central",
+   "share": 0.02
+  },
+  {
+   "kind": "territory",
+   "name": "Wabanaki (Dawnland Confederacy)",
+   "url": "https://native-land.ca/maps/territories/wabanaki-confederacy",
+   "share": 0.98
+  },
+  {
+   "kind": "territory",
+   "name": "N’dakina (Abenaki / Abénaquis)",
+   "url": "https://native-land.ca/maps/territories/abenaki-abenaquis",
+   "share": 0.77
+  },
+  {
+   "kind": "territory",
+   "name": "Wolastoqiyik (Maliseet)",
+   "url": "https://native-land.ca/maps/territories/wolastoqiyik",
+   "share": 0.28
+  },
+  {
+   "kind": "territory",
+   "name": "Nanrantsouak",
+   "url": "https://native-land.ca/maps/territories/nanrantsouak",
+   "share": 0.22
+  },
+  {
+   "kind": "territory",
+   "name": "Penobscot",
+   "url": "https://native-land.ca/maps/territories/penobscot-2",
+   "share": 0.22
+  },
+  {
+   "kind": "territory",
+   "name": "Wendake-Nionwentsïo",
+   "url": "https://native-land.ca/maps/territories/huron-wendat",
+   "share": 0.16
+  },
+  {
+   "kind": "territory",
+   "name": "Passamaquoddy",
+   "url": "https://native-land.ca/maps/territories/passamaquoddy",
+   "share": 0.14
+  },
+  {
+   "kind": "territory",
+   "name": "Mi’kma’ki",
+   "url": "https://native-land.ca/maps/territories/mikmaq",
+   "share": 0.08
+  },
+  {
+   "kind": "territory",
+   "name": "Pequawket",
+   "url": "https://native-land.ca/maps/territories/pequawket",
+   "share": 0.03
+  },
+  {
+   "kind": "territory",
+   "name": "Pennacook",
+   "url": "https://native-land.ca/maps/territories/pennacook-2",
+   "share": 0.02
+  },
+  {
+   "kind": "territory",
+   "name": "Nitassinan (Innu)",
+   "url": "https://native-land.ca/maps/territories/nitassinan-innu",
+   "share": 0.01
+  },
+  {
+   "kind": "territory",
+   "name": "Pentucket",
+   "url": "https://native-land.ca/maps/territories/pentucket",
+   "share": 0.0
+  },
+  {
+   "kind": "territory",
+   "name": "Aucocisco",
+   "url": "https://native-land.ca/maps/territories/aucocisco",
+   "share": 0.0
+  },
+  {
+   "kind": "treaty",
+   "name": "Peace and Friendship",
+   "url": "https://native-land.ca/maps/treaties/peace-and-friendship",
+   "share": 0.16
+  },
+  {
+   "kind": "treaty",
+   "name": "Traité Huron-Britannique de 1760",
+   "url": "https://native-land.ca/maps/treaties/nionwentsio-1670-murray-treaty",
+   "share": 0.15
+  },
+  {
+   "kind": "treaty",
+   "name": "Arosaguntacook",
+   "url": "https://native-land.ca/maps/treaties/arosaguntacook",
+   "share": 0.07
+  }
+ ]
+}

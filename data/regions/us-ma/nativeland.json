@@ -1,0 +1,258 @@
+{
+ "retrieved": "2026-12-07",
+ "step": 0.25,
+ "items": [
+  {
+   "kind": "language",
+   "name": "Wappinger",
+   "url": "https://native-land.ca/maps/languages/wappinger",
+   "share": 0.16
+  },
+  {
+   "kind": "language",
+   "name": "Nipmuc/k",
+   "url": "https://native-land.ca/maps/languages/nipmuc",
+   "share": 0.16
+  },
+  {
+   "kind": "language",
+   "name": "Pocumtuk",
+   "url": "https://native-land.ca/maps/languages/pocumtuk",
+   "share": 0.15
+  },
+  {
+   "kind": "language",
+   "name": "Mohegan",
+   "url": "https://native-land.ca/maps/languages/mohegan",
+   "share": 0.14
+  },
+  {
+   "kind": "language",
+   "name": "Massachuset",
+   "url": "https://native-land.ca/maps/languages/massachuset",
+   "share": 0.14
+  },
+  {
+   "kind": "language",
+   "name": "Pennacook",
+   "url": "https://native-land.ca/maps/languages/pennacook",
+   "share": 0.11
+  },
+  {
+   "kind": "language",
+   "name": "Mahican",
+   "url": "https://native-land.ca/maps/languages/mahican",
+   "share": 0.1
+  },
+  {
+   "kind": "language",
+   "name": "Nauset",
+   "url": "https://native-land.ca/maps/languages/nauset-2",
+   "share": 0.09
+  },
+  {
+   "kind": "language",
+   "name": "Nehantic",
+   "url": "https://native-land.ca/maps/languages/nehantic",
+   "share": 0.06
+  },
+  {
+   "kind": "language",
+   "name": "Wampanoag",
+   "url": "https://native-land.ca/maps/languages/wampanoag-2",
+   "share": 0.06
+  },
+  {
+   "kind": "territory",
+   "name": "Wôpanâak (Wampanoag)",
+   "url": "https://native-land.ca/maps/territories/wampanoag",
+   "share": 0.25
+  },
+  {
+   "kind": "territory",
+   "name": "Nipmuc",
+   "url": "https://native-land.ca/maps/territories/nipmuck",
+   "share": 0.2
+  },
+  {
+   "kind": "territory",
+   "name": "Mohican",
+   "url": "https://native-land.ca/maps/territories/mohican",
+   "share": 0.16
+  },
+  {
+   "kind": "territory",
+   "name": "Wabanaki (Dawnland Confederacy)",
+   "url": "https://native-land.ca/maps/territories/wabanaki-confederacy",
+   "share": 0.16
+  },
+  {
+   "kind": "territory",
+   "name": "Pauquunaukit (Pokanoket)",
+   "url": "https://native-land.ca/maps/territories/pokanoket",
+   "share": 0.14
+  },
+  {
+   "kind": "territory",
+   "name": "Agawam",
+   "url": "https://native-land.ca/maps/territories/agawam",
+   "share": 0.12
+  },
+  {
+   "kind": "territory",
+   "name": "Massa-adchu-es-et (Massachusett)",
+   "url": "https://native-land.ca/maps/territories/massa-adchu-es-et-massachuset-2",
+   "share": 0.1
+  },
+  {
+   "kind": "territory",
+   "name": "Pawtucket",
+   "url": "https://native-land.ca/maps/territories/pawtucket",
+   "share": 0.1
+  },
+  {
+   "kind": "territory",
+   "name": "Wappinger",
+   "url": "https://native-land.ca/maps/territories/wappinger-2",
+   "share": 0.09
+  },
+  {
+   "kind": "territory",
+   "name": "Schaghticoke",
+   "url": "https://native-land.ca/maps/territories/schaghticoke",
+   "share": 0.08
+  },
+  {
+   "kind": "territory",
+   "name": "Pennacook",
+   "url": "https://native-land.ca/maps/territories/pennacook-2",
+   "share": 0.08
+  },
+  {
+   "kind": "territory",
+   "name": "N’dakina (Abenaki / Abénaquis)",
+   "url": "https://native-land.ca/maps/territories/abenaki-abenaquis",
+   "share": 0.08
+  },
+  {
+   "kind": "territory",
+   "name": "Mohegan",
+   "url": "https://native-land.ca/maps/territories/mohegan-2",
+   "share": 0.07
+  },
+  {
+   "kind": "territory",
+   "name": "Nauset",
+   "url": "https://native-land.ca/maps/territories/nauset",
+   "share": 0.07
+  },
+  {
+   "kind": "territory",
+   "name": "Pocumtuc",
+   "url": "https://native-land.ca/maps/territories/pocumtuc",
+   "share": 0.07
+  },
+  {
+   "kind": "territory",
+   "name": "Paugussett",
+   "url": "https://native-land.ca/maps/territories/paugussett",
+   "share": 0.04
+  },
+  {
+   "kind": "territory",
+   "name": "Quinnipiac",
+   "url": "https://native-land.ca/maps/territories/quinnipiac",
+   "share": 0.04
+  },
+  {
+   "kind": "territory",
+   "name": "Wangunks",
+   "url": "https://native-land.ca/maps/territories/wangunks",
+   "share": 0.04
+  },
+  {
+   "kind": "territory",
+   "name": "Nahaganset",
+   "url": "https://native-land.ca/maps/territories/nahaganset",
+   "share": 0.04
+  },
+  {
+   "kind": "territory",
+   "name": "Pequonnock",
+   "url": "https://native-land.ca/maps/territories/poquonock",
+   "share": 0.02
+  },
+  {
+   "kind": "territory",
+   "name": "Hammonassets",
+   "url": "https://native-land.ca/maps/territories/hammonassets",
+   "share": 0.02
+  },
+  {
+   "kind": "territory",
+   "name": "Western Nehântick",
+   "url": "https://native-land.ca/maps/territories/western-nehantick",
+   "share": 0.01
+  },
+  {
+   "kind": "territory",
+   "name": "Pequot",
+   "url": "https://native-land.ca/maps/territories/pequot-mohegan",
+   "share": 0.01
+  },
+  {
+   "kind": "territory",
+   "name": "Eastern Nehântick",
+   "url": "https://native-land.ca/maps/territories/eastern-nehantick",
+   "share": 0.01
+  },
+  {
+   "kind": "territory",
+   "name": "Sakonnet",
+   "url": "https://native-land.ca/maps/territories/sakonnet",
+   "share": 0.01
+  },
+  {
+   "kind": "territory",
+   "name": "Tunxis",
+   "url": "https://native-land.ca/maps/territories/tunxis",
+   "share": 0.01
+  },
+  {
+   "kind": "territory",
+   "name": "Massacoes",
+   "url": "https://native-land.ca/maps/territories/massacoes",
+   "share": 0.01
+  },
+  {
+   "kind": "territory",
+   "name": "Podunks",
+   "url": "https://native-land.ca/maps/territories/podunks",
+   "share": 0.01
+  },
+  {
+   "kind": "territory",
+   "name": "Sicaog (Saukiog)",
+   "url": "https://native-land.ca/maps/territories/sicoags",
+   "share": 0.01
+  },
+  {
+   "kind": "territory",
+   "name": "Nonotuck",
+   "url": "https://native-land.ca/maps/territories/nonotuck",
+   "share": 0.01
+  },
+  {
+   "kind": "territory",
+   "name": "Naumkeag",
+   "url": "https://native-land.ca/maps/territories/naumkeag",
+   "share": 0.01
+  },
+  {
+   "kind": "territory",
+   "name": "Pentucket",
+   "url": "https://native-land.ca/maps/territories/pentucket",
+   "share": 0.01
+  }
+ ]
+}

@@ -81,7 +81,7 @@ def run_step(i, keys, log):
     if key and not keys.get(key):
         log(f"[skip] {name}: needs {key}. Enter it at the top and run again.")
         return "skip"
-    env = dict(os.environ, **{k: str(v) for k, v in keys.items() if v and k != "REGION"}, PYTHONIOENCODING="utf-8", ETHNO_REGION=reg["id"])
+    env = dict(os.environ, **{k: str(v) for k, v in keys.items() if v and k != "REGION"}, PYTHONIOENCODING="utf-8", PYTHONUTF8="1", ETHNO_REGION=reg["id"])
     if keys.get("IGNORE_ROBOTS"):
         env["ETHNO_IGNORE_ROBOTS"] = "1"
     script = os.path.normpath(P("pipeline", args[0]))

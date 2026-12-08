@@ -1,0 +1,28 @@
+[
+ {
+  "id": "ih:DOV",
+  "type": "collection-herbarium",
+  "name": "Delaware State University",
+  "code": "DOV",
+  "lat": 39.192844,
+  "lng": -75.524948,
+  "city": "Dover",
+  "specimens": 150000,
+  "status": "Active",
+  "url": "https://sweetgum.nybg.org/science/ih/herbarium-details/?irn=124382",
+  "source": "index-herbariorum"
+ },
+ {
+  "id": "ih:DELS",
+  "type": "collection-herbarium",
+  "name": "University of Delaware",
+  "code": "DELS",
+  "lat": 39.684151,
+  "lng": -75.740074,
+  "city": "Newark",
+  "specimens": 0,
+  "status": "Inactive",
+  "url": "https://sweetgum.nybg.org/science/ih/herbarium-details/?irn=126647",
+  "source": "index-herbariorum"
+ }
+]

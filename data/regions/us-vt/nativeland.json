@@ -1,0 +1,66 @@
+{
+ "retrieved": "2026-12-07",
+ "step": 0.25,
+ "items": [
+  {
+   "kind": "language",
+   "name": "Pennacook",
+   "url": "https://native-land.ca/maps/languages/pennacook",
+   "share": 0.5
+  },
+  {
+   "kind": "language",
+   "name": "Mahican",
+   "url": "https://native-land.ca/maps/languages/mahican",
+   "share": 0.4
+  },
+  {
+   "kind": "language",
+   "name": "Pocumtuk",
+   "url": "https://native-land.ca/maps/languages/pocumtuk",
+   "share": 0.17
+  },
+  {
+   "kind": "language",
+   "name": "Laurentian",
+   "url": "https://native-land.ca/maps/languages/laurentian",
+   "share": 0.12
+  },
+  {
+   "kind": "language",
+   "name": "Kanienʼkehá꞉ka (Mohawk)",
+   "url": "https://native-land.ca/maps/languages/mohawk-2",
+   "share": 0.11
+  },
+  {
+   "kind": "territory",
+   "name": "Wabanaki (Dawnland Confederacy)",
+   "url": "https://native-land.ca/maps/territories/wabanaki-confederacy",
+   "share": 0.99
+  },
+  {
+   "kind": "territory",
+   "name": "N’dakina (Abenaki / Abénaquis)",
+   "url": "https://native-land.ca/maps/territories/abenaki-abenaquis",
+   "share": 0.97
+  },
+  {
+   "kind": "territory",
+   "name": "Mohican",
+   "url": "https://native-land.ca/maps/territories/mohican",
+   "share": 0.19
+  },
+  {
+   "kind": "territory",
+   "name": "Pennacook",
+   "url": "https://native-land.ca/maps/territories/pennacook-2",
+   "share": 0.19
+  },
+  {
+   "kind": "territory",
+   "name": "Kanienʼkehá꞉ka (Mohawk)",
+   "url": "https://native-land.ca/maps/territories/mohawk",
+   "share": 0.01
+  }
+ ]
+}

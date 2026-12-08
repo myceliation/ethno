@@ -122,3 +122,15 @@ details.key { margin: .6em 0 1em; border: 1px solid var(--rule); padding: .3em .
 details.key summary { cursor: pointer; font-size: .9em; }
 details.key details { margin: .2em 0 .2em 1em; }
 details.key p { line-height: 1.9; }
+/* entry-page media (media.js) */
+.tag.weak { border-style: dotted; color: var(--muted); }
+.mstrip, .mrow { display: flex; flex-wrap: wrap; gap: .5em; margin: .5em 0; }
+.mfig { margin: 0; max-width: 260px; border: 1px solid var(--rule); background: #fff; padding: .3em; }
+.mstrip .mfig img { max-height: 160px; }
+.mrow .mfig { max-width: 190px; }
+.mrow .mfig img { max-height: 110px; }
+.mfig img { display: block; width: auto; height: auto; max-width: 100%; }
+.mfig figcaption { margin-top: .2em; font-size: .72em; overflow-wrap: anywhere; }
+details.panel { margin: .5em 0; border: 1px solid var(--rule); padding: .3em .6em; }
+details.panel summary { cursor: pointer; font-size: .95em; }
+details.panel h4 { margin: .8em 0 .2em; font-size: .9em; }

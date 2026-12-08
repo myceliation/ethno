@@ -35,7 +35,7 @@ harvest_*.py ──► data/regions/<id>/*.json ──► compile.py <id> ──
 | `schema/schema.sql` | Planned SQLite schema for the worldwide build and the app. The JSON files follow the same model. |
 | `pipeline/region.py` | Reads `data/regions.json`. Every harvester takes its region from the `ETHNO_REGION` environment variable; `compile.py` takes it as its first argument. |
 | `pipeline/harvest_inat.py` | Every species with verifiable observations in a place (species_counts, 500 per page, 1 req/s). |
-| `pipeline/harvest_wikidata.py` | Joins on Wikidata P3151 (iNat taxon ID); pulls P789 edibility, P366 use, and compounds via reverse P703 (mostly LOTUS data). |
+| `pipeline/harvest_wikidata.py` | Joins on Wikidata P3151 (iNat taxon ID); pulls P789 edibility, P366 use, and compounds via reverse P703 (mostly LOTUS data). With `ETHNO_WD_REUSE=1` it copies answers for taxa another region already asked about and queries only the rest (use when adding a neighbouring region; leave unset for the monthly refresh). |
 | `pipeline/harvest_ancestors.py` | Names and ranks of every ancestor taxon, for subtree browsing. Resumable. |
 | `pipeline/parse_moerman.py` | Turns the text of Moerman, *Native American Ethnobotany* (1998), into use counts per species, category and subcategory, with peoples and printed pages. Stores facts only, never text. Scan unit + 3 = printed page (units 30–611 are the catalog). |
 | `pipeline/resolve_synonyms.py` | Maps old names to current ones through the GBIF species-match API. |
@@ -59,7 +59,7 @@ harvest_*.py ──► data/regions/<id>/*.json ──► compile.py <id> ──
 | `pipeline/harvest_objects_si.py` | Smithsonian anthropology objects per form (needs a free api.data.gov key). |
 | `pipeline/fetch_pages.py`, `import_saved_pages.py` | Save web pages to `data/inbox/` and parse them. Parsers for Mindat locality and mineral pages, Native American Ethnobotany Database pages, and a generic parser that records which species a page names. |
 | `pipeline/polite.py` | Shared fetcher: honest User-Agent, robots.txt and Content-Signal checks, one request per second per host. `ETHNO_IGNORE_ROBOTS=1` is the editor's own switch. |
-| `pipeline/compile.py` | Merges everything into `docs/data/` and writes `docs/agents/STATE.md`. |
+| `pipeline/compile.py` | Merges everything into `docs/data/` and writes `docs/agents/STATE.md`. Kinds come from iNaturalist's iconic taxon, then `KIND_BY_ANCESTOR` refines `animal` and `other` from the ancestry (sharks and rays are fish; crustacean, myriapod, springtail, annelid, cnidarian, echinoderm; slime-mold, virus, bacterium, protist). Re-runs itself in Python UTF-8 mode, so it works on Windows without `PYTHONUTF8`. |
 | `data/curated_nj.json` | Hand-curated layer: sources, species rows with page citations, group claims, materials, rules with exceptions, propagation sources. |
 | `data/regs_nj.json` | Legal-harvest layer for New Jersey: animals the 2026 hunting, trapping and fishing digests let people take (136 taxa, 14 regulation pages, tier 2). Each row quotes the regulation in a note. Tags: `use/food/protein` only where the rule names consumption or a game/food fish or shellfish; `use/material/hide-bone-sinew/fur` for furbearer trapping seasons; `use/material/bait` for listed baitfish. Bullfrog food use cites FAO's cultured-species sheet. Species list extracted by DeepSeek, quotes checked against the saved page text; compile.py appends it to the curated rows. |
 | `data/registry.json` | Every source used or planned, with access type and status. |

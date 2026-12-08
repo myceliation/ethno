@@ -90,8 +90,15 @@ def grscicoll():
 
 SPARQL = "https://query.wikidata.org/sparql"
 def wd(q):
+    """Wikidata's query service often answers 429, 502 or 504 under load: wait and try again."""
     body = urllib.parse.urlencode({"query": q}).encode()
-    return json.loads(get(SPARQL, accept="application/sparql-results+json", data=body))["results"]["bindings"]
+    for attempt in range(4):
+        try:
+            return json.loads(get(SPARQL, accept="application/sparql-results+json", data=body))["results"]["bindings"]
+        except Exception:
+            if attempt == 3:
+                raise
+            time.sleep(20 * (attempt + 1))
 
 def gardens():
     q = """SELECT DISTINCT ?item ?itemLabel ?clsLabel ?coord ?web WHERE {
@@ -136,6 +143,7 @@ WD_CLASSES = {
     "superfund": ["Superfund site"], "cemetery": ["cemetery"], "mill-or-furnace-site": ["watermill", "gristmill", "blast furnace", "ironworks", "mill"],
     "quarry": ["quarry"], "public-land": ["state park", "state forest", "wildlife management area", "national wildlife refuge", "state natural area", "national recreation area"],
 }
+PREV_WD = []
 def wdplaces():
     out = []
     for typ, labels in WD_CLASSES.items():
@@ -149,8 +157,10 @@ def wdplaces():
           SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } }""" % (vals, BBOX[0], BBOX[1], BBOX[2], BBOX[3])
         try:
             rows = wd(q)
-        except Exception as e:
-            print("  ", typ, "failed", e); continue
+        except Exception as e:  # keep what the last run found for this class rather than losing it
+            kept = [r for r in PREV_WD if r.get("type") == typ]
+            out.extend(kept)
+            print("  ", typ, "failed", e, "- kept", len(kept), "from the last run"); continue
         for b in rows:
             lng, lat = map(float, re.findall(r"[-\d.]+", b["coord"]["value"])[:2])
             out.append({"id": "wd:" + b["item"]["value"].rsplit("/", 1)[1], "type": typ, "name": b["itemLabel"]["value"],
@@ -172,15 +182,18 @@ def wdplaces():
                         "lat": lat, "lng": lng, "nrhp": b["nrhp"]["value"], "url": b["item"]["value"], "source": "wd"})
         print("   historic-place", len(rows))
     except Exception as e:
-        print("   historic-place failed", e)
+        kept = [r for r in PREV_WD if r.get("type") == "historic-place"]
+        out.extend(kept)
+        print("   historic-place failed", e, "- kept", len(kept), "from the last run")
     return out
 
 if __name__ == "__main__":
     res = {}
     import os
-    prev = json.load(open(sys.argv[1])) if os.path.exists(sys.argv[1]) else {}
+    prev = json.load(open(sys.argv[1], encoding="utf-8")) if os.path.exists(sys.argv[1]) else {}
     only = sys.argv[2].split(",") if len(sys.argv) > 2 else None
     res = prev
+    PREV_WD = list(prev.get("wdplaces", []))
     for name, fn in [("mrds", mrds), ("pbdb", pbdb), ("grscicoll", grscicoll), ("gardens", gardens), ("minerals", minerals), ("wdplaces", wdplaces)]:
         if only and name not in only:
             continue
@@ -191,4 +204,4 @@ if __name__ == "__main__":
             print(name, "FAILED", e)
             res.setdefault(name, [])
         time.sleep(1)
-    json.dump(res, open(sys.argv[1], "w"), ensure_ascii=False)
+    json.dump(res, open(sys.argv[1], "w", encoding="utf-8"), ensure_ascii=False)

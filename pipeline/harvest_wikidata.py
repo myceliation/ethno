@@ -6,7 +6,7 @@ For each taxon with a Wikidata item (matched on P3151, iNaturalist taxon ID):
   P366  has use
   P703  reverse: chemical compounds recorded as "found in taxon" (largely LOTUS data)
 """
-import json, sys, time, urllib.parse, urllib.request
+import os, json, sys, time, urllib.parse, urllib.request
 
 EP = "https://query.wikidata.org/sparql"
 UA = {"User-Agent": "ethno-harvester (myceliation.github.io/ethno)", "Accept": "application/sparql-results+json"}
@@ -42,6 +42,27 @@ def main(inp, out):
     taxa = json.load(open(inp))
     ids = [str(t["id"]) for t in taxa]
     res, B = {}, 200
+    # ETHNO_WD_REUSE=1: copy answers for taxa another region has already asked about (most species are
+    # shared between neighbouring states) and query only the rest. Leave unset for a full monthly refresh.
+    if os.environ.get("ETHNO_WD_REUSE"):
+        import glob
+        known = {}
+        for f in glob.glob(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(out))), "*", "wikidata.json")):
+            inat_f = os.path.join(os.path.dirname(f), "inat.json")
+            if os.path.abspath(f) == os.path.abspath(out) or not os.path.exists(inat_f):
+                continue
+            try:
+                got = json.load(open(f, encoding="utf-8"))
+                asked = [str(t["id"]) for t in json.load(open(inat_f, encoding="utf-8"))]
+            except Exception:
+                continue
+            for a in asked:
+                known.setdefault(a, got.get(a))
+        for i in ids:
+            if known.get(i):
+                res[i] = known[i]
+        ids = [i for i in ids if i not in known]
+        print(len(res), "reused;", len(ids), "to ask Wikidata", file=sys.stderr)
     for i in range(0, len(ids), B):
         for b in run(ids[i:i + B]):
             res[b["inat"]["value"]] = {

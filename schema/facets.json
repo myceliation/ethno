@@ -32,7 +32,11 @@
    "reptile",
    "bird",
    "mammal",
-   "annelid"
+   "annelid",
+   "myriapod",
+   "springtail",
+   "cnidarian",
+   "echinoderm"
   ],
   "mineral": [
    "silicate",
@@ -68,6 +72,12 @@
    "landrace",
    "escaped",
    "feral-animal"
+  ],
+  "other": [
+   "slime-mold",
+   "virus",
+   "bacterium",
+   "protist"
   ]
  },
  "use": {

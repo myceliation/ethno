@@ -1,0 +1,54 @@
+[
+ {
+  "id": "ih:BRU",
+  "type": "collection-herbarium",
+  "name": "Brown University",
+  "code": "BRU",
+  "lat": 41.83088,
+  "lng": -71.398003,
+  "city": "Providence",
+  "specimens": 100000,
+  "status": "Active",
+  "url": "https://sweetgum.nybg.org/science/ih/herbarium-details/?irn=124134",
+  "source": "index-herbariorum"
+ },
+ {
+  "id": "ih:RWPM",
+  "type": "collection-herbarium",
+  "name": "Roger Williams Park",
+  "code": "RWPM",
+  "lat": 41.783865,
+  "lng": -71.418571,
+  "city": "Providence",
+  "specimens": 10000,
+  "status": "Active",
+  "url": "https://sweetgum.nybg.org/science/ih/herbarium-details/?irn=125804",
+  "source": "index-herbariorum"
+ },
+ {
+  "id": "ih:KIRI",
+  "type": "collection-herbarium",
+  "name": "University of Rhode Island",
+  "code": "KIRI",
+  "lat": 41.485847,
+  "lng": -71.522308,
+  "city": "Kingston",
+  "specimens": 18000,
+  "status": "Active",
+  "url": "https://sweetgum.nybg.org/science/ih/herbarium-details/?irn=126804",
+  "source": "index-herbariorum"
+ },
+ {
+  "id": "ih:RISD",
+  "type": "collection-herbarium",
+  "name": "Rhode Island School of Design",
+  "code": "RISD",
+  "lat": 41.827057669286475,
+  "lng": -71.40802183036503,
+  "city": "Providence",
+  "specimens": 952,
+  "status": "Active",
+  "url": "https://sweetgum.nybg.org/science/ih/herbarium-details/?irn=263460",
+  "source": "index-herbariorum"
+ }
+]

@@ -14,6 +14,9 @@ from collections import defaultdict, Counter
 import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import region as _region
+if not sys.flags.utf8_mode:  # Windows defaults to cp1252; the data files are UTF-8
+    import subprocess
+    sys.exit(subprocess.call([sys.executable, "-X", "utf8"] + sys.argv))
 REG = _region.get(sys.argv[1] if len(sys.argv) > 1 else None)
 D = "data"                       # shared files (vocabulary, curated layer, ancestors, Moerman)
 RD = REG["dir"]                  # this region's harvested files
@@ -110,6 +113,27 @@ for t in inat:
     # lichens: iNat files them under Fungi; class Lecanoromycetes = 54743
     if 54743 in t["ancestry"]:
         lemmas[lid]["k"] = "lichen"
+
+# Kinds iNaturalist's "iconic taxon" does not give: read them from the ancestry (class or higher).
+KIND_BY_ANCESTOR = {
+    "animal": {"animal/fish": {"Chondrichthyes", "Elasmobranchii", "Holocephali", "Petromyzonti", "Myxini"},
+               "animal/crustacean": {"Malacostraca", "Branchiopoda", "Hexanauplia", "Ostracoda", "Copepoda", "Thecostraca", "Maxillopoda", "Crustacea"},
+               "animal/myriapod": {"Diplopoda", "Chilopoda", "Symphyla", "Pauropoda", "Myriapoda"},
+               "animal/springtail": {"Entognatha", "Collembola"},
+               "animal/annelid": {"Clitellata", "Polychaeta", "Annelida"},
+               "animal/cnidarian": {"Hydrozoa", "Scyphozoa", "Anthozoa", "Cnidaria"},
+               "animal/echinoderm": {"Echinoidea", "Asteroidea", "Holothuroidea", "Ophiuroidea", "Echinodermata"}},
+    "other": {"other/slime-mold": {"Myxomycetes", "Ceratiomyxomycetes", "Protosteliomycetes", "Mycetozoa"},
+              "other/virus": {"Viruses"}, "other/bacterium": {"Bacteria"}, "other/protist": {"Protozoa", "Chromista"}},
+}
+for lem in lemmas.values():
+    table = KIND_BY_ANCESTOR.get(lem["k"])
+    if table:
+        names = {anc[str(a)][0] for a in lem["a"] if str(a) in anc}
+        for kind, group in table.items():
+            if names & group:
+                lem["k"] = kind
+                break
 
 def tag(lem, path, src, how, page=None):
     """how: 'd' direct, 'i' inherited from a group claim, 'w' Wikidata.
