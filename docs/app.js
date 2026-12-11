@@ -249,7 +249,7 @@ function moreLinks(x) {
     [`https://pfaf.org/user/Plant.aspx?LatinName=${n}`, "Plants for a Future (if it is a plant)"]];
   if (/food|edible|culinary/.test(t)) L.push([`https://www.google.com/search?q=${c}+foraging+recipe`, "Recipes"]);
   if (/psycho|ritual|ceremon|smok|halluc|intox|stimul|sedat|narcot/.test(t) || x.mo && /Psychological|Hallucinogen|Narcotic|Stimulant|Ceremonial/.test(JSON.stringify(x.mo.u)))
-    L.push([`https://psychonautwiki.org/w/index.php?search=${n}`, "PsychonautWiki"], [`https://www.erowid.org/search.php?q=${n}`, "Erowid (trip and effect reports)"], [`https://www.google.com/search?q=site%3Adose.wiki+${n}`, "dose.wiki (Josie Kins; effects and safety)"]);
+    L.push([`https://psychonautwiki.org/w/index.php?search=${n}`, "PsychonautWiki"], [`https://www.erowid.org/search.php?q=${n}`, "Erowid (trip and effect reports)"]);
   return L.map(([u, l]) => `<li><a href="${u}" target="_blank" rel="noopener">${esc(l)}</a></li>`).join("");
 }
 

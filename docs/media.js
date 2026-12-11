@@ -233,6 +233,22 @@ async function panelGardens(x, body) {
     <p class="small">From GBIF records of living specimens, mostly botanical-garden and arboretum accession lists. Only gardens that publish their lists to GBIF appear. Also try ${EXT(`https://plantsearch.bgci.org/`, "BGCI PlantSearch")}.</p>`;
 }
 
+// g. dose.wiki (Josie Kins and contributors): harm-reduction articles on this species, its genus,
+//    or a psychoactive compound recorded in it. Index built by pipeline/harvest_dosewiki.py; links only.
+let DOSEWIKI = null;
+async function doseWikiLinks(x) {
+  DOSEWIKI = DOSEWIKI || jget("data/dosewiki.json").catch(() => null);
+  const D = await DOSEWIKI; if (!D) return [];
+  const L = new Map(), add = (slug, why) => { if (!L.has(slug)) L.set(slug, why); };
+  for (const s of D.sp[x.n] || []) add(s, "about this species");
+  for (const s of D.g[String(x.n).split(" ")[0]] || []) add(s, `about other species in the genus ${String(x.n).split(" ")[0]}, not necessarily this one`);
+  if (typeof x.id === "number") {
+    const C = await chem().catch(() => null), named = C && C.by_id && C.by_id[x.id] && C.by_id[x.id].ch && C.by_id[x.id].ch.named;
+    for (const n of named || []) { const s = D.c[String(n).toLowerCase()]; if (s) add(s, `on ${n}, a compound recorded in it (LOTUS)`); }
+  }
+  return [...L].map(([s, why]) => `<li>${EXT(`https://dose.wiki/${s}`, `dose.wiki: ${D.t[s] || s}`)} <span class="small">(${esc(why)})</span></li>`);
+}
+
 // d. Names in other languages and status (GBIF and iNaturalist).
 const IUCN = { EX: "extinct", EW: "extinct in the wild", CR: "critically endangered", EN: "endangered", VU: "vulnerable", NT: "near threatened", LC: "least concern", DD: "data deficient", NE: "not evaluated" };
 async function panelNames(x, body) {
@@ -336,5 +352,10 @@ function setupJump(root, nav) {
     if (anchor) anchor.after(...panels); else nav.after(...panels);
     setupJump(root, nav);
     mediaPhotos(x, photos); mediaAbout(x, about);
+    doseWikiLinks(x).then((li) => {
+      if (!li.length) return;
+      const ul = (root.querySelector('a[href*="globalbioticinteractions.org/?sourceTaxon"]') || {}).parentElement?.parentElement;
+      if (ul) ul.insertAdjacentHTML("beforeend", li.join("") + `<li class="small">dose.wiki is a harm-reduction wiki by Josie Kins and contributors. Ethno shows no doses.</li>`);
+    });
   };
 }
