@@ -2,14 +2,14 @@
 
 Rewritten by `pipeline/compile.py` on every build. Do not edit by hand.
 
-- Built: 2026-11-30 02:46 UTC
+- Built: 2026-12-10 23:28 UTC
 - Region: Pennsylvania (us-pa)
-- Entries: 23,309 (4,214 with tags)
-- Tags: 18,997 (direct 14,110, Wikidata 3,243, inherited 1,644); 8,171 carry a page reference
-- Entries with Moerman records: 946
+- Entries: 23,309 (4,231 with tags)
+- Tags: 19,078 (direct 14,191, Wikidata 3,243, inherited 1,644); 8,252 carry a page reference
+- Entries with Moerman records: 977
 - Places: 18,209
 - Topic lists: 191
-- Patterns awaiting review: 399
+- Patterns awaiting review: 402
 - Rules: 7
 - Sources in registry: 66
 

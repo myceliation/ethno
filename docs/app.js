@@ -249,7 +249,7 @@ function moreLinks(x) {
     [`https://pfaf.org/user/Plant.aspx?LatinName=${n}`, "Plants for a Future (if it is a plant)"]];
   if (/food|edible|culinary/.test(t)) L.push([`https://www.google.com/search?q=${c}+foraging+recipe`, "Recipes"]);
   if (/psycho|ritual|ceremon|smok|halluc|intox|stimul|sedat|narcot/.test(t) || x.mo && /Psychological|Hallucinogen|Narcotic|Stimulant|Ceremonial/.test(JSON.stringify(x.mo.u)))
-    L.push([`https://psychonautwiki.org/w/index.php?search=${n}`, "PsychonautWiki"], [`https://www.erowid.org/search.php?q=${n}`, "Erowid (trip and effect reports)"]);
+    L.push([`https://psychonautwiki.org/w/index.php?search=${n}`, "PsychonautWiki"], [`https://www.erowid.org/search.php?q=${n}`, "Erowid (trip and effect reports)"], [`https://www.google.com/search?q=site%3Adose.wiki+${n}`, "dose.wiki (Josie Kins; effects and safety)"]);
   return L.map(([u, l]) => `<li><a href="${u}" target="_blank" rel="noopener">${esc(l)}</a></li>`).join("");
 }
 
@@ -477,7 +477,14 @@ const PLACE_GROUPS = {
   "Collections": { types: ["collection-institution", "collection-collection", "collection-herbarium"], color: "#1a3d8f" },
   "Gardens and estates": { types: ["garden-botanical", "garden-arboretum", "garden", "historic-estate", "monastery", "farm", "nature-center", "reserve", "orchard"], color: "#2e7d32" },
   "Fossil localities": { types: ["fossil-locality"], color: "#8d6e63" },
-  "Mines and mineral sites": { types: ["mine-or-occurrence", "mineral-locality"], color: "#8a1c12" },
+  "Mines and mineral sites": { types: ["mine-or-occurrence", "mineral-locality", "quarry", "mill-or-furnace-site"], color: "#8a1c12" },
+  "Meteorites (falls, finds and hammers)": { types: ["meteorite-fall", "meteorite-find", "meteorite-hammer", "meteorite"], color: "#6a1b9a" },
+  "Springs, caves and shipwrecks": { types: ["spring", "cave", "shipwreck"], color: "#0277bd" },
+  "Ghost towns, battlefields and digs": { types: ["ghost-town", "battlefield", "archaeological-site"], color: "#5d4037" },
+  "Historic places": { types: ["historic-place"], color: "#9e9d24", off: true },
+  "Cemeteries": { types: ["cemetery"], color: "#616161", off: true },
+  "Superfund (contaminated) sites": { types: ["superfund"], color: "#d50000" },
+  "Public land": { types: ["public-land"], color: "#33691e" },
 };
 async function loadExtra() {
   if (X.places) return;
@@ -492,6 +499,13 @@ function placePopup(pl) {
   if (pl.commodities) bits.push(`Commodities: ${pl.commodities.map(esc).join(", ")}`);
   if (pl.status) bits.push(`Status: ${esc(pl.status)}`);
   if (pl.city) bits.push(esc(pl.city));
+  if (pl.type && pl.type.startsWith("meteorite-")) {
+    bits.push(`${pl.type === "meteorite-find" ? "Found" : "Seen to fall"}${pl.year ? ` in ${esc(pl.year)}` : ""}${pl.class ? ` · class ${esc(pl.class)}` : ""}${pl.mass_g ? ` · ${pl.mass_g >= 1000 ? (pl.mass_g / 1000).toLocaleString() + " kg" : pl.mass_g + " g"} recovered` : ""}`);
+    if (pl.struck) bits.push(`<b>Hammer:</b> struck ${esc(pl.struck)} (<a href="${esc(pl.hammer_src)}" target="_blank" rel="noopener">source</a>)`);
+    const q = encodeURIComponent(pl.name.replace(/ \(.*\)/, "") + " meteorite");
+    bits.push(`<a href="https://en.wikipedia.org/w/index.php?search=${q}" target="_blank" rel="noopener">Wikipedia</a> · <a href="https://www.google.com/search?q=${q}+strewnfield" target="_blank" rel="noopener">Strewnfield maps and finds</a>`);
+    bits.push(`<span class="small">Do not hunt on private or protected land without permission; meteorites found on federal land belong to the government.</span>`);
+  }
   return `<b>${esc(pl.name)}</b><br><span class="small">${esc(pl.type.replace(/-/g, " "))}</span><br>${bits.join("<br>")}${pl.url ? `<br><a href="${esc(pl.url)}" target="_blank" rel="noopener">Source record</a>` : ""}`;
 }
 async function placesPage() {
@@ -501,13 +515,13 @@ async function placesPage() {
     L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19, attribution: "&copy; OpenStreetMap contributors" }).addTo(X.pmap);
     $("#place-types").innerHTML = Object.entries(PLACE_GROUPS).map(([g, v]) => {
       const n = X.places.filter((p) => v.types.includes(p.type)).length;
-      return `<label class="legend"><input type="checkbox" data-g="${esc(g)}" checked> <span style="background:${v.color}"></span>${esc(g)} (${n})</label>`;
+      return `<label class="legend"><input type="checkbox" data-g="${esc(g)}" ${v.off ? "" : "checked"}> <span style="background:${v.color}"></span>${esc(g)} (${n})</label>`;
     }).join("");
     for (const [g, v] of Object.entries(PLACE_GROUPS)) {
       const layer = L.layerGroup();
       for (const pl of X.places.filter((p) => v.types.includes(p.type)))
-        L.circleMarker([pl.lat, pl.lng], { radius: 5, color: v.color, weight: 1, fillOpacity: 0.7 }).bindPopup(placePopup(pl)).addTo(layer);
-      layer.addTo(X.pmap); X.pLayers[g] = layer;
+        L.circleMarker([pl.lat, pl.lng], { radius: pl.type === "meteorite-hammer" ? 9 : pl.type && pl.type.startsWith("meteorite") ? 7 : 5, color: pl.type === "meteorite-hammer" ? "#000" : v.color, fillColor: v.color, weight: pl.type === "meteorite-hammer" ? 3 : 1, fillOpacity: 0.7 }).bindPopup(placePopup(pl)).addTo(layer);
+      if (!v.off) layer.addTo(X.pmap); X.pLayers[g] = layer;
     }
     $("#place-types").onchange = (ev) => { const g = ev.target.dataset.g; if (!g) return; ev.target.checked ? X.pLayers[g].addTo(X.pmap) : X.pmap.removeLayer(X.pLayers[g]); };
     $("#osm-load").onclick = loadOsm;

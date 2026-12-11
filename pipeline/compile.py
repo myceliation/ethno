@@ -502,7 +502,7 @@ if os.path.exists(f"{RD}/landuse.json"):
     places_raw["orchards"] = json.load(open(f"{RD}/landuse.json"))
 if os.path.exists(f"{RD}/ih.json"):
     places_raw["ih"] = json.load(open(f"{RD}/ih.json"))
-for key in ("ih", "mindat_saved", "grscicoll", "gardens", "pbdb", "mrds", "wdplaces", "orchards"):
+for key in ("ih", "mindat_saved", "grscicoll", "gardens", "pbdb", "mrds", "wdplaces", "orchards", "meteorites"):
     for pl in places_raw.get(key, []):
         if pl.get("lat") is None:
             continue

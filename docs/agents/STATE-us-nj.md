@@ -2,7 +2,7 @@
 
 Rewritten by `pipeline/compile.py` on every build. Do not edit by hand.
 
-- Built: 2026-12-08 00:13 UTC
+- Built: 2026-12-10 23:28 UTC
 - Region: New Jersey (us-nj)
 - Entries: 18,947 (4,021 with tags)
 - Tags: 17,996 (direct 13,198, Wikidata 3,045, inherited 1,753); 7,710 carry a page reference

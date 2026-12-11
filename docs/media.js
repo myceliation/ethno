@@ -172,19 +172,65 @@ async function panelArt(x, body) {
 async function papersList(name, extra) {
   // Match the name in the title or abstract only; a full-text match returns papers that merely mention it.
   const u = `https://api.openalex.org/works?filter=title_and_abstract.search:${encodeURIComponent('"' + name + '"')}${extra ? "&search=" + encodeURIComponent(extra) : ""}&per-page=10&sort=cited_by_count:desc&select=id,title,publication_year,primary_location,open_access,doi,cited_by_count`;
-  const d = await jget(u);
+  let d;
+  try { d = await jget(u); } catch (e) { await sleep(4000); d = await jget(u); }
   return (d.results || []).filter((w) => w.title).map((w) => {
     const j = w.primary_location && w.primary_location.source && w.primary_location.source.display_name;
-    return `<li>${EXT(w.doi || w.id, plainText(w.title))}${w.publication_year ? ` (${w.publication_year})` : ""}${j ? `, <i>${esc(j)}</i>` : ""}${w.open_access && w.open_access.is_oa ? ` <span class="small">free to read</span>` : ""}</li>`;
+    return `<li>${EXT(w.doi || w.id, plainText(w.title))}${w.publication_year ? ` (${w.publication_year})` : ""}${j ? `, <i>${esc(j)}</i>` : ""}${w.open_access && w.open_access.is_oa ? (w.open_access.oa_url ? ` · ${EXT(w.open_access.oa_url, "free copy (PDF or page)")}` : ` <span class="small">free to read</span>`) : ""}</li>`;
   }).join("");
 }
 async function panelPapers(x, body) {
   const [a, b] = await Promise.allSettled([papersList(x.n), papersList(x.n, "ethnobotany OR traditional OR medicinal OR edible OR food")]);
   if (a.status === "rejected" && b.status === "rejected") { body.innerHTML = `<p class="small">Could not load papers. You may be offline.</p>`; return; }
   const A = a.value || "", B = b.value || "";
-  body.innerHTML = (A ? `<h4>Most cited</h4><ol>${A}</ol>` : `<p class="small">No papers found with this name.</p>`) +
-    (B ? `<h4>On uses</h4><ol>${B}</ol>` : "") +
+  const busy = `<p class="small">OpenAlex is busy and refused this search. Close and reopen this panel in a minute, or ${EXT(`https://openalex.org/works?search=${encodeURIComponent(x.n)}`, "search OpenAlex yourself")}.</p>`;
+  body.innerHTML = (a.status === "rejected" ? `<h4>Most cited</h4>` + busy : A ? `<h4>Most cited</h4><ol>${A}</ol>` : `<p class="small">No papers found with this name.</p>`) +
+    (b.status === "rejected" ? `<h4>On uses</h4>` + busy : B ? `<h4>On uses</h4><ol>${B}</ol>` : "") +
     `<p class="small">Search results from OpenAlex, matched on the scientific name in the title or abstract. Check that each paper is about this species.</p>`;
+}
+
+// e. Books, recipes, groups and study material. Open Library and iNaturalist are fetched live;
+//    the rest are search links into named sites (no key needed, nothing is sent but the name).
+async function panelBooks(x, body) {
+  const n = x.n, c = x.c || x.n, N = encodeURIComponent(n), C = encodeURIComponent(c);
+  const tags = Object.keys(x.t || {}).join(" ");
+  const [ol, pr] = await Promise.allSettled([
+    jget(`https://openlibrary.org/search.json?q=${encodeURIComponent('"' + n + '"' + (c !== n ? ' OR "' + c + '"' : ""))}&limit=10&fields=key,title,author_name,first_publish_year,ebook_access,ia,isbn`),
+    jget(`https://api.inaturalist.org/v1/projects?q=${N}&per_page=6`)]);
+  const books = ol.status === "fulfilled" ? (ol.value.docs || []) : [];
+  const read = (b) => b.ebook_access === "public" ? EXT(`https://archive.org/details/${b.ia[0]}`, "read free") :
+    b.ebook_access === "borrowable" ? EXT(`https://openlibrary.org${b.key}`, "borrow free") : "";
+  const buy = (b) => b.isbn && b.isbn.length ? `${EXT(`https://bookshop.org/search?keywords=${b.isbn[0]}`, "buy new")} · ${EXT(`https://www.abebooks.com/servlet/SearchResults?isbn=${b.isbn[0]}`, "buy used")} · ${EXT(`https://search.worldcat.org/search?q=bn:${b.isbn[0]}`, "find in a library")}` : "";
+  let h = `<h4>Books</h4>` + (books.length ? `<ol>${books.map((b) => `<li>${EXT(`https://openlibrary.org${b.key}`, b.title)}${b.author_name ? `, ${esc(b.author_name.slice(0, 2).join(", "))}` : ""}${b.first_publish_year ? ` (${b.first_publish_year})` : ""}<br><span class="small">${[read(b), buy(b)].filter(Boolean).join(" · ")}</span></li>`).join("")}</ol>` : `<p class="small">No books found on Open Library with this name.</p>`);
+  h += `<p class="small">More: ${EXT(`https://archive.org/search?query=${N}&sin=TXT`, "full text of old books (Internet Archive)")} · ${EXT(`https://www.biodiversitylibrary.org/search?searchTerm=${N}`, "Biodiversity Heritage Library")} · ${EXT(`https://www.gutenberg.org/ebooks/search/?query=${C}`, "Project Gutenberg")} · ${EXT(`https://search.worldcat.org/search?q=${N}`, "all library copies (WorldCat)")}</p>`;
+  if (/food|edible|culinary|beverage|protein|sap-syrup|spice/.test(tags) || /mushroom|fungus/.test(x.k)) {
+    h += `<h4>Recipes</h4><p>${[[`https://foragerchef.com/?s=${C}`, "Forager Chef"], [`https://honest-food.net/?s=${C}`, "Hunter Angler Gardener Cook"], [`https://www.eattheweeds.com/?s=${C}`, "Eat the Weeds"], [`https://en.wikibooks.org/w/index.php?search=${C}+Cookbook`, "Wikibooks Cookbook"], [`https://www.allrecipes.com/search?q=${C}`, "Allrecipes"]].map(([u, l]) => EXT(u, l)).join(" · ")}</p><p class="small">Identify with certainty before you eat anything wild. These sites are not checked by Ethno.</p>`;
+  }
+  const projects = pr.status === "fulfilled" ? (pr.value.results || []) : [];
+  h += `<h4>Groups and projects</h4>` + (projects.length ? `<ul>${projects.map((p) => `<li>${EXT(`https://www.inaturalist.org/projects/${p.slug}`, p.title)} <span class="small">(iNaturalist project)</span></li>`).join("")}</ul>` : "");
+  const clubs = [];
+  if (/fung|mushroom|lichen/.test(x.k)) clubs.push([`https://namyco.org/clubs/`, "Mushroom clubs (North American Mycological Association)"]);
+  if (/plant|tree|shrub|herb|fern|moss/.test(x.k)) clubs.push([`https://www.fna.org/`, "Flora of North America"], [`https://www.nativeplanttrust.org/`, "Native Plant Trust (New England)"]);
+  if (/bird/.test(x.k)) clubs.push([`https://www.allaboutbirds.org/guide/${encodeURIComponent((x.c || "").replace(/ /g, "_"))}`, "All About Birds (Cornell Lab)"]);
+  if (/insect|spider|myriapod|crustacean/.test(x.k)) clubs.push([`https://bugguide.net/index.php?q=search&keys=${N}`, "BugGuide"]);
+  clubs.push([`https://www.reddit.com/search/?q=${C}`, "Reddit discussions"]);
+  h += `<p class="small">${clubs.map(([u, l]) => EXT(u, l)).join(" · ")}</p>`;
+  body.innerHTML = h;
+}
+
+// f. Gardens and collections that grow it: GBIF records of living specimens (botanical-garden accessions).
+async function panelGardens(x, body) {
+  const m = await jget(`https://api.gbif.org/v1/species/match?name=${encodeURIComponent(x.n)}`);
+  if (!m.usageKey) { body.innerHTML = `<p class="small">GBIF does not know this name.</p>`; return; }
+  const q = `taxonKey=${m.usageKey}&basisOfRecord=LIVING_SPECIMEN&limit=0&facet=datasetKey&datasetKey.facetLimit=12`;
+  const all = await jget(`https://api.gbif.org/v1/occurrence/search?${q}`);
+  const fac = (d) => ((d.facets || [])[0] || { counts: [] }).counts;
+  const rows = fac(all);
+  if (!rows.length) { body.innerHTML = `<p class="small">No garden or living collection has published a record of this species to GBIF.</p>`; return; }
+  const ds = await Promise.all(rows.map((r) => jget(`https://api.gbif.org/v1/dataset/${r.name}`).catch(() => ({ title: r.name }))));
+  body.innerHTML = `<p>${all.count.toLocaleString()} living-collection records from these gardens and collections:</p>
+    <ul>${rows.map((r, i) => `<li>${EXT(`https://www.gbif.org/occurrence/search?taxon_key=${m.usageKey}&basis_of_record=LIVING_SPECIMEN&dataset_key=${r.name}`, ds[i].title || r.name)} (${r.count})${ds[i].homepage ? ` · ${EXT(ds[i].homepage, "garden's own site")}` : ""}</li>`).join("")}</ul>
+    <p class="small">From GBIF records of living specimens, mostly botanical-garden and arboretum accession lists. Only gardens that publish their lists to GBIF appear. Also try ${EXT(`https://plantsearch.bgci.org/`, "BGCI PlantSearch")}.</p>`;
 }
 
 // d. Names in other languages and status (GBIF and iNaturalist).
@@ -284,6 +330,8 @@ function setupJump(root, nav) {
     panels.push(mediaPanel("Art, plates and old illustrations", (b) => panelArt(x, b)));
     panels.push(mediaPanel("Research papers", (b) => panelPapers(x, b)));
     if (num) panels.push(mediaPanel("Names in other languages and status", (b) => panelNames(x, b)));
+    panels.push(mediaPanel("Books, recipes and groups", (b) => panelBooks(x, b)));
+    if (num && /plant|tree|shrub|herb|fern|vine|grass|sedge|moss|fung/.test(x.k || "")) panels.push(mediaPanel("Gardens and collections that grow it", (b) => panelGardens(x, b)));
     const anchor = root.querySelector(":scope > details.key");
     if (anchor) anchor.after(...panels); else nav.after(...panels);
     setupJump(root, nav);

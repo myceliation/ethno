@@ -2,8 +2,8 @@
 
 One file per region, rewritten by `pipeline/compile.py` on every build.
 
-- [New Jersey](STATE-us-nj.md) Built: 2026-12-08 00:13 UTC
-- [Pennsylvania](STATE-us-pa.md) Built: 2026-11-30 02:46 UTC
+- [New Jersey](STATE-us-nj.md) Built: 2026-12-10 23:28 UTC
+- [Pennsylvania](STATE-us-pa.md) Built: 2026-12-10 23:28 UTC
 - [New York](STATE-us-ny.md) Built: 2026-12-08 05:54 UTC
 - [Delaware](STATE-us-de.md) Built: 2026-12-08 04:54 UTC
 - [Maryland](STATE-us-md.md) Built: 2026-12-08 05:04 UTC

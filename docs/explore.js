@@ -23,7 +23,7 @@
     ["Gardens and estates", ["garden-botanical", "garden-arboretum", "garden", "historic-estate", "monastery", "farm", "nature-center", "reserve", "orchard"], "#2e7d32"],
     ["Former orchards", ["orchard-candidate"], "#c77700"], ["Former farmland", ["farm-candidate"], "#a1887f"],
     ["Fossil localities", ["fossil-locality"], "#8d6e63"], ["Mines and mineral sites", ["mine-or-occurrence", "mineral-locality", "quarry"], "#8a1c12"],
-    ["Springs and caves", ["spring", "cave"], "#1f7a8c"], ["Meteorites", ["meteorite"], "#5b2a86"],
+    ["Springs and caves", ["spring", "cave"], "#1f7a8c"], ["Meteorites (falls, finds and hammers)", ["meteorite", "meteorite-fall", "meteorite-find", "meteorite-hammer"], "#5b2a86"],
     ["Battlefields and archaeology", ["battlefield", "archaeological-site", "mound-earthwork"], "#6d4c41"],
     ["Historic places", ["historic-place"], "#7b6d8d"], ["Ghost towns, mills and furnaces", ["ghost-town", "mill-or-furnace-site"], "#5d5d5d"],
     ["Cemeteries", ["cemetery"], "#8e8e7a"], ["Shipwrecks", ["shipwreck"], "#0d47a1"], ["Public land", ["public-land"], "#33691e"],
@@ -154,7 +154,7 @@
     PL.forEach(([l, types, col], i) => {
       if (!E.F.pl[i]) return;
       E.placeL[i] = L.layerGroup((X.places || []).filter((p) => types.includes(p.type)).map((p) =>
-        L.circleMarker([p.lat, p.lng], { renderer: E.r, radius: 5, color: col, weight: 1.5, fillColor: col, fillOpacity: 0.55 })
+        L.circleMarker([p.lat, p.lng], { renderer: E.r, radius: p.type === "meteorite-hammer" ? 9 : 5, color: p.type === "meteorite-hammer" ? "#000" : col, weight: p.type === "meteorite-hammer" ? 3 : 1.5, fillColor: col, fillOpacity: 0.55 })
           .on("click", (e) => { L.DomEvent.stop(e); placeCard(p); }))).addTo(E.map);
     });
     listPlaces();
@@ -194,11 +194,17 @@
     if (p.n_taxa) bits.push(["Fossil records", p.n_taxa]); if (p.commodities) bits.push(["Commodities", p.commodities.join(", ")]);
     if (p.minerals) bits.push(["Minerals", p.minerals.slice(0, 30).join(", ")]); if (p.specimens) bits.push(["Specimens", fmt(p.specimens)]);
     if (p.status) bits.push(["Status", p.status]); if (p.city) bits.push(["Town", p.city]);
+    const met = String(p.type).startsWith("meteorite-");
+    if (met) { bits.push(["Fall or find", p.type === "meteorite-find" ? "Found on the ground" : "Seen to fall"]); if (p.year) bits.push(["Year", p.year]); if (p.class) bits.push(["Class", p.class]);
+      if (p.mass_g) bits.push(["Mass recovered", p.mass_g >= 1000 ? (p.mass_g / 1000).toLocaleString() + " kg" : p.mass_g + " g"]); if (p.struck) bits.push(["Hammer: struck", p.struck]); }
+    const mq = encodeURIComponent(String(p.name).replace(/ \(.*\)/, "") + " meteorite");
     card(`<p class="xnote">${esc2(p.type.replace(/-/g, " "))}</p><h3>${esc2(p.name)}</h3>
       <table>${bits.map(([k, v]) => `<tr><th>${esc2(k)}</th><td>${esc2(v)}</td></tr>`).join("")}</table>
       <p class="xrow">${p.url ? `<a class="xbtn" href="${esc2(p.url)}" target="_blank" rel="noopener">Source record</a>` : ""}
       <a class="xbtn ghost" href="https://www.google.com/maps/search/?api=1&query=${p.lat},${p.lng}" target="_blank" rel="noopener">Satellite and directions</a></p>
       ${LOOK_ONLY.includes(p.type) ? `<p class="xnote"><b>Look, don't dig.</b> Collecting, digging or metal detecting at archaeological sites, battlefields, cemeteries and wrecks is illegal on most public land and harms the record.</p>` : ""}
+      ${met ? `<p class="xrow"><a class="xbtn ghost" href="https://en.wikipedia.org/w/index.php?search=${mq}" target="_blank" rel="noopener">Wikipedia</a>${p.hammer_src ? `<a class="xbtn ghost" href="${esc2(p.hammer_src)}" target="_blank" rel="noopener">Hammer source</a>` : ""}<a class="xbtn ghost" href="https://www.google.com/search?q=${mq}+strewnfield" target="_blank" rel="noopener">Strewnfield maps</a></p>
+        <p class="xnote">Map point from the Meteoritical Bulletin, via NASA's Meteorite Landings data; older points are rounded. Meteorites found on US federal land belong to the government; elsewhere ask the landowner.</p>` : ""}
       ${p.type === "superfund" ? `<p class="xnote warn"><b>Contaminated site.</b> Do not forage plants, fungi or animals on or downstream of it.</p>` : ""}
       ${p.basis ? `<p class="xnote">Why it is a candidate: ${esc2(p.basis)}</p>` : ""}
       <p class="xnote">A place on this map is not permission to enter or collect.</p>`);
