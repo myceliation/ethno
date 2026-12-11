@@ -17,10 +17,10 @@ Rewritten by `pipeline/compile.py` on every build. Do not edit by hand.
 
 | Kind | Count |
 |---|---|
-| animal | 11,960 |
-| fungus | 5,342 |
-| plant | 5,073 |
-| lichen | 394 |
+| animal | 11,964 |
+| fungus | 5,386 |
+| plant | 5,067 |
+| lichen | 392 |
 | other | 281 |
 | alga | 256 |
 | mineral | 3 |
@@ -37,7 +37,7 @@ Rewritten by `pipeline/compile.py` on every build. Do not edit by hand.
 | archaeological-site | 60 |
 | garden-botanical | 53 |
 | farm | 48 |
-| mill-or-furnace-site | 43 |
+| mill-or-furnace-site | 44 |
 | battlefield | 39 |
 | ghost-town | 31 |
 | collection-herbarium | 30 |
@@ -57,7 +57,7 @@ Rewritten by `pipeline/compile.py` on every build. Do not edit by hand.
 
 | File | Size |
 |---|---|
-| docs/data/us-pa/chem.json | 8.5 MB |
+| docs/data/us-pa/chem.json | 8.8 MB |
 | docs/data/us-pa/entries.json | 4.5 MB |
 | docs/data/us-pa/meta.json | 1.4 MB |
 | docs/data/us-pa/places.json | 3.5 MB |

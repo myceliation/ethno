@@ -39,19 +39,6 @@
   "source": "index-herbariorum"
  },
  {
-  "id": "ih:BUPL",
-  "type": "collection-herbarium",
-  "name": "Bucknell University",
-  "code": "BUPL",
-  "lat": 40.96,
-  "lng": -76.88,
-  "city": "Lewisburg",
-  "specimens": 20000,
-  "status": "Active",
-  "url": "https://sweetgum.nybg.org/science/ih/herbarium-details/?irn=124137",
-  "source": "index-herbariorum"
- },
- {
   "id": "ih:CM",
   "type": "collection-herbarium",
   "name": "Carnegie Museum of Natural History",
@@ -374,6 +361,19 @@
   "specimens": 245000,
   "status": "Active",
   "url": "https://sweetgum.nybg.org/science/ih/herbarium-details/?irn=123881",
+  "source": "index-herbariorum"
+ },
+ {
+  "id": "ih:BUPL",
+  "type": "collection-herbarium",
+  "name": "Bucknell University",
+  "code": "BUPL",
+  "lat": 40.96,
+  "lng": -76.88,
+  "city": "Lewisburg",
+  "specimens": 23000,
+  "status": "Active",
+  "url": "https://sweetgum.nybg.org/science/ih/herbarium-details/?irn=124137",
   "source": "index-herbariorum"
  }
 ]

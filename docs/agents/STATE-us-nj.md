@@ -49,9 +49,9 @@ Rewritten by `pipeline/compile.py` on every build. Do not edit by hand.
 | archaeological-site | 19 |
 | garden | 12 |
 | collection-herbarium | 10 |
-| collection-institution | 8 |
 | reserve | 8 |
 | public-land | 8 |
+| collection-institution | 7 |
 | shipwreck | 6 |
 | garden-arboretum | 5 |
 | monastery | 4 |
