@@ -1,18 +1,5 @@
 [
  {
-  "id": "ih:EVMU",
-  "type": "collection-herbarium",
-  "name": "Everhart Museum",
-  "code": "EVMU",
-  "lat": 0,
-  "lng": 0,
-  "city": "Scranton",
-  "specimens": 0,
-  "status": "Inactive",
-  "url": "https://sweetgum.nybg.org/science/ih/herbarium-details/?irn=124502",
-  "source": "index-herbariorum"
- },
- {
   "id": "ih:PLE",
   "type": "collection-herbarium",
   "name": "Pymatuning Laboratory of Ecology",
@@ -156,32 +143,6 @@
   "source": "index-herbariorum"
  },
  {
-  "id": "ih:RPM",
-  "type": "collection-herbarium",
-  "name": "Reading Public Museum",
-  "code": "RPM",
-  "lat": 40.3274,
-  "lng": -75.949753,
-  "city": "Reading",
-  "specimens": 10000,
-  "status": "Active",
-  "url": "https://sweetgum.nybg.org/science/ih/herbarium-details/?irn=125762",
-  "source": "index-herbariorum"
- },
- {
-  "id": "ih:LAT",
-  "type": "collection-herbarium",
-  "name": "Saint Vincent College",
-  "code": "LAT",
-  "lat": 40.322842,
-  "lng": -79.373993,
-  "city": "Latrobe",
-  "specimens": 0,
-  "status": "Inactive",
-  "url": "https://sweetgum.nybg.org/science/ih/herbarium-details/?irn=125850",
-  "source": "index-herbariorum"
- },
- {
   "id": "ih:SLRO",
   "type": "collection-herbarium",
   "name": "Slippery Rock University",
@@ -205,19 +166,6 @@
   "specimens": 4000,
   "status": "Active",
   "url": "https://sweetgum.nybg.org/science/ih/herbarium-details/?irn=126098",
-  "source": "index-herbariorum"
- },
- {
-  "id": "ih:PENN",
-  "type": "collection-herbarium",
-  "name": "University of Pennsylvania",
-  "code": "PENN",
-  "lat": 40.078003,
-  "lng": -75.213486,
-  "city": "Philadelphia",
-  "specimens": 0,
-  "status": "Inactive",
-  "url": "https://sweetgum.nybg.org/science/ih/herbarium-details/?irn=126786",
   "source": "index-herbariorum"
  },
  {
@@ -361,6 +309,58 @@
   "specimens": 245000,
   "status": "Active",
   "url": "https://sweetgum.nybg.org/science/ih/herbarium-details/?irn=123881",
+  "source": "index-herbariorum"
+ },
+ {
+  "id": "ih:EVMU",
+  "type": "collection-herbarium",
+  "name": "Everhart Museum",
+  "code": "EVMU",
+  "lat": 0,
+  "lng": 0,
+  "city": "Scranton",
+  "specimens": 0,
+  "status": "Inactive",
+  "url": "https://sweetgum.nybg.org/science/ih/herbarium-details/?irn=124502",
+  "source": "index-herbariorum"
+ },
+ {
+  "id": "ih:RPM",
+  "type": "collection-herbarium",
+  "name": "Reading Public Museum",
+  "code": "RPM",
+  "lat": 40.3274,
+  "lng": -75.949753,
+  "city": "Reading",
+  "specimens": 10000,
+  "status": "Active",
+  "url": "https://sweetgum.nybg.org/science/ih/herbarium-details/?irn=125762",
+  "source": "index-herbariorum"
+ },
+ {
+  "id": "ih:LAT",
+  "type": "collection-herbarium",
+  "name": "Saint Vincent College",
+  "code": "LAT",
+  "lat": 40.322842,
+  "lng": -79.373993,
+  "city": "Latrobe",
+  "specimens": 0,
+  "status": "Inactive",
+  "url": "https://sweetgum.nybg.org/science/ih/herbarium-details/?irn=125850",
+  "source": "index-herbariorum"
+ },
+ {
+  "id": "ih:PENN",
+  "type": "collection-herbarium",
+  "name": "University of Pennsylvania",
+  "code": "PENN",
+  "lat": 40.078003,
+  "lng": -75.213486,
+  "city": "Philadelphia",
+  "specimens": 0,
+  "status": "Inactive",
+  "url": "https://sweetgum.nybg.org/science/ih/herbarium-details/?irn=126786",
   "source": "index-herbariorum"
  },
  {

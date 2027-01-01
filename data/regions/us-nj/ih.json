@@ -13,6 +13,58 @@
   "source": "index-herbariorum"
  },
  {
+  "id": "ih:CHRB",
+  "type": "collection-herbarium",
+  "name": "Rutgers University",
+  "code": "CHRB",
+  "lat": 40.487825,
+  "lng": -74.437547,
+  "city": "New Brunswick",
+  "specimens": 165000,
+  "status": "Active",
+  "url": "https://sweetgum.nybg.org/science/ih/herbarium-details/?irn=125835",
+  "source": "index-herbariorum"
+ },
+ {
+  "id": "ih:RET",
+  "type": "collection-herbarium",
+  "name": "Herbarium Amanitarum Rooseveltensis",
+  "code": "RET",
+  "lat": 40.213319,
+  "lng": -74.472062,
+  "city": "Roosevelt",
+  "specimens": 9000,
+  "status": "Active",
+  "url": "https://sweetgum.nybg.org/science/ih/herbarium-details/?irn=251184",
+  "source": "index-herbariorum"
+ },
+ {
+  "id": "ih:TCNJ",
+  "type": "collection-herbarium",
+  "name": "The College of New Jersey",
+  "code": "TCNJ",
+  "lat": 40.271234,
+  "lng": -74.779262,
+  "city": "Ewing",
+  "specimens": 500,
+  "status": "Active",
+  "url": "https://sweetgum.nybg.org/science/ih/herbarium-details/?irn=252545",
+  "source": "index-herbariorum"
+ },
+ {
+  "id": "ih:NJMA",
+  "type": "collection-herbarium",
+  "name": "New Jersey Mycological Association",
+  "code": "NJMA",
+  "lat": 40.48786,
+  "lng": -74.4375212,
+  "city": "New Brunswick",
+  "specimens": 3470,
+  "status": "Active",
+  "url": "https://sweetgum.nybg.org/science/ih/herbarium-details/?irn=269071",
+  "source": "index-herbariorum"
+ },
+ {
   "id": "ih:RUT",
   "type": "collection-herbarium",
   "name": "Douglass College, Rutgers University",
@@ -75,58 +127,6 @@
   "specimens": 0,
   "status": "Inactive",
   "url": "https://sweetgum.nybg.org/science/ih/herbarium-details/?irn=126921",
-  "source": "index-herbariorum"
- },
- {
-  "id": "ih:CHRB",
-  "type": "collection-herbarium",
-  "name": "Rutgers University",
-  "code": "CHRB",
-  "lat": 40.487825,
-  "lng": -74.437547,
-  "city": "New Brunswick",
-  "specimens": 165000,
-  "status": "Active",
-  "url": "https://sweetgum.nybg.org/science/ih/herbarium-details/?irn=125835",
-  "source": "index-herbariorum"
- },
- {
-  "id": "ih:RET",
-  "type": "collection-herbarium",
-  "name": "Herbarium Amanitarum Rooseveltensis",
-  "code": "RET",
-  "lat": 40.213319,
-  "lng": -74.472062,
-  "city": "Roosevelt",
-  "specimens": 9000,
-  "status": "Active",
-  "url": "https://sweetgum.nybg.org/science/ih/herbarium-details/?irn=251184",
-  "source": "index-herbariorum"
- },
- {
-  "id": "ih:TCNJ",
-  "type": "collection-herbarium",
-  "name": "The College of New Jersey",
-  "code": "TCNJ",
-  "lat": 40.271234,
-  "lng": -74.779262,
-  "city": "Ewing",
-  "specimens": 500,
-  "status": "Active",
-  "url": "https://sweetgum.nybg.org/science/ih/herbarium-details/?irn=252545",
-  "source": "index-herbariorum"
- },
- {
-  "id": "ih:NJMA",
-  "type": "collection-herbarium",
-  "name": "New Jersey Mycological Association",
-  "code": "NJMA",
-  "lat": 40.48786,
-  "lng": -74.4375212,
-  "city": "New Brunswick",
-  "specimens": 3470,
-  "status": "Active",
-  "url": "https://sweetgum.nybg.org/science/ih/herbarium-details/?irn=269071",
   "source": "index-herbariorum"
  }
 ]

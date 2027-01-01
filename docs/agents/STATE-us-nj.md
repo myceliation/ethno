@@ -2,14 +2,14 @@
 
 Rewritten by `pipeline/compile.py` on every build. Do not edit by hand.
 
-- Built: 2026-12-10 23:28 UTC
+- Built: 2027-01-01 17:43 UTC
 - Region: New Jersey (us-nj)
-- Entries: 18,947 (4,021 with tags)
-- Tags: 17,996 (direct 13,198, Wikidata 3,045, inherited 1,753); 7,710 carry a page reference
-- Entries with Moerman records: 916
-- Places: 21,482
+- Entries: 19,002 (4,016 with tags)
+- Tags: 17,950 (direct 13,148, Wikidata 3,042, inherited 1,760); 7,687 carry a page reference
+- Entries with Moerman records: 912
+- Places: 21,510
 - Topic lists: 193
-- Patterns awaiting review: 499
+- Patterns awaiting review: 496
 - Rules: 7
 - Sources in registry: 66
 
@@ -17,12 +17,12 @@ Rewritten by `pipeline/compile.py` on every build. Do not edit by hand.
 
 | Kind | Count |
 |---|---|
-| animal | 10,723 |
-| plant | 4,390 |
-| fungus | 2,931 |
-| other | 295 |
-| lichen | 288 |
-| alga | 241 |
+| animal | 10,754 |
+| plant | 4,374 |
+| fungus | 2,961 |
+| other | 301 |
+| lichen | 293 |
+| alga | 240 |
 | mineral | 73 |
 | earth-material | 3 |
 | fossil | 2 |
@@ -33,16 +33,16 @@ Rewritten by `pipeline/compile.py` on every build. Do not edit by hand.
 | Type | Count |
 |---|---|
 | farm-candidate | 11,666 |
-| historic-place | 4,237 |
-| cemetery | 2,624 |
+| historic-place | 4,258 |
+| cemetery | 2,625 |
 | mine-or-occurrence | 1,261 |
 | orchard-candidate | 808 |
 | fossil-locality | 510 |
 | garden-botanical | 61 |
-| historic-estate | 53 |
+| historic-estate | 55 |
 | battlefield | 49 |
-| farm | 33 |
-| mill-or-furnace-site | 30 |
+| farm | 34 |
+| mill-or-furnace-site | 32 |
 | spring | 21 |
 | ghost-town | 21 |
 | superfund | 20 |
@@ -59,12 +59,14 @@ Rewritten by `pipeline/compile.py` on every build. Do not edit by hand.
 | nature-center | 2 |
 | cave | 2 |
 | meteorite | 1 |
+| meteorite-fall | 1 |
+| meteorite-hammer | 1 |
 
 ## Site data files
 
 | File | Size |
 |---|---|
-| docs/data/us-nj/chem.json | 7.9 MB |
+| docs/data/us-nj/chem.json | 8.5 MB |
 | docs/data/us-nj/entries.json | 3.9 MB |
 | docs/data/us-nj/meta.json | 1.4 MB |
 | docs/data/us-nj/places.json | 5.6 MB |
